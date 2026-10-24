@@ -1,4 +1,4 @@
-\version "2.25.13"
+\version "2.27.3"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -1057,6 +1057,123 @@ pianoLHtwo = \relative {
           }
           <<
             \new Voice \alto
+            \addlyrics \wordsAlto
+          >>
+        >>
+        \new PianoStaff = piano \with {
+          instrumentName = "Piano"
+          connectArpeggios = ##t
+        }
+        <<
+          \new Staff = pianorh \with {
+            printPartCombineTexts = ##f
+          }
+          <<
+            \magnifyStaff #4/7
+            \new Voice \pianoRHone
+            \new Voice \pianoRHtwo
+          >>
+          \new Dynamics {\teeny \dynamicsPiano}
+          \new Staff = pianolh \with {
+            printPartCombineTexts = ##f
+          }
+          <<
+            \magnifyStaff #4/7
+            \clef "bass"
+            \new Voice \pianoLHone
+            \new Voice \pianoLHtwo
+          >>
+        >>
+      >>
+    >>
+    \layout {
+      indent = 1.5\cm
+      \pointAndClickOff
+      \context {
+        \Score
+        \remove Metronome_mark_engraver
+%        \remove Staff_collecting_engraver
+      }
+      \context {
+        \Staff
+        \RemoveAllEmptyStaves
+        barNumberVisibility = #first-bar-number-invisible-save-broken-bars
+        \override BarNumber.break-visibility = ##(#f #t #t)
+        \consists Merge_rests_engraver
+      }
+      \context {
+        \ChoirStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context {
+        \PianoStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context {
+        \Voice
+%        \consists Ambitus_engraver
+      }
+    }
+  }
+}
+
+#(set-global-staff-size 20)
+
+\book {
+  \paper {
+    output-suffix = singlepage-bass
+    top-margin = 0
+    left-margin = 7
+    right-margin = 1
+    paper-width = 190\mm
+    page-breaking = #ly:one-page-breaking
+    system-system-spacing.basic-distance = #22
+    system-separator-markup = \slashSeparator
+  }
+  \score {
+    <<
+      <<
+        \new Staff = flute \with {
+          instrumentName = #"Flute"
+          shortInstrumentName = #"F"
+        }
+        <<
+          \magnifyStaff #4/7
+          \new Voice \flute
+        >>
+        \new ChoirStaff <<
+                                % Single soprano I staff
+          \new Staff = "soprano1" \with {
+            instrumentName = #"Soprano I"
+            shortInstrumentName = #"S1"
+          }
+          <<
+            \magnifyStaff #4/7
+            \new Voice \TempoTrack
+            \new Voice \RehearsalTrack
+            \new Voice \sopranoOne
+            \addlyrics {\tiny \wordsSop}
+          >>
+                                % Single soprano II staff
+          \new Staff = "soprano2" \with {
+            instrumentName = #"Soprano II"
+            shortInstrumentName = #"S2"
+          }
+          <<
+            \magnifyStaff #4/7
+            \new Voice \sopranoTwo
+            \addlyrics {\tiny \wordsSop}
+          >>
+                                % Single alto staff
+          \new Staff = alto \with {
+            instrumentName = #"Bass"
+            shortInstrumentName = B
+          }
+          <<
+            \clef bass
+            \new Voice \transpose c c, \alto
             \addlyrics \wordsAlto
           >>
         >>
