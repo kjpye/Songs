@@ -1,4 +1,4 @@
-\version "2.25.18"
+\version "2.27.6"
 
 \include "../kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -296,7 +296,7 @@ pianoRHone = \relative {
   d8(g fis g d b g a b |
   e,8 d' <fis, c'> <g b> a g d g fis |
   g8 b d g d b g b d \section |
-%  \set Staff.timeSignatureFraction = 9/8
+%  \set Staff.timeSignature = 9/8
   \override Staff.TimeSignature #'stencil = ##f
   \override Staff.TimeSignature #'break-visibility = ##(#f #f #f)
   \scaleDurations 2/3 \repeat volta 2 {

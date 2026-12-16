@@ -1,4 +1,4 @@
-\version "2.25.33"
+\version "2.27.6"
 
 \include "articulate.ly"
 
@@ -102,7 +102,7 @@ yesm = { \unset ignoreMelismata       }
 verses = 2
 
 wordsOneA = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Fair -- est Isle, all isles ex -- cell -- ing,
   Cra -- dled 'mid __ the west -- ern seas,
   Where sweet peace hath made __ her dwel -- ling,
@@ -114,7 +114,7 @@ wordsOneA = \lyricmode {
 }
   
 wordsTwoA = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   May thy flag for e -- ver glo -- rious,
   In the cause of truth un -- furled,
   O -- ver wrong and hate vic -- tor -- ious,
@@ -126,7 +126,7 @@ wordsTwoA = \lyricmode {
 }
   
 wordsMidiA = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Fair" "est " "Isle, " "all " "isles " ex cell "ing, "
   "\nCra" "dled " "'mid "  "the " west "ern " "seas, "
   "\nWhere " "sweet " "peace " "hath " "made "  "her " dwel "ling, "
@@ -136,7 +136,7 @@ wordsMidiA = \lyricmode {
   "\nWhere " "the " "churl " a "lone "  com plain "eth, "
   "\nWhere " "the " "brave "  "and " "true "  "are " "blest!\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nMay " "thy " "flag " "for " e "ver " glo "rious, "
   "\nIn " "the " "cause " "of " "truth " un "furled, "
   "\nO" "ver " "wrong " "and " "hate " vic tor "ious, "
@@ -148,7 +148,7 @@ wordsMidiA = \lyricmode {
 }
   
 wordsOneB = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Fair -- est Isle, all isles ex -- cell -- ing,
   Seat of pleas -- ures and of loves,
   Ven -- us here will choose her dwell -- ing,
@@ -160,7 +160,7 @@ wordsOneB = \lyricmode {
 }
   
 wordsTwoB = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   Gen -- tle mur -- murs, sweet com -- plain -- ing,
   Sighs that blow the fire of love,
   Soft re -- puls -- es, kind dis -- dain -- ing,
@@ -172,7 +172,7 @@ wordsTwoB = \lyricmode {
 }
   
 wordsSingleB = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Fair -- est Isle, all isles ex -- cell -- ing,
   Seat of pleas -- ures and of loves,
   Ven -- us here will choose her dwell -- ing,
@@ -182,7 +182,7 @@ wordsSingleB = \lyricmode {
   Jeal -- ous -- y that pois -- ons pass -- ion,
   And des -- pair that dies for love.
 
-  \set stanza = "2."
+  \stanza "2."
   Gen -- tle mur -- murs, sweet com -- plain -- ing,
   Sighs that blow the fire of love,
   Soft re -- puls -- es, kind dis -- dain -- ing,
@@ -194,7 +194,7 @@ wordsSingleB = \lyricmode {
 }
   
 wordsMidiB = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Fair" "est " "Isle, " "all " "isles " ex cell "ing, "
   "\nSeat " "of " pleas "ures " "and " "of " "loves, "
   "\nVen" "us " "here " "will " "choose " "her " dwell "ing, "
@@ -204,7 +204,7 @@ wordsMidiB = \lyricmode {
   "\nJeal" ous "y " "that " pois "ons " pass "ion, "
   "\nAnd " des "pair " "that " "dies " "for " "love.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nGen" "tle " mur "murs, " "sweet " com plain "ing, "
   "\nSighs " "that " "blow " "the " "fire " "of " "love, "
   "\nSoft " re puls "es, " "kind " dis dain "ing, "

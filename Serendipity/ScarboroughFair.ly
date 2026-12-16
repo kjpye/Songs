@@ -1,4 +1,4 @@
-\version "2.25.9"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 \include "articulate.ly"
@@ -377,7 +377,7 @@ wordsSopAbove = \lyricmode {
 
   And then she'll _ _ _ _ _ _
 
-  \set stanza = "3."
+  \stanza "3."
   Oh, will you find me an ac -- re of land, __
   Pars -- ley, sage, rose -- ma -- ry and thyme
   _ _ _ _ _ _ _ _
@@ -393,7 +393,7 @@ wordsSopAbove = \lyricmode {
 }
 
 wordsSopBelow = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Are you goin' to Scar -- bo -- rough Fair? __
   Pars -- ley, sage, rose -- ma -- ry,
   rose -- ma -- ry and thyme;
@@ -408,14 +408,14 @@ wordsSopBelow = \lyricmode {
   Be -- tween the sea -- foam and the sea sand __
   or nev -- er be a true lov -- er of mine. __
 
-  \set stanza = "4."
+  \stanza "4."
   Oh, will you plow __ it with a sheep's horn, __
   Pars -- ley, sage, rose -- ma -- ry,
   rose -- ma -- ry and thyme;
   And sow it all with one pep -- per corn, __
   Or nev -- er be a true lov -- er of mine. __
 
-  \set stanza = "5."
+  \stanza "5."
   And when you've done and fin -- ished your work, __
   Pars -- ley, sage, rose -- ma -- ry,
   rose -- ma -- ry and thyme;
@@ -424,7 +424,7 @@ wordsSopBelow = \lyricmode {
 }
 
 wordsSopI = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Are you goin' to Scar -- bo -- rough Fair? __
   Pars -- ley, sage, rose -- ma -- ry and thyme;
   Re -- mem -- ber me to one who lives there, __
@@ -433,19 +433,19 @@ wordsSopI = \lyricmode {
 
   And then she'll be a true love of mine. __
 
-  \set stanza = "3."
+  \stanza "3."
   Oh, will you find me an ac -- re of land, __
   Pars -- ley, sage, rose -- ma -- ry and thyme;
   Be -- tween the sea -- foam and the sea sand __
   or nev -- er be a true lov -- er of mine. __
 
-  \set stanza = "4."
+  \stanza "4."
   Oh, will you plow it with a sheep's horn, __
   Pars -- ley, sage, rose -- ma -- ry and thyme;
   And sow it all with one pep -- per corn, __
   Or nev -- er be a true lov -- er of mine. __
 
-  \set stanza = "5."
+  \stanza "5."
   And when you've done and fin -- ished your work, __
   Pars -- ley, sage, rose -- ma -- ry and thyme;
 
@@ -453,7 +453,7 @@ wordsSopI = \lyricmode {
 }
 
 wordsSopIMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Are " "you " "goin' " "to " Scar bo "rough " Fair?
   "\nPars" "ley, " "sage, " rose ma "ry " "and " "thyme; "
   "\nRe" mem "ber " "me " "to " "one " "who " "lives " "there, " 
@@ -467,13 +467,13 @@ wordsSopIMidi = \lyricmode {
   "\nBe" "tween " "the " sea "foam " "and " "the " "sea " "sand " 
   "\nor " nev "er " "be " "a " "true " lov "er " "of " "mine. " 
 
-  \set stanza = "4."
+  \stanza "4."
   "\nOh, " "will " "you " "plow "  "it " "with " "a " "sheep's " "horn, " 
   "\nPars" "ley, " "sage, " rose ma "ry " "and " "thyme; "
   "\nAnd " "sow " "it " "all " "with " "one " pep "per " "corn, " 
   "\nOr " nev "er " "be " "a " "true " lov "er " "of " "mine. " 
 
-  \set stanza = "5."
+  \stanza "5."
   "\nAnd " "when " "you've " "done " "and " fin "ished " "your " "work, " 
   "\nPars" "ley, " "sage, " rose ma "ry " "and " "thyme; "
 
@@ -481,7 +481,7 @@ wordsSopIMidi = \lyricmode {
 }
 
 wordsSopII = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Are " "you " "goin' " "to " Scar bo "rough " "Fair? " 
   "\nPars" "ley, " "sage, " rose ma "ry, "
   "\nrose" ma "ry " "and " "thyme; "
@@ -496,14 +496,14 @@ wordsSopII = \lyricmode {
   "\nBe" "tween " "the " sea "foam " "and " "the " "sea " "sand " 
   "\nor " nev "er " "be " "a " "true " lov "er " "of " "mine. " 
 
-  \set stanza = "4."
+  \stanza "4."
   "\nOh, " "will " "you " "plow "  "it " "with " "a " "sheep's " "horn, " 
   "\nPars" "ley, " "sage, " rose ma "ry, "
   "\nrose" ma "ry " "and " "thyme; "
   "\nAnd " "sow " "it " "all " "with " "one " pep "per " "corn, " 
   "\nOr " nev "er " "be " "a " "true " lov "er " "of " "mine. " 
 
-  \set stanza = "5."
+  \stanza "5."
   "\nAnd " "when " "you've " "done " "and " fin "ished " "your " "work, " 
   "\nPars" "ley, " "sage, " rose ma "ry, "
   "\nrose" ma "ry " "and " "thyme; "
@@ -512,7 +512,7 @@ wordsSopII = \lyricmode {
 }
 
 wordsSopIIMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Are " "you " "goin' " "to " Scar bo "rough " "Fair? " 
   "\nPars" "ley, " "sage, " rose ma "ry, "
   "\nrose" ma "ry " "and " "thyme; "
@@ -527,14 +527,14 @@ wordsSopIIMidi = \lyricmode {
   "\nBe" "tween " "the " sea "foam " "and " "the " "sea " "sand " 
   "\nor " nev "er " "be " "a " "true " lov "er " "of " "mine. " 
 
-  \set stanza = "4."
+  \stanza "4."
   "\nOh, " "will " "you " "plow "  "it " "with " "a " "sheep's " "horn, " 
   "\nPars" "ley, " "sage, " rose ma "ry, "
   "\nrose" ma "ry " "and " "thyme; "
   "\nAnd " "sow " "it " "all " "with " "one " pep "per " "corn, " 
   "\nOr " nev "er " "be " "a " "true " lov "er " "of " "mine. " 
 
-  \set stanza = "5."
+  \stanza "5."
   "\nAnd " "when " "you've " "done " "and " fin "ished " "your " "work, " 
   "\nPars" "ley, " "sage, " rose ma "ry, "
   "\nrose" ma "ry " "and " "thyme; "
@@ -647,13 +647,13 @@ alto = \relative {
 }
 
 wordsAlto = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Are you goin' to Scar -- bo -- rough Fair? __
   Pars -- ley, sage, rose -- ma -- ry and thyme __
   Re -- mem -- ber me to one who lives there, __
   For once "(s)he" was a true love of mine. __
 
-  \set stanza = "2."
+  \stanza "2."
   Tell her to make me a cam -- bric shirt, __
   Pars -- ley, sage, rose -- ma -- ry and thyme
   One with no seams or fine nee -- dle work,
@@ -663,7 +663,7 @@ wordsAlto = \lyricmode {
 
   Ah, __
   
-  \set stanza = "4."
+  \stanza "4."
   Oh, will you plow it with a sheep's horn,
   Pars -- ley, sage, rose -- ma -- ry and thyme;
   And sow it all with one pep -- per corn, __
@@ -676,13 +676,13 @@ wordsAlto = \lyricmode {
 }
 
 wordsAltoMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Are " "you " "goin' " "to " Scar bo "rough " "Fair? " 
   "\nPars" "ley, " "sage, " rose ma "ry " "and " "thyme " 
   "\nRe" mem "ber " "me " "to " "one " "who " "lives " "there, " 
   "\nFor " "once " "(s)he " "was " "a " "true " "love " "of " "mine. " 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nTell " "her " "to " "make " "me " "a " cam "bric " "shirt, " 
   "\nPars" "ley, " "sage, " rose ma "ry " "and " "thyme "
   "\nOne " "with " "no " "seams " "or " "fine " nee "dle " "work, "
@@ -692,7 +692,7 @@ wordsAltoMidi = \lyricmode {
 
   "\nAh, " 
   
-  \set stanza = "4."
+  \stanza "4."
   "\nOh, " "will " "you " "plow " "it " "with " "a " "sheep's " "horn, "
   "\nPars" "ley, " "sage, " rose ma "ry " "and " "thyme; "
   "\nAnd " "sow " "it " "all " "with " "one " pep "per " "corn, " 

@@ -1,4 +1,4 @@
-\version "2.25.16"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -189,7 +189,7 @@ wordsWomen = \lyricmode {
   The ring -- er looks a -- round and is beat -- en by a blow
   And curs -- es the old snag -- ger with the blue bel -- lied Joe. __
 
-  \set stanza = "1."
+  \stanza "1."
   Out on the board the old shear -- er stands,
   Grasp -- ing his shears in his thin bon -- y hands,
   Fixed is his gaze on a blue -- bel -- lied Joe,
@@ -199,7 +199,7 @@ wordsWomen = \lyricmode {
   The ring -- er looks a -- round and is beat -- en by a blow
   And curs -- es the old snag -- ger with the blue bel -- lied Joe. __
 
-  \set stanza = "2."
+  \stanza "2."
   In the mid -- dle of the floor in his cane -- bot -- tomed chair
   is the boss of the board, with eyes ev -- 'ry -- where;
   Notes well each fleece as it comes to the screen,
@@ -239,7 +239,7 @@ wordsWomenSingle = \lyricmode {
   The ring -- er looks a -- round and is beat -- en by a blow
   And curs -- es the old snag -- ger with the blue bel -- lied Joe. __
 
-  \set stanza = "1."
+  \stanza "1."
   Out on the board the old shear -- er stands,
   Grasp -- ing his shears in his thin bon -- y hands,
   Fixed is his gaze on a blue -- bel -- lied Joe,
@@ -249,7 +249,7 @@ wordsWomenSingle = \lyricmode {
   The ring -- er looks a -- round and is beat -- en by a blow
   And curs -- es the old snag -- ger with the blue bel -- lied Joe. __
 
-  \set stanza = "2."
+  \stanza "2."
   In the mid -- dle of the floor in his cane -- bot -- tomed chair
   is the boss of the board, with eyes ev -- ’ry -- where;
   Notes well each fleece as it comes to the screen,
@@ -292,7 +292,7 @@ wordsWomenMidi = \lyricmode {
   "\nThe " ring "er " "looks " a "round " "and " "is " beat "en " "by " "a " "blow "
   "\nAnd " curs "es " "the " "old " snag "ger " "with " "the " "blue " bel "lied " "Joe. " 
 
-  \set stanza = "1."
+  \stanza "1."
   "\nOut " "on " "the " "board " "the " "old " shear "er " "stands, "
   "\nGrasp" "ing " "his " "shears " "in " "his " "thin " bon "y " "hands, "
   "\nFixed " "is " "his " "gaze " "on " "a " blue bel "lied " "Joe, "
@@ -302,7 +302,7 @@ wordsWomenMidi = \lyricmode {
   "\nThe " ring "er " "looks " a "round " "and " "is " beat "en " "by " "a " "blow "
   "\nAnd " curs "es " "the " "old " snag "ger " "with " "the " "blue " bel "lied " "Joe. " 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nIn " "the " mid "dle " "of " "the " "floor " "in " "his " cane bot "tomed " "chair "
   "\nis " "the " "boss " "of " "the " "board, " "with " "eyes " ev ’ry "where; "
   "\nNotes " "well " "each " "fleece " "as " "it " "comes " "to " "the " "screen, "
@@ -514,7 +514,7 @@ wordsTenorOne = \lyricmode {
   The ring -- er looks a -- round and is beat -- en by a blow
   And curs -- es the old snag -- ger with the blue bel -- lied Joe. __
 
-  \set stanza = "1."
+  \stanza "1."
   Out on the board the old shear -- er stands,
   Grasp -- ing his shears in his thin bon -- y hands,
   Fixed is his gaze on a blue -- bel -- lied Joe,
@@ -524,13 +524,13 @@ wordsTenorOne = \lyricmode {
   The ring -- er looks a -- round and is beat -- en by a blow
   And curs -- es the old snag -- ger with the blue bel -- lied Joe. __
 
-  \set stanza = "2."
+  \stanza "2."
   In the mid -- dle of the floor in his cane -- bot -- tomed chair
   is the boss of the board, with eyes ev -- 'ry -- where;
   Notes well each fleece as it comes to the screen,
   Pay -- ing strict at -- ten -- tion if it's tak -- en off clean.
 
-  \set stanza = "3."
+  \stanza "3."
   The Co -- lo -- ni -- al ex -- per -- ience man, __
   he is there, of course,
   With his shin -- y leg -- gin's, just of his horse,
@@ -552,7 +552,7 @@ wordsTenorOne = \lyricmode {
   The ring -- er looks a -- round and is beat -- en by a blow
   And curs -- es the old snag -- ger with the blue bel -- lied Joe. __
 
-  \set stanza = "5."
+  \stanza "5."
   Shear -- ing is all \nom o -- ver and we've \yesm all got our cheques,
   Roll up your swag, \nom we're all \yesm off on the tracks,
   The first pub we \nom come to \yesm it's there we'll have a \nom spree,
@@ -571,7 +571,7 @@ wordsTenorTwo = \lyricmode {
   Click, click, click, click, click, click, click, click,
   Glo -- ry he'll get down on \nom it, ere he stirs a peg. \yesm
   \repeat unfold 37 _
-  \set stanza = "7."
+  \stanza "7."
   There we leave him stand -- ing __ \nom ‘shout -- ing’ \yesm for all hands,
   Whilst all a -- round him, \nom ev -- 'ry \yesm shoot -- er stands,
   His \nom eyes are \yesm on the cask, __ which now is low'r -- ing fast, __
@@ -584,7 +584,7 @@ wordsTenorSingle = \lyricmode {
   The ring -- er looks a -- round and is beat -- en by a blow
   And curs -- es the old snag -- ger with the blue bel -- lied Joe. __
 
-  \set stanza = "1."
+  \stanza "1."
   Out on the board the old shear -- er stands,
   Grasp -- ing his shears in his thin bon -- y hands,
   Fixed is his gaze on a blue -- bel -- lied Joe,
@@ -594,13 +594,13 @@ wordsTenorSingle = \lyricmode {
   The ring -- er looks a -- round and is beat -- en by a blow
   And curs -- es the old snag -- ger with the blue bel -- lied Joe. __
 
-  \set stanza = "2."
+  \stanza "2."
   In the mid -- dle of the floor in his cane -- bot -- tomed chair
   is the boss of the board, with eyes ev -- 'ry -- where;
   Notes well each fleece as it comes to the screen,
   Pay -- ing strict at -- ten -- tion if it's tak -- en off clean.
 
-  \set stanza = "3."
+  \stanza "3."
   The Co -- lo -- ni -- al ex -- per -- ience man, __
   he is there, of course,
   With his shin -- y leg -- gin's, just of his horse,
@@ -622,7 +622,7 @@ wordsTenorSingle = \lyricmode {
   The ring -- er looks a -- round and is beat -- en by a blow
   And curs -- es the old snag -- ger with the blue bel -- lied Joe. __
 
-  \set stanza = "5."
+  \stanza "5."
   Shear -- ing is all \nom o -- ver and we've \yesm all got our cheques,
   Roll up your swag, \nom we're all \yesm off on the tracks,
   The first pub we \nom come to \yesm it's there we'll have a \nom spree,
@@ -637,7 +637,7 @@ wordsTenorSingle = \lyricmode {
   The ring -- er looks a -- round and is beat -- en by a blow
   And curs -- es the old snag -- ger with the blue bel -- lied Joe. __
   
-  \set stanza = "7."
+  \stanza "7."
   There we leave him stand -- ing __ \nom ‘shout -- ing’ \yesm for all hands,
   Whilst all a -- round him, \nom ev -- 'ry \yesm shoot -- er stands,
   His \nom eyes are \yesm on the cask, __ which now is low'r -- ing fast, __
@@ -656,7 +656,7 @@ wordsTenorMidi = \lyricmode {
   "\nThe " ring "er " "looks " a "round " "and " "is " beat "en " "by " "a " "blow "
   "\nAnd " curs "es " "the " "old " snag "ger " "with " "the " "blue " bel "lied " "Joe. " 
 
-  \set stanza = "1."
+  \stanza "1."
   "\nOut " "on " "the " "board " "the " "old " shear "er " "stands, "
   "\nGrasp" "ing " "his " "shears " "in " "his " "thin " bon "y " "hands, "
   "\nFixed " "is " "his " "gaze " "on " "a " blue bel "lied " "Joe, "
@@ -666,13 +666,13 @@ wordsTenorMidi = \lyricmode {
   "\nThe " ring "er " "looks " a "round " "and " "is " beat "en " "by " "a " "blow "
   "\nAnd " curs "es " "the " "old " snag "ger " "with " "the " "blue " bel "lied " "Joe. " 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nIn " "the " mid "dle " "of " "the " "floor " "in " "his " cane bot "tomed " "chair "
   "\nis " "the " "boss " "of " "the " "board, " "with " "eyes " ev 'ry "where; "
   "\nNotes " "well " "each " "fleece " "as " "it " "comes " "to " "the " "screen, "
   "\nPay" "ing " "strict " at ten "tion " "if " "it's " tak "en " "off " "clean. "
 
-  \set stanza = "3."
+  \stanza "3."
   "\nThe " Co lo ni "al " ex per "ience " "man, " 
   "\nhe " "is " "there, " "of " "course, "
   "\nWith " "his " shin "y " leg "gin's, " "just " "of " "his " "horse, "
@@ -694,7 +694,7 @@ wordsTenorMidi = \lyricmode {
   "\nThe " ring "er " "looks " a "round " "and " "is " beat "en " "by " "a " "blow "
   "\nAnd " curs "es " "the " "old " snag "ger " "with " "the " "blue " bel "lied " "Joe. " 
 
-  \set stanza = "5."
+  \stanza "5."
   "\nShear" "ing " "is " "all " \nom o "ver " "and " "we've " \yesm "all " "got " "our " "cheques, "
   "\nRoll " "up " "your " "swag, " \nom "we're " "all " \yesm "off " "on " "the " "tracks, "
   "\nThe " "first " "pub " "we " \nom "come " "to " \yesm "it's " "there " "we'll " "have " "a " \nom "spree, "
@@ -709,7 +709,7 @@ wordsTenorMidi = \lyricmode {
   "\nThe " ring "er " "looks " a "round " "and " "is " beat "en " "by " "a " "blow "
   "\nAnd " curs "es " "the " "old " snag "ger " "with " "the " "blue " bel "lied " "Joe. " 
   
-  \set stanza = "7."
+  \stanza "7."
   "\nThere " "we " "leave " "him " stand "ing "  \nom ‘shout "ing’ " \yesm "for " "all " "hands, "
   "\nWhilst " "all " a "round " "him, " \nom ev "'ry " \yesm shoot "er " "stands, "
   "\nHis " \nom "eyes " "are " \yesm "on " "the " "cask, "  "which " "now " "is " low'r "ing " "fast, " 
@@ -839,7 +839,7 @@ wordsBassOne = \lyricmode {
   The ring -- er looks a -- round and is beat -- en by a blow
   And curs -- es the old snag -- ger with the blue bel -- lied Joe. __
 
-  \set stanza = "1."
+  \stanza "1."
   Out on the board the old shear -- er stands,
   Grasp -- ing his shears in his thin bon -- y hands,
   Fixed is his gaze on a blue -- bel -- lied Joe,
@@ -849,13 +849,13 @@ wordsBassOne = \lyricmode {
   The ring -- er looks a -- round and is beat -- en by a blow
   And curs -- es the old snag -- ger with the blue bel -- lied Joe. __
 
-  \set stanza = "2."
+  \stanza "2."
   In the mid -- dle of the floor in his cane -- bot -- tomed chair
   is the boss of the board, with eyes ev -- 'ry -- where;
   Notes well each fleece as it comes to the screen,
   Pay -- ing strict at -- ten -- tion if it's tak -- en off clean.
 
-  \set stanza = "3."
+  \stanza "3."
   The Co -- lo -- ni -- al ex -- per -- ience man, __
   he is there, of course,
   With his shin -- y leg -- gin's, just of his horse,
@@ -867,7 +867,7 @@ wordsBassOne = \lyricmode {
   The ring -- er looks a -- round and is beat -- en by a blow
   And curs -- es the old snag -- ger with the blue bel -- lied Joe. __
 
-  \set stanza = "4."
+  \stanza "4."
   The tar boy is \nom there and a -- wait -- ing \yesm in de -- mand,
   \nom With his \yesm black -- en'd tar -- pot __ \nom and his \yesm tar -- ry hand,
   Sees one old sheep with a \nom cut up -- on \yesm his back,
@@ -878,7 +878,7 @@ wordsBassOne = \lyricmode {
   The ring -- er looks a -- round and is beat -- en by a blow
   And curs -- es the old snag -- ger with the blue bel -- lied Joe. __
 
-  \set stanza = "5."
+  \stanza "5."
   Shear -- ing is all \nom o -- ver and we've \yesm all got our cheques,
   Roll up your swag, \nom we're all \yesm off on the tracks,
   The first pub we \nom come to \yesm it's there we'll have a \nom spree,
@@ -898,7 +898,7 @@ wordsBassTwo = \lyricmode {
   Fixed is his gaze on a green paint -- ed keg,
   Glo -- ry he'll get down on \nom it, ere he stirs a peg. \yesm
   \repeat unfold 37 _
-  \set stanza = "7."
+  \stanza "7."
   There we leave him stand -- ing __ \nom ‘shout -- ing’ \yesm for all hands,
   Whilst all a -- round him, \nom ev -- 'ry \yesm shoot -- er stands,
   His \nom eyes are \yesm on the cask, __ which now is low'r -- ing fast, __
@@ -911,7 +911,7 @@ wordsBassSingle = \lyricmode {
   The ring -- er looks a -- round and is beat -- en by a blow
   And curs -- es the old snag -- ger with the blue bel -- lied Joe. __
 
-  \set stanza = "1."
+  \stanza "1."
   Out on the board the old shear -- er stands,
   Grasp -- ing his shears in his thin bon -- y hands,
   Fixed is his gaze on a blue -- bel -- lied Joe,
@@ -921,13 +921,13 @@ wordsBassSingle = \lyricmode {
   The ring -- er looks a -- round and is beat -- en by a blow
   And curs -- es the old snag -- ger with the blue bel -- lied Joe. __
 
-  \set stanza = "2."
+  \stanza "2."
   In the mid -- dle of the floor in his cane -- bot -- tomed chair
   is the boss of the board, with eyes ev -- 'ry -- where;
   Notes well each fleece as it comes to the screen,
   Pay -- ing strict at -- ten -- tion if it's tak -- en off clean.
 
-  \set stanza = "3."
+  \stanza "3."
   The Co -- lo -- ni -- al ex -- per -- ience man, __
   he is there, of course,
   With his shin -- y leg -- gin's, just of his horse,
@@ -939,7 +939,7 @@ wordsBassSingle = \lyricmode {
   The ring -- er looks a -- round and is beat -- en by a blow
   And curs -- es the old snag -- ger with the blue bel -- lied Joe. __
 
-  \set stanza = "4."
+  \stanza "4."
   The tar boy is \nom there and a -- wait -- ing \yesm in de -- mand,
   \nom With his \yesm black -- en'd tar -- pot __ \nom and his \yesm tar -- ry hand,
   Sees one old sheep with a \nom cut up -- on \yesm his back,
@@ -950,13 +950,13 @@ wordsBassSingle = \lyricmode {
   The ring -- er looks a -- round and is beat -- en by a blow
   And curs -- es the old snag -- ger with the blue bel -- lied Joe. __
 
-  \set stanza = "5."
+  \stanza "5."
   Shear -- ing is all \nom o -- ver and we've \yesm all got our cheques,
   Roll up your swag, \nom we're all \yesm off on the tracks,
   The first pub we \nom come to \yesm it's there we'll have a \nom spree,
   And \yesm ev -- 'ry -- one that \nom comes a -- \yesm long it's “Come and drink with me!”
 
-  \set stanza = "6."
+  \stanza "6."
   Down by the bar __ the old __ shear -- er stands,
   Grasp -- ing his glass \nom in his \yesm thin __ bon -- y hands,
   Fixed is his gaze on a green paint -- ed keg,
@@ -967,7 +967,7 @@ wordsBassSingle = \lyricmode {
   The ring -- er looks a -- round and is beat -- en by a blow
   And curs -- es the old snag -- ger with the blue bel -- lied Joe. __
 
-  \set stanza = "7."
+  \stanza "7."
   There we leave him stand -- ing __ \nom ‘shout -- ing’ \yesm for all hands,
   Whilst all a -- round him, \nom ev -- 'ry \yesm shoot -- er stands,
   His \nom eyes are \yesm on the cask, __ which now is low'r -- ing fast, __
@@ -986,7 +986,7 @@ wordsBassMidi = \lyricmode {
   "\nThe " ring "er " "looks " a "round " "and " "is " beat "en " "by " "a " "blow "
   "\nAnd " curs "es " "the " "old " snag "ger " "with " "the " "blue " bel "lied " "Joe. " 
 
-  \set stanza = "1."
+  \stanza "1."
   "\nOut " "on " "the " "board " "the " "old " shear "er " "stands, "
   "\nGrasp" "ing " "his " "shears " "in " "his " "thin " bon "y " "hands, "
   "\nFixed " "is " "his " "gaze " "on " "a " blue bel "lied " "Joe, "
@@ -996,13 +996,13 @@ wordsBassMidi = \lyricmode {
   "\nThe " ring "er " "looks " a "round " "and " "is " beat "en " "by " "a " "blow "
   "\nAnd " curs "es " "the " "old " snag "ger " "with " "the " "blue " bel "lied " "Joe. " 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nIn " "the " mid "dle " "of " "the " "floor " "in " "his " cane bot "tomed " "chair "
   "\nis " "the " "boss " "of " "the " "board, " "with " "eyes " ev 'ry "where; "
   "\nNotes " "well " "each " "fleece " "as " "it " "comes " "to " "the " "screen, "
   "\nPay" "ing " "strict " at ten "tion " "if " "it's " tak "en " "off " "clean. "
 
-  \set stanza = "3."
+  \stanza "3."
   "\nThe " Co lo ni "al " ex per "ience " "man, " 
   "\nhe " "is " "there, " "of " "course, "
   "\nWith " "his " shin "y " leg "gin's, " "just " "of " "his " "horse, "
@@ -1014,7 +1014,7 @@ wordsBassMidi = \lyricmode {
   "\nThe " ring "er " "looks " a "round " "and " "is " beat "en " "by " "a " "blow "
   "\nAnd " curs "es " "the " "old " snag "ger " "with " "the " "blue " bel "lied " "Joe. " 
 
-  \set stanza = "4."
+  \stanza "4."
   "\nThe " "tar " "boy " "is " \nom "there " "and " a wait "ing " \yesm "in " de "mand, "
   \nom With his \yesm black -- en'd tar -- pot __ \nom and his \yesm tar -- ry hand,
   "\nSees " "one " "old " "sheep " "with " "a " \nom "cut " up "on " \yesm "his " "back, "
@@ -1025,13 +1025,13 @@ wordsBassMidi = \lyricmode {
   "\nThe " ring "er " "looks " a "round " "and " "is " beat "en " "by " "a " "blow "
   "\nAnd " curs "es " "the " "old " snag "ger " "with " "the " "blue " bel "lied " "Joe. " 
 
-  \set stanza = "5."
+  \stanza "5."
   "\nShear" "ing " "is " "all " \nom o "ver " "and " "we've " \yesm "all " "got " "our " "cheques, "
   "\nRoll " "up " "your " "swag, " \nom "we're " "all " \yesm "off " "on " "the " "tracks, "
   "\nThe " "first " "pub " "we " \nom "come " "to " \yesm "it's " "there " "we'll " "have " "a " \nom "spree, "
   "\nAnd " \yesm ev 'ry "one " "that " \nom "comes " a \yesm "long " "it's " "“Come " "and " "drink " "with " "me!” "
 
-  \set stanza = "6."
+  \stanza "6."
   "\nDown " "by " "the " "bar "  "the " "old "  shear "er " "stands, "
   "\nGrasp" "ing " "his " "glass " \nom "in " "his " \yesm "thin "  bon "y " "hands, "
   "\nFixed " "is " "his " "gaze " "on " "a " "green " paint "ed " "keg, "
@@ -1042,7 +1042,7 @@ wordsBassMidi = \lyricmode {
   "\nThe " ring "er " "looks " a "round " "and " "is " beat "en " "by " "a " "blow "
   "\nAnd " curs "es " "the " "old " snag "ger " "with " "the " "blue " bel "lied " "Joe. " 
 
-  \set stanza = "7."
+  \stanza "7."
   "\nThere " "we " "leave " "him " stand "ing "  \nom ‘shout "ing’ " \yesm "for " "all " "hands, "
   "\nWhilst " "all " a "round " "him, " \nom ev "'ry " \yesm shoot "er " "stands, "
   "\nHis " \nom "eyes " "are " \yesm "on " "the " "cask, "  "which " "now " "is " low'r "ing " "fast, " 

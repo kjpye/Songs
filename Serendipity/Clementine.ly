@@ -1,4 +1,4 @@
-\version "2.25.13"
+\version "2.27.6"
 
 \include "kjp.ly"
 
@@ -136,7 +136,7 @@ basMin = \relative c' {
 }
 
 chorus = \lyricmode {
-%  \set stanza = "All"
+%  \stanza "All"
   Oh, my darl -- ing, oh, my darl -- ing,
   Oh, my darl -- ing Clem -- en -- tine,
   Thou art lost and gone for ev -- er,
@@ -144,7 +144,7 @@ chorus = \lyricmode {
 }
 
 verseOne = \lyricmode {
-  \set stanza = "Men 1."
+  \stanza "Men 1."
   In a cav -- ern, by a can -- yon,
   Ex -- ca -- vat -- ing for a mine,
   Dwelt a min -- er, for -- ty -- nin -- er,
@@ -152,7 +152,7 @@ verseOne = \lyricmode {
 }
 
 verseTwo = \lyricmode {
-  \set stanza = "Robert 2."
+  \stanza "Robert 2."
   Light she was, and like a fai -- ry
   And her shoes were num -- ber nine,
   Her -- ring box -- es with -- out top -- ses,
@@ -160,7 +160,7 @@ verseTwo = \lyricmode {
 }
 
 verseThree = \lyricmode {
-  \set stanza = "Diane 3."
+  \stanza "Diane 3."
   Drove she duck -- lings to the wat -- er,
   Ev -- ery morn -- ing just at nine,
   Struck her foot a -- gainst a splint -- er,
@@ -168,7 +168,7 @@ verseThree = \lyricmode {
 }
 
 verseFour = \lyricmode {
-  \set stanza = "Kevin 4."
+  \stanza "Kevin 4."
   Ros -- y lips a -- bove the wat -- er,
   Blow -- ing bub -- bles might -- y fine,
   But, al -- as I was no swim -- mer,
@@ -176,7 +176,7 @@ verseFour = \lyricmode {
 }
 
 verseFive = \lyricmode {
-  \set stanza = "Geoff 5."
+  \stanza "Geoff 5."
   How I missed her! How I missed her!
   How I missed my Clem -- ent -- ine,
   But I kissed her lit -- tle sis -- ter,
@@ -184,7 +184,7 @@ verseFive = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "Men 1."
+  \stanza "Men 1."
   "[Men] In " "a " cav "ern, " "by " "a " can "yon, "
   "\nEx" ca vat "ing " "for " "a " "mine, "
   "\nDwelt " "a " min "er, " for ty nin "er, "
@@ -194,7 +194,7 @@ wordsMidi = \lyricmode {
   "\nThou " "art " "lost " "and " "gone " "for " ev "er, "
   "\nDread" "ful " sor "ry, " Clem ent "ine.\n"
 
-  \set stanza = "Robert 2."
+  \stanza "Robert 2."
   "\n[Robert] Light " "she " "was, " "and " "like " "a " fai "ry "
   "\nAnd " "her " "shoes " "were " num "ber " "nine, "
   "\nHer" "ring " box "es " with "out " top "ses, "
@@ -204,7 +204,7 @@ wordsMidi = \lyricmode {
   "\nThou " "art " "lost " "and " "gone " "for " ev "er, "
   "\nDread" "ful " sor "ry, " Clem ent "ine.\n"
 
-  \set stanza = "Diane 3."
+  \stanza "Diane 3."
   "\n[Diane] Drove " "she " duck "lings " "to " "the " wat "er, "
   "\nEv" "ery " morn "ing " "just " "at " "nine, "
   "\nStruck " "her " "foot " a "gainst " "a " splint "er, "
@@ -214,7 +214,7 @@ wordsMidi = \lyricmode {
   "\nThou " "art " "lost " "and " "gone " "for " ev "er, "
   "\nDread" "ful " sor "ry, " Clem ent "ine.\n"
 
-  \set stanza = "Kevin 4."
+  \stanza "Kevin 4."
   "\n[Kevin] Ros" "y " "lips " a "bove " "the " wat "er, "
   "\nBlow" "ing " bub "bles " might "y " "fine, "
   "\nBut, " al "as " "I " "was " "no " swim "mer, "
@@ -224,7 +224,7 @@ wordsMidi = \lyricmode {
   "\nThou " "art " "lost " "and " "gone " "for " ev "er, "
   "\nDread" "ful " sor "ry, " Clem ent "ine.\n"
 
-  \set stanza = "Geoff 5."
+  \stanza "Geoff 5."
   "\n[Geoff] How " "I " "missed " "her! " "How " "I " "missed " "her! "
   "\nHow " "I " "missed " "my " Clem ent "ine, "
   "\nBut " "I " "kissed " "her " lit "tle " sis "ter, "

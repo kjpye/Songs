@@ -1,4 +1,4 @@
-\version "2.22.0"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 \include "articulate.ly"
@@ -90,7 +90,7 @@ chorus = \lyricmode {
 }
 
 wordsSopTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   To her then yield thy shafts and bow,
   That can com -- mand af -- fec -- tions so:
   Love is free,
@@ -108,7 +108,7 @@ wordsSopMidi = \lyricmode {
   "\nShe, " "she, " "she, " "she, " "she, " "she " "and " on "ly " "she, "
   "\nShe " on "ly " "queen " "of " "love " "and " beau "ty.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nTo " "her " "then " "yield " "thy " "shafts " "and " "bow,\n"
   "\nThat " "can " com "mand " af fec "tions " "so: "
   "\nLove " "is " "free, "
@@ -141,7 +141,7 @@ wordsAltoOne = \lyricmode {
 }
 
 wordsAltoTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   To her then yield thy shafts and bow,
   That can com -- mand af -- fec -- tions so:
   Love is free,
@@ -159,7 +159,7 @@ wordsAltoMidi = \lyricmode {
   "\nShe, " "she, " "she, " "she, " "she, " "she, " "she " "and " on "ly " "she, "
   "\nShe " on "ly " "queen " "of " "love " "and " beau "ty.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nTo " "her " "then " "yield " "thy " "shafts " "and " "bow, "
   "\nThat " "can " com "mand " af fec "tions " "so: "
   "\nLove " "is " "free, "
@@ -192,7 +192,7 @@ wordsTenorOne = \lyricmode {
 }
 
 wordsTenorTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   To her then yield thy shafts and bow,
   That can com -- mand af -- fec -- tions so:
   Love is free,
@@ -210,7 +210,7 @@ wordsTenorMidi = \lyricmode {
   "\nShe, " "she, " "she, " "she, " "she, " "she " "and " on "ly " "she, "
   "\nShe " on "ly " "queen " "of " "love " "and " beau "ty.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nTo " "her " "then " "yield " "thy " "shafts " "and " "bow, "
   "\nThat " "can " com "mand " af fec "tions " "so: "
   "\nLove " "is " "free, "
@@ -247,7 +247,7 @@ chorusBass = \lyricmode {
 }
 
 wordsBassTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   To her then yield thy shafts and bow,
   That can com -- mand af -- fec -- tions so:
   Love is free,
@@ -265,7 +265,7 @@ wordsBassMidi = \lyricmode {
   "\nShe, " "she, " "she, " "she, " "she, " "she, " "she " "and " on "ly " "she, "
   "\nShe " on "ly " "queen " "of " "love " "and " beau "ty.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nTo " "her " "then " "yield " "thy " "shafts " "and " "bow, "
   "\nThat " "can " com "mand " af fec "tions " "so: "
   "\nLove " "is " "free, "

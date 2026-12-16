@@ -1,4 +1,4 @@
-\version "2.25.26"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -191,7 +191,7 @@ dynamicsBass = {
 }
 
 wordsSopOne = \lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   Come a -- gain! sweet love doth now in -- vite
   Thy grac -- es, that re -- frain
   To do me due de -- light;
@@ -202,7 +202,7 @@ wordsSopOne = \lyricmode {
 }
 
 wordsSopTwo = \lyricmode {
-  \set stanza = "2. "
+  \stanza "2. "
   Come a -- gain! that I may cease to mourn
   Through thy un -- kind dis -- dain:
   For now, left and for -- lorn,
@@ -213,7 +213,7 @@ wordsSopTwo = \lyricmode {
 }
 
 wordsSopThree = \lyricmode {
-  \set stanza = "3. "
+  \stanza "3. "
   Gen -- tle Love, draw forth thy wound -- ing dart,
   Thou canst not pierce her heart:
   For I, that do ap -- prove
@@ -250,7 +250,7 @@ wordsSopMidi = \lyricmode {
 }
 
 wordsAltoOne = \lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   Come a -- gain! sweet love doth now in -- vite
   Thy grac -- es, that re -- frain
   To do me due de -- light;
@@ -261,7 +261,7 @@ wordsAltoOne = \lyricmode {
 }
 
 wordsAltoTwo = \lyricmode {
-  \set stanza = "2. "
+  \stanza "2. "
   Come a -- gain! that I may cease to mourn
   Through thy un -- kind dis -- dain:
   For now, left and for -- lorn,
@@ -272,7 +272,7 @@ wordsAltoTwo = \lyricmode {
 }
 
 wordsAltoThree = \lyricmode {
-  \set stanza = "3. "
+  \stanza "3. "
   Gen -- tle Love, draw forth thy wound -- ing dart,
   Thou canst not pierce her heart:
   For I, that do ap -- prove
@@ -309,7 +309,7 @@ wordsAltoMidi = \lyricmode {
 }
 
 wordsTenorOne = \lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   Come a -- gain! sweet love doth now in -- vite
   Thy grac -- es, that re -- frain
   To do me due de -- light;
@@ -320,7 +320,7 @@ wordsTenorOne = \lyricmode {
 }
 
 wordsTenorTwo = \lyricmode {
-  \set stanza = "2. "
+  \stanza "2. "
   Come a -- gain! that I may cease to mourn
   Through thy un -- kind dis -- dain:
   For now, left and for -- lorn,
@@ -331,7 +331,7 @@ wordsTenorTwo = \lyricmode {
 }
 
 wordsTenorThree = \lyricmode {
-  \set stanza = "3. "
+  \stanza "3. "
   Gen -- tle Love, draw forth thy wound -- ing dart,
   Thou canst not pierce her heart:
   For I, that do ap -- prove
@@ -368,7 +368,7 @@ wordsTenorMidi = \lyricmode {
 }
 
 wordsBassOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Come a -- gain! sweet love doth now in -- vite
   Thy grac -- es, that re -- frain
   To do me due de -- light;
@@ -379,7 +379,7 @@ wordsBassOne = \lyricmode {
 }
 
 wordsBassTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   Come a -- gain! that I may cease to mourn
   Through thy un -- kind dis -- dain:
   For now, left and for -- lorn,
@@ -390,7 +390,7 @@ wordsBassTwo = \lyricmode {
 }
 
 wordsBassThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Gen -- tle Love, draw forth thy wound -- ing dart,
   Thou canst not pierce her heart:
   For I, that do ap -- prove

@@ -1,4 +1,4 @@
-\version "2.25.18"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -170,7 +170,7 @@ bassaccTwo = \relative c {
 }
 
 verseOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Je -- sus, lov -- er of my soul,
   Let me to Thy bos -- om fly,
   While the near -- er wat -- ers roll,
@@ -182,7 +182,7 @@ verseOne = \lyricmode {
 }
 
 verseTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   Oth -- er ref -- uge have I none;
   Hangs my help -- less soul on Thee;
   Leave, O leave me not a -- lone,
@@ -194,7 +194,7 @@ verseTwo = \lyricmode {
 }
 
 verseThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Plent -- eous grace with Thee is found,
   Grace to cov -- er all my sin;
   Let the heal -- ing streams a -- bound;
@@ -207,7 +207,7 @@ verseThree = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Je" "sus, " lov "er " "of " "my " "soul, "
   "\nLet " "me " "to " "Thy " bos "om " "fly, "
   "\nWhile " "the " near "er " wat "ers " "roll, "
@@ -217,7 +217,7 @@ wordsMidi = \lyricmode {
   "\nSafe " in "to " "the " hav "en " "guide; "
   "\nO " re "ceive " "my " "soul " "at " "last.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nOth" "er " ref "uge " "have " "I " "none; "
   "\nHangs " "my " help "less " "soul " "on " "Thee; "
   "\nLeave, " "O " "leave " "me " "not " a "lone, "
@@ -227,7 +227,7 @@ wordsMidi = \lyricmode {
   "\nCov" "er " "my " def ense "less " "head "
   "\nWith " "the " shad "ow " "of " "Thy " "wing.\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nPlent" "eous " "grace " "with " "Thee " "is " "found, "
   "\nGrace " "to " cov "er " "all " "my " "sin; "
   "\nLet " "the " heal "ing " "streams " a "bound; "

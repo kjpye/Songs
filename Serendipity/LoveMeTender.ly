@@ -1,4 +1,4 @@
- \version "2.25.19"
+ \version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -72,7 +72,7 @@ nom  = {   \set ignoreMelismata = ##t }
 yesm = { \unset ignoreMelismata       }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Love me ten -- der, love me sweet;
   nev -- er let me go.
   You have made my life com -- plete,
@@ -84,7 +84,7 @@ wordsOne = \lyricmode {
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   Love me ten -- der, love me long;
   Take me to your heart.
   For it’s there that I be -- long,
@@ -92,7 +92,7 @@ wordsTwo = \lyricmode {
 }
 
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Love me ten -- der, love me dear;
   Tell me you are mine.
   I’ll be yours through all the years.

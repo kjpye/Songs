@@ -1,4 +1,4 @@
-\version "2.25.9"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 \include "articulate.ly"
@@ -835,7 +835,7 @@ language = #'ln
 #(set-global-staff-size 16)
 
 \book {
-  \bookOutputSuffix "single-ln"
+  \bookOutputSuffix "ln-single"
   \score {
     <<
       <<
@@ -918,7 +918,7 @@ language = #'ln
 #(set-global-staff-size 20)
 
 \book {
-  \bookOutputSuffix "singlepage-ln"
+  \bookOutputSuffix "ln-singlepage"
   \paper {
     top-margin = 0
     left-margin = 7
@@ -1008,7 +1008,7 @@ language = #'ln
 }
 
 \book {
-  \bookOutputSuffix "singlepage-ln-solo"
+  \bookOutputSuffix "ln-singlepage-solo"
   \paper {
     top-margin = 0
     left-margin = 7
@@ -1104,7 +1104,7 @@ language = #'ln
 }
 
 \book {
-  \bookOutputSuffix "singlepage-ln-sop"
+  \bookOutputSuffix "ln-singlepage-sop"
   \paper {
     top-margin = 0
     left-margin = 7
@@ -1200,7 +1200,7 @@ language = #'ln
 }
 
 \book {
-  \bookOutputSuffix "singlepage-ln-alto"
+  \bookOutputSuffix "ln-singlepage-alto"
   \paper {
     top-margin = 0
     left-margin = 7
@@ -1296,7 +1296,7 @@ language = #'ln
 }
 
 \book {
-  \bookOutputSuffix "singlepage-ln-tenor"
+  \bookOutputSuffix "ln-singlepage-tenor"
   \paper {
     top-margin = 0
     left-margin = 7
@@ -1392,7 +1392,7 @@ language = #'ln
 }
 
 \book {
-  \bookOutputSuffix "singlepage-ln-bass"
+  \bookOutputSuffix "ln-singlepage-bass"
   \paper {
     top-margin = 0
     left-margin = 7
@@ -1488,7 +1488,7 @@ language = #'ln
 }
 
 \book {
-  \bookOutputSuffix "midi-ln-solo"
+  \bookOutputSuffix "ln-midi-solo"
   \score {
 %   \articulate
     <<
@@ -1560,7 +1560,7 @@ language = #'ln
 }
 
 \book {
-  \bookOutputSuffix "midi-ln-sop"
+  \bookOutputSuffix "ln-midi-sop"
   \score {
 %   \articulate
     <<
@@ -1631,7 +1631,7 @@ language = #'ln
 }
 
 \book {
-  \bookOutputSuffix "midi-ln-alto"
+  \bookOutputSuffix "ln-midi-alto"
   \score {
 %   \articulate
     <<
@@ -1703,7 +1703,7 @@ language = #'ln
 }
 
 \book {
-  \bookOutputSuffix "midi-ln-tenor"
+  \bookOutputSuffix "ln-midi-tenor"
   \score {
 %   \articulate
     <<
@@ -1775,7 +1775,7 @@ language = #'ln
 }
 
 \book {
-  \bookOutputSuffix "midi-ln-bass"
+  \bookOutputSuffix "ln-midi-bass"
   \score {
 %   \articulate
     <<
@@ -1864,7 +1864,7 @@ language = #'en
 #(set-global-staff-size 16)
 
 \book {
-  \bookOutputSuffix "single-en"
+  \bookOutputSuffix "en-single"
   \score {
     <<
       <<
@@ -1947,7 +1947,7 @@ language = #'en
 #(set-global-staff-size 20)
 
 \book {
-  \bookOutputSuffix "singlepage-en"
+  \bookOutputSuffix "en-singlepage"
   \paper {
     top-margin = 0
     left-margin = 7
@@ -2037,7 +2037,7 @@ language = #'en
 }
 
 \book {
-  \bookOutputSuffix "singlepage-en-solo"
+  \bookOutputSuffix "en-singlepage-solo"
   \paper {
     top-margin = 0
     left-margin = 7
@@ -2133,7 +2133,7 @@ language = #'en
 }
 
 \book {
-  \bookOutputSuffix "singlepage-en-sop"
+  \bookOutputSuffix "en-singlepage-sop"
   \paper {
     top-margin = 0
     left-margin = 7
@@ -2229,7 +2229,7 @@ language = #'en
 }
 
 \book {
-  \bookOutputSuffix "singlepage-en-alto"
+  \bookOutputSuffix "en-singlepage-alto"
   \paper {
     top-margin = 0
     left-margin = 7
@@ -2325,7 +2325,7 @@ language = #'en
 }
 
 \book {
-  \bookOutputSuffix "singlepage-en-tenor"
+  \bookOutputSuffix "en-singlepage-tenor"
   \paper {
     top-margin = 0
     left-margin = 7
@@ -2421,7 +2421,7 @@ language = #'en
 }
 
 \book {
-  \bookOutputSuffix "singlepage-en-bass"
+  \bookOutputSuffix "en-singlepage-bass"
   \paper {
     top-margin = 0
     left-margin = 7
@@ -2517,7 +2517,7 @@ language = #'en
 }
 
 \book {
-  \bookOutputSuffix "midi-en-solo"
+  \bookOutputSuffix "en-midi-solo"
   \score {
 %   \articulate
     <<
@@ -2589,7 +2589,7 @@ language = #'en
 }
 
 \book {
-  \bookOutputSuffix "midi-en-sop"
+  \bookOutputSuffix "en-midi-sop"
   \score {
 %   \articulate
     <<
@@ -2660,7 +2660,7 @@ language = #'en
 }
 
 \book {
-  \bookOutputSuffix "midi-en-alto"
+  \bookOutputSuffix "en-midi-alto"
   \score {
 %   \articulate
     <<
@@ -2732,7 +2732,7 @@ language = #'en
 }
 
 \book {
-  \bookOutputSuffix "midi-en-tenor"
+  \bookOutputSuffix "en-midi-tenor"
   \score {
 %   \articulate
     <<
@@ -2804,7 +2804,7 @@ language = #'en
 }
 
 \book {
-  \bookOutputSuffix "midi-en-bass"
+  \bookOutputSuffix "en-midi-bass"
   \score {
 %   \articulate
     <<

@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -26,7 +26,7 @@ today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
 % centered at bottom
 %  tagline     = "tagline" % default lilypond version
-% tagline   = ##f
+  tagline   = ##f
   copyright   = \today
 }
 
@@ -43,7 +43,7 @@ today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 global = {
   \key f \major
   \time 6/8
-  \tempo 4=80
+  \tempo "Slowly and Softly" 4.=40
   \partial 8
 }
 
@@ -161,7 +161,7 @@ pianoLHtwo = \relative c' {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   O Babe Di- vine, now will I sing
   To Thee a song of love- long- ing:
   Make in my heart a quick well- spring,
@@ -176,7 +176,7 @@ wordsOneMidi = \lyricmode {
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   O Hol- y Child, my dim heart's gleam,
   O bright- er than the sun- ny beam!
   As Thou wast born in Beth- le- hem,
@@ -191,7 +191,7 @@ wordsTwoMidi = \lyricmode {
 }
 
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   O Prince of Peace, my dark soul's light!
   _ Thou art day with- out a night:
   O give me strength and give me might
@@ -206,7 +206,7 @@ wordsThreeMidi = \lyricmode {
 }
 
 wordsFour = \lyricmode {
-  \set stanza = "4."
+  \stanza "4."
   O Son of God, Thou war- rior best!
   Thy love, Thou in mine heart make fast;
   When I go North, South, East or West
@@ -221,7 +221,7 @@ wordsFourMidi = \lyricmode {
 }
 
 wordsFive = \lyricmode {
-  \set stanza = "5."
+  \stanza "5."
   Je- su, it well for him shall be
   That in Thy bliss Thy- self shall see:
   O then with love- chords draw Thou me,
@@ -236,7 +236,9 @@ wordsFiveMidi = \lyricmode {
 }
 
 \book {
-  \bookOutputSuffix "repeat"
+  \paper {
+    output-suffix = repeat
+  }
   \score {
     <<
       \new ChoirStaff <<
@@ -262,15 +264,37 @@ wordsFiveMidi = \lyricmode {
     >>
     \layout {
       indent = 1.5\cm
-      \context {
-        \Staff \RemoveAllEmptyStaves
+      \pointAndClickOff
+      \context { \Score
+        \accidentalStyle Score.modern
+        \remove Metronome_mark_engraver
+%        \remove Staff_collecting_engraver
+      }
+      \context { \Staff
+        \RemoveAllEmptyStaves
+        barNumberVisibility = #first-bar-number-invisible-save-broken-bars
+        \override BarNumber.break-visibility = ##(#f #t #t)
+        \consists Merge_rests_engraver
+      }
+      \context { \ChoirStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \PianoStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \Voice
+%        \consists Ambitus_engraver
       }
     }
   }
 }
 
 \book {
-  \bookOutputSuffix "single"
+  \paper {
+    output-suffix = single
+  }
   \score {
     <<
       \new ChoirStaff <<
@@ -300,16 +324,36 @@ wordsFiveMidi = \lyricmode {
     >>
     \layout {
       indent = 1.5\cm
-      \context {
-        \Staff \RemoveAllEmptyStaves
+      \pointAndClickOff
+      \context { \Score
+        \accidentalStyle Score.modern
+        \remove Metronome_mark_engraver
+%        \remove Staff_collecting_engraver
+      }
+      \context { \Staff
+        \RemoveAllEmptyStaves
+        barNumberVisibility = #first-bar-number-invisible-save-broken-bars
+        \override BarNumber.break-visibility = ##(#f #t #t)
+        \consists Merge_rests_engraver
+      }
+      \context { \ChoirStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \PianoStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \Voice
+%        \consists Ambitus_engraver
       }
     }
   }
 }
 
 \book {
-  \bookOutputSuffix "singlepage"
   \paper {
+    output-suffix = singlepage
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -347,8 +391,706 @@ wordsFiveMidi = \lyricmode {
     >>
     \layout {
       indent = 1.5\cm
-      \context {
-        \Staff \RemoveAllEmptyStaves
+      \pointAndClickOff
+      \context { \Score
+        \accidentalStyle Score.modern
+        \remove Metronome_mark_engraver
+%        \remove Staff_collecting_engraver
+      }
+      \context { \Staff
+        \RemoveAllEmptyStaves
+        barNumberVisibility = #first-bar-number-invisible-save-broken-bars
+        \override BarNumber.break-visibility = ##(#f #t #t)
+        \consists Merge_rests_engraver
+      }
+      \context { \ChoirStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \PianoStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \Voice
+%        \consists Ambitus_engraver
+      }
+    }
+  }
+}
+
+\book {
+  \paper {
+    output-suffix = single-sop
+  }
+  \score {
+    <<
+      \new ChoirStaff <<
+                                % Soprano staff
+        \new Staff = soprano \with {
+          instrumentName = Soprano
+          shortInstrumentName = S
+        }
+        <<
+          \new Dynamics \with {alignAboveContext = soprano} \dynamicsWomen
+          \new Voice { \RehearsalTrack \RehearsalTrack \RehearsalTrack }
+          \new Voice = "soprano" { \global \soprano \bar "||" \break
+                                           \soprano \bar "||" \break
+                                           \soprano \bar "|." }
+          \addlyrics {\wordsOne \wordsTwo \wordsThree}
+        >>
+                                % Alto staff
+        \new Staff = alto \with {
+          instrumentName = Alto
+          shortInstrumentName = A
+        }
+        <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = alto} \teeny \dynamicsWomen
+          \new Voice = "alto"    { \global \alto \alto \alto }
+        >>
+                                % Tenor staff
+        \new Staff = tenor \with {
+          instrumentName = Tenor
+          shortInstrumentName = T
+        }
+        <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = tenor} \teeny \dynamicsMen
+          \new Voice = "tenor" { \global \tenor \tenor \tenor }
+        >>
+                                % Bass staff
+      \new Staff = bass \with {
+        instrumentName = Bass
+        shortInstrumentName = B
+      }
+      <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = bass} \teeny \dynamicsMen
+          \new Voice = "bass"  { \global \bass  \bass  \bass  }
+        >>
+      >>
+      >>
+    \layout {
+      indent = 1.5\cm
+      \pointAndClickOff
+      \context { \Score
+        \accidentalStyle Score.modern
+        \remove Metronome_mark_engraver
+%        \remove Staff_collecting_engraver
+      }
+      \context { \Staff
+        \RemoveAllEmptyStaves
+        barNumberVisibility = #first-bar-number-invisible-save-broken-bars
+        \override BarNumber.break-visibility = ##(#f #t #t)
+        \consists Merge_rests_engraver
+      }
+      \context { \ChoirStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \PianoStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \Voice
+%        \consists Ambitus_engraver
+      }
+    }
+  }
+}
+
+\book {
+  \paper {
+    output-suffix = single-alto
+  }
+  \score {
+    <<
+      \new ChoirStaff <<
+                                % Soprano staff
+        \new Staff = soprano \with {
+          instrumentName = Soprano
+          shortInstrumentName = S
+        }
+        <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = soprano} \teeny \dynamicsWomen
+          \new Voice { \RehearsalTrack \RehearsalTrack \RehearsalTrack }
+          \new Voice = "soprano" { \global \soprano \bar "||" \break
+                                           \soprano \bar "||" \break
+                                           \soprano \bar "|." }
+          \addlyrics {\wordsOne \wordsTwo \wordsThree}
+        >>
+                                % Alto staff
+        \new Staff = alto \with {
+          instrumentName = Alto
+          shortInstrumentName = A
+        }
+        <<
+          \new Dynamics \with {alignAboveContext = alto} \dynamicsWomen
+          \new Voice = "alto"    { \global \alto \alto \alto }
+          \addlyrics {\wordsOne \wordsTwo \wordsThree}
+        >>
+                                % Tenor staff
+        \new Staff = tenor \with {
+          instrumentName = Tenor
+          shortInstrumentName = T
+        }
+        <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = tenor} \teeny \dynamicsMen
+          \new Voice = "tenor" { \global \tenor \tenor \tenor }
+        >>
+                                % Bass staff
+      \new Staff = bass \with {
+        instrumentName = Bass
+        shortInstrumentName = B
+      }
+      <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = bass} \teeny \dynamicsMen
+          \new Voice = "bass"  { \global \bass  \bass  \bass  }
+        >>
+      >>
+      >>
+    \layout {
+      indent = 1.5\cm
+      \pointAndClickOff
+      \context { \Score
+        \accidentalStyle Score.modern
+        \remove Metronome_mark_engraver
+%        \remove Staff_collecting_engraver
+      }
+      \context { \Staff
+        \RemoveAllEmptyStaves
+        barNumberVisibility = #first-bar-number-invisible-save-broken-bars
+        \override BarNumber.break-visibility = ##(#f #t #t)
+        \consists Merge_rests_engraver
+      }
+      \context { \ChoirStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \PianoStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \Voice
+%        \consists Ambitus_engraver
+      }
+    }
+  }
+}
+
+\book {
+  \paper {
+    output-suffix = single-tenor
+  }
+  \score {
+    <<
+      \new ChoirStaff <<
+                                % Soprano staff
+        \new Staff = soprano \with {
+          instrumentName = Soprano
+          shortInstrumentName = S
+        }
+        <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = soprano} \dynamicsWomen
+          \new Voice { \RehearsalTrack \RehearsalTrack \RehearsalTrack }
+          \new Voice = "soprano" { \global \soprano \bar "||" \break
+                                           \soprano \bar "||" \break
+                                           \soprano \bar "|." }
+          \addlyrics {\wordsOne \wordsTwo \wordsThree}
+        >>
+                                % Alto staff
+        \new Staff = alto \with {
+          instrumentName = Alto
+          shortInstrumentName = A
+        }
+        <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = alto} \teeny \dynamicsWomen
+          \new Voice = "alto"    { \global \alto \alto \alto }
+        >>
+                                % Tenor staff
+        \new Staff = tenor \with {
+          instrumentName = Tenor
+          shortInstrumentName = T
+        }
+        <<
+          \new Dynamics \with {alignAboveContext = tenor} \dynamicsMen
+          \new Voice = "tenor" { \global \tenor \tenor \tenor }
+          \addlyrics {\wordsOne \wordsTwo \wordsThree}
+        >>
+                                % Bass staff
+      \new Staff = bass \with {
+        instrumentName = Bass
+        shortInstrumentName = B
+      }
+      <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = bass} \teeny \dynamicsMen
+          \new Voice = "bass"  { \global \bass  \bass  \bass  }
+        >>
+      >>
+      >>
+    \layout {
+      indent = 1.5\cm
+      \pointAndClickOff
+      \context { \Score
+        \accidentalStyle Score.modern
+        \remove Metronome_mark_engraver
+%        \remove Staff_collecting_engraver
+      }
+      \context { \Staff
+        \RemoveAllEmptyStaves
+        barNumberVisibility = #first-bar-number-invisible-save-broken-bars
+        \override BarNumber.break-visibility = ##(#f #t #t)
+        \consists Merge_rests_engraver
+      }
+      \context { \ChoirStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \PianoStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \Voice
+%        \consists Ambitus_engraver
+      }
+    }
+  }
+}
+
+\book {
+  \paper {
+    output-suffix = single-bass
+  }
+  \score {
+    <<
+      \new ChoirStaff <<
+                                % Soprano staff
+        \new Staff = soprano \with {
+          instrumentName = Soprano
+          shortInstrumentName = S
+        }
+        <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = soprano} \teeny \dynamicsWomen
+          \new Voice { \RehearsalTrack \RehearsalTrack \RehearsalTrack }
+          \new Voice = "soprano" { \global \soprano \bar "||" \break
+                                           \soprano \bar "||" \break
+                                           \soprano \bar "|." }
+        >>
+                                % Alto staff
+        \new Staff = alto \with {
+          instrumentName = Alto
+          shortInstrumentName = A
+        }
+        <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = alto} \teeny \dynamicsWomen
+          \new Voice = "alto"    { \global \alto \alto \alto }
+        >>
+                                % Tenor staff
+        \new Staff = tenor \with {
+          instrumentName = Tenor
+          shortInstrumentName = T
+        }
+        <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = tenor} \teeny \dynamicsMen
+          \new Voice = "tenor" { \global \tenor \tenor \tenor }
+        >>
+                                % Bass staff
+      \new Staff = bass \with {
+        instrumentName = Bass
+        shortInstrumentName = B
+      }
+      <<
+          \new Dynamics \with {alignAboveContext = bass} \dynamicsMen
+          \new Voice = "bass"  { \global \bass  \bass  \bass  }
+          \addlyrics {\wordsOne \wordsTwo \wordsThree}
+        >>
+      >>
+      >>
+    \layout {
+      indent = 1.5\cm
+      \pointAndClickOff
+      \context { \Score
+        \accidentalStyle Score.modern
+        \remove Metronome_mark_engraver
+%        \remove Staff_collecting_engraver
+      }
+      \context { \Staff
+        \RemoveAllEmptyStaves
+        barNumberVisibility = #first-bar-number-invisible-save-broken-bars
+        \override BarNumber.break-visibility = ##(#f #t #t)
+        \consists Merge_rests_engraver
+      }
+      \context { \ChoirStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \PianoStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \Voice
+%        \consists Ambitus_engraver
+      }
+    }
+  }
+}
+
+\book {
+  \bookOutputSuffix singlepage-sop
+  \paper {
+    top-margin = 0
+    left-margin = 7
+    right-margin = 1
+    paper-width = 190\mm
+    page-breaking = #ly:one-page-breaking
+    system-system-spacing.basic-distance = #15
+    system-separator-markup = \slashSeparator
+  }
+  \score {
+    <<
+      \new ChoirStaff <<
+                                % Soprano staff
+        \new Staff = soprano \with {
+          instrumentName = Soprano
+          shortInstrumentName = S
+        }
+        <<
+          \new Dynamics \with {alignAboveContext = soprano} \dynamicsWomen
+          \new Voice { \RehearsalTrack \RehearsalTrack \RehearsalTrack }
+          \new Voice = "soprano" { \global \soprano \bar "||" \break
+                                           \soprano \bar "||" \break
+                                           \soprano \bar "|." }
+          \addlyrics {\wordsOne \wordsTwo \wordsThree}
+        >>
+                                % Alto staff
+        \new Staff = alto \with {
+          instrumentName = Alto
+          shortInstrumentName = A
+        }
+        <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = alto} \teeny \dynamicsWomen
+          \new Voice = "alto"    { \global \alto \alto \alto }
+        >>
+                                % Tenor staff
+        \new Staff = tenor \with {
+          instrumentName = Tenor
+          shortInstrumentName = T
+        }
+        <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = tenor} \teeny \dynamicsMen
+          \new Voice = "tenor" { \global \tenor \tenor \tenor }
+        >>
+                                % Bass staff
+      \new Staff = bass \with {
+        instrumentName = Bass
+        shortInstrumentName = B
+      }
+      <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = bass} \teeny \dynamicsMen
+          \new Voice = "bass"  { \global \bass  \bass  \bass  }
+        >>
+      >>
+      >>
+    \layout {
+      indent = 1.5\cm
+      \pointAndClickOff
+      \context { \Score
+        \accidentalStyle Score.modern
+        \remove Metronome_mark_engraver
+%        \remove Staff_collecting_engraver
+      }
+      \context { \Staff
+        \RemoveAllEmptyStaves
+        barNumberVisibility = #first-bar-number-invisible-save-broken-bars
+        \override BarNumber.break-visibility = ##(#f #t #t)
+        \consists Merge_rests_engraver
+      }
+      \context { \ChoirStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \PianoStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \Voice
+%        \consists Ambitus_engraver
+      }
+    }
+  }
+}
+
+\book {
+  \bookOutputSuffix singlepage-alto
+  \paper {
+    top-margin = 0
+    left-margin = 7
+    right-margin = 1
+    paper-width = 190\mm
+    page-breaking = #ly:one-page-breaking
+    system-system-spacing.basic-distance = #15
+    system-separator-markup = \slashSeparator
+  }
+  \score {
+    <<
+      \new ChoirStaff <<
+                                % Soprano staff
+        \new Staff = soprano \with {
+          instrumentName = Soprano
+          shortInstrumentName = S
+        }
+        <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = soprano} \teeny \dynamicsWomen
+          \new Voice { \RehearsalTrack \RehearsalTrack \RehearsalTrack }
+          \new Voice = "soprano" { \global \soprano \bar "||" \break
+                                           \soprano \bar "||" \break
+                                           \soprano \bar "|." }
+        >>
+                                % Alto staff
+        \new Staff = alto \with {
+          instrumentName = Alto
+          shortInstrumentName = A
+        }
+        <<
+          \new Dynamics \with {alignAboveContext = alto} \dynamicsWomen
+          \new Voice = "alto"    { \global \alto \alto \alto }
+          \addlyrics {\wordsOne \wordsTwo \wordsThree}
+        >>
+                                % Tenor staff
+        \new Staff = tenor \with {
+          instrumentName = Tenor
+          shortInstrumentName = T
+        }
+        <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = tenor} \teeny \dynamicsMen
+          \new Voice = "tenor" { \global \tenor \tenor \tenor }
+        >>
+                                % Bass staff
+      \new Staff = bass \with {
+        instrumentName = Bass
+        shortInstrumentName = B
+      }
+      <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = bass} \teeny \dynamicsMen
+          \new Voice = "bass"  { \global \bass  \bass  \bass  }
+        >>
+      >>
+      >>
+    \layout {
+      indent = 1.5\cm
+      \pointAndClickOff
+      \context { \Score
+        \accidentalStyle Score.modern
+        \remove Metronome_mark_engraver
+%        \remove Staff_collecting_engraver
+      }
+      \context { \Staff
+        \RemoveAllEmptyStaves
+        barNumberVisibility = #first-bar-number-invisible-save-broken-bars
+        \override BarNumber.break-visibility = ##(#f #t #t)
+        \consists Merge_rests_engraver
+      }
+      \context { \ChoirStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \PianoStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \Voice
+%        \consists Ambitus_engraver
+      }
+    }
+  }
+}
+
+\book {
+  \bookOutputSuffix singlepage-tenor
+  \paper {
+    top-margin = 0
+    left-margin = 7
+    right-margin = 1
+    paper-width = 190\mm
+    page-breaking = #ly:one-page-breaking
+    system-system-spacing.basic-distance = #15
+    system-separator-markup = \slashSeparator
+  }
+  \score {
+    <<
+      \new ChoirStaff <<
+                                % Soprano staff
+        \new Staff = soprano \with {
+          instrumentName = Soprano
+          shortInstrumentName = S
+        }
+        <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = soprano} \teeny \dynamicsWomen
+          \new Voice { \RehearsalTrack \RehearsalTrack \RehearsalTrack }
+          \new Voice = "soprano" { \global \soprano \bar "||" \break
+                                           \soprano \bar "||" \break
+                                           \soprano \bar "|." }
+        >>
+                                % Alto staff
+        \new Staff = alto \with {
+          instrumentName = Alto
+          shortInstrumentName = A
+        }
+        <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = alto} \teeny \dynamicsWomen
+          \new Voice = "alto"    { \global \alto \alto \alto }
+        >>
+                                % Tenor staff
+        \new Staff = tenor \with {
+          instrumentName = Tenor
+          shortInstrumentName = T
+        }
+        <<
+          \new Dynamics \with {alignAboveContext = tenor} \dynamicsMen
+          \new Voice = "tenor" { \global \tenor \tenor \tenor }
+          \addlyrics {\wordsOne \wordsTwo \wordsThree}
+        >>
+                                % Bass staff
+      \new Staff = bass \with {
+        instrumentName = Bass
+        shortInstrumentName = B
+      }
+      <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = bass} \teeny \dynamicsMen
+          \new Voice = "bass"  { \global \bass  \bass  \bass  }
+        >>
+      >>
+      >>
+    \layout {
+      indent = 1.5\cm
+      \pointAndClickOff
+      \context { \Score
+        \accidentalStyle Score.modern
+        \remove Metronome_mark_engraver
+%        \remove Staff_collecting_engraver
+      }
+      \context { \Staff
+        \RemoveAllEmptyStaves
+        barNumberVisibility = #first-bar-number-invisible-save-broken-bars
+        \override BarNumber.break-visibility = ##(#f #t #t)
+        \consists Merge_rests_engraver
+      }
+      \context { \ChoirStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \PianoStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \Voice
+%        \consists Ambitus_engraver
+      }
+    }
+  }
+}
+
+\book {
+  \bookOutputSuffix singlepage-bass
+  \paper {
+    top-margin = 0
+    left-margin = 7
+    right-margin = 1
+    paper-width = 190\mm
+    page-breaking = #ly:one-page-breaking
+    system-system-spacing.basic-distance = #15
+    system-separator-markup = \slashSeparator
+  }
+  \score {
+    <<
+      \new ChoirStaff <<
+                                % Soprano staff
+        \new Staff = soprano \with {
+          instrumentName = Soprano
+          shortInstrumentName = S
+        }
+        <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = soprano} \teeny \dynamicsWomen
+          \new Voice { \RehearsalTrack \RehearsalTrack \RehearsalTrack }
+          \new Voice = "soprano" { \global \soprano \bar "||" \break
+                                           \soprano \bar "||" \break
+                                           \soprano \bar "|." }
+        >>
+                                % Alto staff
+        \new Staff = alto \with {
+          instrumentName = Alto
+          shortInstrumentName = A
+        }
+        <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = alto} \teeny \dynamicsWomen
+          \new Voice = "alto"    { \global \alto \alto \alto }
+        >>
+                                % Tenor staff
+        \new Staff = tenor \with {
+          instrumentName = Tenor
+          shortInstrumentName = T
+        }
+        <<
+          \magnifyStaff #4/7
+          \new Dynamics \with {alignAboveContext = tenor} \teeny \dynamicsMen
+          \new Voice = "tenor" { \global \tenor \tenor \tenor }
+        >>
+                                % Bass staff
+      \new Staff = bass \with {
+        instrumentName = Bass
+        shortInstrumentName = B
+      }
+      <<
+          \new Dynamics \with {alignAboveContext = bass} \dynamicsMen
+          \new Voice = "bass"  { \global \bass  \bass  \bass  }
+          \addlyrics {\wordsOne \wordsTwo \wordsThree}
+        >>
+      >>
+      >>
+    \layout {
+      indent = 1.5\cm
+      \pointAndClickOff
+      \context { \Score
+        \accidentalStyle Score.modern
+        \remove Metronome_mark_engraver
+%        \remove Staff_collecting_engraver
+      }
+      \context { \Staff
+        \RemoveAllEmptyStaves
+        barNumberVisibility = #first-bar-number-invisible-save-broken-bars
+        \override BarNumber.break-visibility = ##(#f #t #t)
+        \consists Merge_rests_engraver
+      }
+      \context { \ChoirStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \PianoStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \Voice
+%        \consists Ambitus_engraver
       }
     }
   }
@@ -383,6 +1125,15 @@ wordsFiveMidi = \lyricmode {
         >>
       >>
     >>
-    \midi { }
+    \midi {
+      \context {
+        \Staff
+        \consists "Dynamic_performer"
+      }
+      \context {
+        \Voice
+        \remove "Dynamic_performer"
+      }
+    }
   }
 }

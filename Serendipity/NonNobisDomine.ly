@@ -1,4 +1,4 @@
-\version "2.25.26"
+\version "2.27.6"
 
 \include "../kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -183,7 +183,7 @@ alto = \relative {
   g2 ees(~ | 4-> d4~8) r d(c) | d4 d ees4 8 8 | d ees d2 b4 | % 4a
   c4 g' e c | c(d8 c d4) d | g f f8(ees) d(ees) | d4 c c8(bes) c(b) |
   c4 g' f8(ees) d(c) | ees4(d4~<d f>8) r f(ees) | d4 d ees f8 ees | d ees f2 ees8(d) % 5a
-  c4 g'8(f) ees4 b8(c) | ees4(d2) bes8(c) | d4 d ees4 4 | d c c8(bes) aes4 |
+  c4 g'8(f) ees4 bes8(c) | ees4(d2) bes8(c) | d4 d ees4 4 | d c c8(bes) aes4 |
   g4 f'8(g) bes(a) g(f) | <f bes>2~8 r d4 \section \key c \major | e4 4 f fis | % 6a
   g8 r g-> f e->(d) cis4 | d f d f | d(c8 d e4) gis |
   a4 g4 8(f) e(f) | e4 d4 8(c) d(cis) | d4 a' g8(f) e(d) | f4(e4~8) r g4 | % 7a
@@ -236,14 +236,14 @@ tenor = \relative {
   d4 bes' bes a8 g | d ees f2 ees8(d) |
   ees4 c' bes8(a) g(f) | ees4(d2) \breathe bes'8(a) | % 3b
   bes4 a8(bes) g4 bes | f ees8(f) d4 ees8(d) |
-  ees4 ees' d8(c) bes(a) | bes2 r4 a | bes f g a8 a | c4 b8(a) aes4 g | % 4a
+  ees4 ees' d8(c) bes(a) | bes2 r4 a | bes f g a8 a | c4 bes8(a) aes4 g | % 4a
   g4 c c f, | f(bes8 a bes4) d | d d bes4 4 | a f c'8(bes) a(aes) |
-  g4 ees' d8(c) bes(a) | <<{\vo bes2~8} \new Voice {\vt g4(f~8)}>> \ov r8 d'(c) | % 5a
+  g4 ees' d8(c) bes(a) | <<{\vo bes2(a8)} \new Voice {\vt g4(f~8)}>> \ov r8 d'(c) | % 5a
   bes2^\markup "bring out counter-melody" c4 d8(ees) | f4. bes,8 2 |
   f'4(ees8 d) c4 d8(ees) | f4 bes,4 2 | d4 8 8 4 c8(bes) f'4. ees8 d2 | % 5b
-  ees4 d8(c) ees4(c8) ees | 4(d~8 e) b4 \section \key c \major | c g c b8 a | % 6a
-  c8 d e(d) e-> bes a(g) | f(g) a4 c8(b) a(g) | 4(c8 b c4) e |
-  e4 d8(e) c4 a | b g d'8(c) b(bes) | a4 f' e8(d) c(b) | a4(g~8) r e'->(d) | % 7a
+  ees4 d8(c) ees4(c8) ees | 4(d~8 c) b4 \section \key c \major | c g c b8 a | % 6a
+  c8 d e(d) c-> bes a(g) | f(g) a4 c8(bes) a(g) | 4(c8 b c4) e |
+  e4 d8(e) c4 a | b g d'8(c) b(bes) | a4 f' e8(d) c(b) | a4(g~8) r g'->(f) | % 7a
   e2 f4 f | g4. 8 4(f8 e) | a2 8(g) f(g) | 4. e8 2 |
   c4 b8(c) a4 f' | g f8(g) e4 f8(e) | f4 f e8(d) c(b) | c2 r4 g8(f) | % 8a
   g4 a a c8 8 | g a8 2 8(g) | <f a>(<g b>) <a c>(<b g>) a4 <g b> | <g b>4(<f a>2) <e c'>8(<gis b>) |
@@ -294,10 +294,10 @@ bass = \relative {
   R1 | bes2(a) | <bes d>2.(<c ees>4) | c4 bes2.~ | % 3a
   bes2 4(c | bes2) \breathe bes(~ | 4 c8 d ees2) | a,4(bes8 c d2 |
   c2) f,4(g8 a | bes2) r4 f | bes,4 4 c4 8 8 | d ees d4(~8 c) b4 | % 4a
-  c8(d) ees4 f a, | bes2. bes'8(a) | f4 f8(f) ees4 d8(ees) | f4 a, bes c8(d) |
-  e4 c f f | bes2(f8) r <f, f'>4 | <bes f'>4 4 <c g'> <c a'>8 8 | % 5a
+  c8(d) ees4 f a, | bes2. bes'8(a) | f4 ees8(f) ees4 d8(ees) | f4 a, bes c8(d) |
+  ees4 c f f | bes2(f8) r <f, f'>4 | <bes f'>4 4 <c g'> <c a'>8 8 | % 5a
   <d bes'>8 [ <c bes'> ] <<{\vo bes'(a g4) g |} \new Voice {\vt d4(ees) 8(d) |}>>
-  \ov <c g'>4 <c c'> <<{\vo bes'8(a) g(a) | c4(b2)} \new Voice {\vt f4 f | bes,2.}>> \ov d4 | % 5b
+  \ov <c g'>4 <c c'> <<{\vo bes'8(a) g(a) | c4(bes2) d,4} \new Voice {\vt f4 f | bes,2. d4}>> \ov | % 5b
   g4 f8(g) ees4 g | d c bes b |
   c4 d8(ees) f4 4 | bes2. g4 \section \key c \major | c,4 c d dis8 8 | % 6a
   e8 f e2 a,4 | d8(e) f4 g b, | c c->~8 d e4 |

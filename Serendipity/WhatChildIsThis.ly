@@ -1,4 +1,4 @@
-\version "2.25.9"
+\version "2.27.6"
 \language "english"
 
 \header {
@@ -111,7 +111,7 @@ bass = \relative c {
 }
 
 verseOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   % Lyrics follow here.
   What Child is this, who, laid to rest,
   On Ma -- ry's lap is sleep -- ing?
@@ -127,7 +127,7 @@ verseOne = \lyricmode {
 }
 
 verseTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   % Lyrics follow here.
   So bring Him in -- cense, gold and myrrh,
   Come peas -- ant, King to own Him;
@@ -141,7 +141,7 @@ verseTwo = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "What " "Child " "is " "this, " "who, " "laid " "to " "rest, "
   "\nOn " Ma "ry's " "lap " "is " sleep "ing? "
   "\nWhom " an "gels " "greet " "with " an "thems " "sweet, "
@@ -152,7 +152,7 @@ wordsMidi = \lyricmode {
   "\nHaste, " "haste, " "to " "bring " "him " "laud, "
   "\nThe " "Babe, " "the " "Son " "of " Ma "ry!\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nSo " "bring " "Him " in "cense, " "gold " "and " "myrrh, "
   "\nCome " peas "ant, " "King " "to " "own " "Him; "
   "\nThe " "King " "of " "kings " sal va "tion " "brings, "

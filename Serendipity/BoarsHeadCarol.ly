@@ -1,4 +1,4 @@
-\version "2.22.0"
+\version "2.27.6"
 
 \include "articulate.ly"
 
@@ -101,19 +101,19 @@ solo = \relative {
 }
 
 soloWords = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   The boar's head in hand bear I,
   Be -- decked with bays and rose -- ma -- ry;
   And I pray you, my mas -- ters, be mer -- ry,
   Quot es -- tis in con -- vi -- vi -- o:
 
-  \set stanza = "2."
+  \stanza "2."
   The boar's head, as I un -- der -- stand,
   Is the rar -- est dish in all this land,
   Which thus be -- decked with a gay gar -- land,
   Let us ser -- vi -- re can -- ti -- co:
 
-  \set stanza = "3."
+  \stanza "3."
   Our stew -- ard hath pro -- vi -- ded this,
   In hon -- our of the King of bliss,
   Which on this day to be ser -- ved is,

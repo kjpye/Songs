@@ -1,4 +1,4 @@
-\version "2.25.14"
+\version "2.27.6"
 
 \include "../kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -76,7 +76,7 @@ partI = \relative {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   \repeat unfold 2 {
     Moon -- light, so sweet and pale,
     From hea -- ven fall -- ing,
@@ -90,7 +90,7 @@ wordsOne = \lyricmode {
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   \repeat unfold 2 {
     Soft winds, that come and go,
     Cool -- ness are bring -- ing,
@@ -104,7 +104,7 @@ wordsTwo = \lyricmode {
 }
 
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   \repeat unfold 2 {
     O joy to lie at rest,
     Drift -- ing and dream -- ing,
@@ -118,7 +118,7 @@ wordsThree = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   \repeat unfold 2 {
     "Moon" "light, " "so " "sweet " "and " "pale, "
     "\nFrom " hea "ven " fall "ing, "
@@ -130,7 +130,7 @@ wordsMidi = \lyricmode {
     "\nSan" "ta " Lu ci "a. "
   }
 
-  \set stanza = "2."
+  \stanza "2."
   \repeat unfold 2 {
     "\nSoft " "winds, " "that " "come " "and " "go, "
     "\nCool" "ness " "are " bring "ing, "
@@ -142,7 +142,7 @@ wordsMidi = \lyricmode {
     "\nSan" "ta " Lu ci "a. "
   }
 
-  \set stanza = "3."
+  \stanza "3."
   \repeat unfold 2 {
     "\nO " "joy " "to " "lie " "at " "rest, "
     "\nDrift" "ing " "and " dream "ing, "

@@ -1,4 +1,4 @@
-\version "2.25.18"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -117,7 +117,7 @@ dynamicsSop = {
 }
 
 wordsSopOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   In dul -- ci ju -- bi -- lo __
   Let us our hom -- age show! __
   Our heart’s joy re -- cli -- neth
@@ -129,7 +129,7 @@ wordsSopOne = \lyricmode {
 }
 
 wordsSopTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   O Je -- su par -- vu -- le! __
   My heart is sore for Thee! __
   Hear me, I be -- seech __ Thee,
@@ -141,7 +141,7 @@ wordsSopTwo = \lyricmode {
 }
 
 wordsSopThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   O pa -- tris cha -- ri -- tas!
   O na -- ti -- le -- ni -- tas, __
   Deep were we stain -- ed,
@@ -151,7 +151,7 @@ wordsSopThree = \lyricmode {
   O that we __ were there,
   O that we were there!
 
-  \set stanza = "4."
+  \stanza "4."
   U -- bi -- sunt gau -- di -- a,
   where, if __ that they be not there?
   There are an -- gels sing -- ing
@@ -259,7 +259,7 @@ dynamicsAlto = {
 }
 
 wordsAltoOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   In dul -- ci ju -- bi -- lo __
   Let us our hom -- age show! __
   Our heart’s joy re -- cli -- neth
@@ -271,7 +271,7 @@ wordsAltoOne = \lyricmode {
 }
 
 wordsAltoTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   O Je -- su par -- vu -- le! __
   My heart is sore for Thee! __
   Hear me, I be -- seech __ Thee,
@@ -283,7 +283,7 @@ wordsAltoTwo = \lyricmode {
 }
 
 wordsAltoThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   O pa -- tris cha -- ri -- tas!
   O na -- ti -- le -- ni -- tas, __
   Deep -- ly were we stain -- ed,
@@ -293,7 +293,7 @@ wordsAltoThree = \lyricmode {
   O that we, that we were there,
   O that we were there!
 
-  \set stanza = "4."
+  \stanza "4."
   U -- bi -- sunt gau -- di -- a,
   If __ that they be not there?
   There are an -- gels sing -- ing
@@ -402,7 +402,7 @@ dynamicsTenor = {
 }
 
 wordsTenorOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   In dul -- ci ju -- bi -- lo __
   Let us our hom -- age show! __
   Our heart’s joy re -- cli -- neth
@@ -414,7 +414,7 @@ wordsTenorOne = \lyricmode {
 }
 
 wordsTenorTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   O Je -- su par -- vu -- le! __
   My heart is sore for Thee! __
   Hear me, I be -- seech __ Thee,
@@ -426,7 +426,7 @@ wordsTenorTwo = \lyricmode {
 }
 
 wordsTenorThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   O pa -- tris cha -- ri -- tas!
   O na -- ti -- le -- ni -- tas, __
   Deep -- ly were we stain -- ed,
@@ -436,7 +436,7 @@ wordsTenorThree = \lyricmode {
   O that we, that we were there,
   O that we were there!
 
-  \set stanza = "4."
+  \stanza "4."
   U -- bi sunt gau -- di -- a, where,
   If that they be not there?
   There are an -- gels sing -- ing
@@ -548,7 +548,7 @@ dynamicsBass = {
 }
 
 wordsBassOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   In dul -- ci ju -- bi -- lo __
   Let us our hom -- age show! __
   Our heart’s joy re -- cli -- neth
@@ -560,7 +560,7 @@ wordsBassOne = \lyricmode {
 }
 
 wordsBassTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   O Je -- su par -- vu -- le! __
   My heart is sore for Thee! __
   Hear me, I be -- seech __ Thee,
@@ -572,11 +572,11 @@ wordsBassTwo = \lyricmode {
 }
 
 wordsBassThree = \lyricmode {
-%  \set stanza = "3."
+%  \stanza "3."
   O that we, that we were there,
   O that we were there!
 
-  \set stanza = "4."
+  \stanza "4."
   U -- bi, __ u -- bi sunt gau -- di -- a, where,
   If not there?
   There are an -- gels sing -- ing

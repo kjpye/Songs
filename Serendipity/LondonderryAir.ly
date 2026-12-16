@@ -1,4 +1,4 @@
-\version "2.22.0"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 \include "articulate.ly"
@@ -91,7 +91,7 @@ melody = \relative {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Oh Dan -- ny boy, the pipes, the pipes are call -- ing
   From glen to glen, and down the moun -- tain side.
   The summ -- er's gone, and all the ros -- es fall -- ing
@@ -99,7 +99,7 @@ wordsOne = \lyricmode {
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   But when ye come, and all the flowers are dy -- ing,
   If I am dead, as dead I may well be,
   Ye'll come and find the place where I am ly -- ing,
@@ -140,7 +140,7 @@ wordsMidi = \lyricmode {
   "\nIt's " "I'll " "be " "here " "in " sun "shine " "or " "in " sha "dow, " _
   "\nOh " Dan "ny " "boy, " "oh " Dan "ny " "boy, " "I " "love " "you " "so.\n"
   
-  \set stanza = "2."
+  \stanza "2."
   "\nBut " "when " "ye " "come, " "and " "all " "the " "flowers " "are " dy "ing, "
   "\nIf " "I " "am " "dead, " "as " "dead " "I " "may " "well " "be, "
   "\nYe'll " "come " "and " "find " "the " "place " "where " "I " "am " ly "ing, "

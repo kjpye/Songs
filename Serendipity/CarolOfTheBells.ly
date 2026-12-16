@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 \include "english.ly"
 
 #(set-global-staff-size 16)
@@ -56,9 +56,9 @@ all = \markup { "All" }
 %  ragged-last-bottom = ##f
   
   % Define the three document fonts - serif, sans serif, and monospaced
-  #(define fonts
-     (make-pango-font-tree "Linux Libertine" "Luxi Sans" "Luxi Mono"
-       (/ staff-height pt 16)))
+  property-defaults.fonts.serif = "Linux Libertine"
+  property-defaults.fonts.sans = "Luxi Sans"
+  property-defaults.fonts.typewriter = "Luxi Mono"
 }
 
 global = {

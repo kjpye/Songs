@@ -1,4 +1,4 @@
-\version "2.25.13"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -118,19 +118,19 @@ soprano = \relative {
 }
 
 words  = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Sweet day! so cool, so calm, so bright,
   The bri -- dal of the earth and sky,
   The dew shall weep thy fall __ to -- night;
   For thou must die. __
 
-  \set stanza = "2."
+  \stanza "2."
   Sweet spring! full of sweet days and ro -- ses, __
   A box where sweets com -- pact -- ed lie,
   My mu -- sic shows ye have your clos -- es,
   And all must die. __
 
-  \set stanza = "3."
+  \stanza "3."
   On -- ly a sweet and vir -- tuous soul,
   Like sea -- soned tim -- ber, ne -- ver gives;
   But though the whole world tend to coal, __
@@ -138,19 +138,19 @@ words  = \lyricmode {
 }
 
 wordsMidi  = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Sweet " "day! " "so " "cool, " "so " "calm, " "so " "bright, "
   "\nThe " bri "dal " "of " "the " "earth " "and " "sky, "
   "\nThe " "dew " "shall " "weep " "thy " "fall "  to "night; "
   "\nFor " "thou " "must " "die.\n" 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nSweet " "spring! " "full " "of " "sweet " "days " "and " ro "ses, " 
   "\nA " "box " "where " "sweets " com pact "ed " "lie, "
   "\nMy " mu "sic " "shows " "ye " "have " "your " clos "es, "
   "\nAnd " "all " "must " "die.\n" 
 
-  \set stanza = "3."
+  \stanza "3."
   "\nOn" "ly " "a " "sweet " "and " vir "tuous " "soul, "
   "\nLike " sea "soned " tim "ber, " ne "ver " "gives; "
   "\nBut " "though " "the " "whole " "world " "tend " "to " "coal, " 

@@ -1,4 +1,4 @@
-\version "2.22.1"
+\version "2.27.6"
 
 \include "articulate.ly"
 
@@ -238,7 +238,7 @@ chorus = \lyricmode {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   A vir -- gin most pure, as the pro -- phets do tell,
   Hath brought forth a ba -- by, as it hath be -- fell;
   To be our Re -- deem -- er from death, hell, and sin,
@@ -246,7 +246,7 @@ wordsOne = \lyricmode {
 }
   
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   In Beth -- le -- hem Jew -- ry a ci -- ty there was,
   Where Jo -- seph and Ma -- ry to -- geth -- er did pass,
   And there to be tax -- ed with ma -- ny one mo,
@@ -254,7 +254,7 @@ wordsTwo = \lyricmode {
 }
   
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   But when they had en -- ter'd the ci -- ty so fair,
   A num -- ber of peo -- ple so migh -- ty was there,
   That Jo -- speh and Ma -- ry, whose subst -- ance was small,
@@ -262,7 +262,7 @@ wordsThree = \lyricmode {
 }
   
 wordsFour = \lyricmode {
-  \set stanza = "4."
+  \stanza "4."
   Then they were co -- strain'd in a sta -- ble to lie,
   Where hors -- es and ass -- es they used for to tie;
   Teir lodg -- ing so sim -- ple they took it no scorn,
@@ -270,7 +270,7 @@ wordsFour = \lyricmode {
 }
   
 wordsFive = \lyricmode {
-  \set stanza = "5."
+  \stanza "5."
   The King of all kings to this world be -- ing brought,
   Small store of fine lin -- en to wrap Him was sought;
   And when she had swad -- dled her young son so sweet,
@@ -278,7 +278,7 @@ wordsFive = \lyricmode {
 }
   
 wordsSix = \lyricmode {
-  \set stanza = "6."
+  \stanza "6."
   Then God sent an an -- gel from hea -- ven so high,
   To cer -- tain poor shep -- herds in fields where they lie,
   And bade them no lon -- ger in sor -- row to stay,
@@ -286,7 +286,7 @@ wordsSix = \lyricmode {
 }
   
 wordsSeven = \lyricmode {
-  \set stanza = "7."
+  \stanza "7."
   Then pre -- sent -- ly af -- ter the shep -- herds did spy
   A num -- ber of an -- gels that stood in the sky;
   They joy -- ful -- ly talk -- ed and sweet -- ly did sing,
@@ -294,7 +294,7 @@ wordsSeven = \lyricmode {
 }
   
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   A vir -- gin most pure, as the pro -- phets do tell,
   Hath brought forth a ba -- by, as it hath be -- fell;
   To be our Re -- deem -- er from death, hell, and sin,
@@ -304,7 +304,7 @@ wordsSingle = \lyricmode {
   Set sor -- row a -- side;
   Christ Je -- sus our Sa -- viour was born at this tide.
 
-  \set stanza = "2."
+  \stanza "2."
   In Beth -- le -- hem Jew -- ry a ci -- ty there was,
   Where Jo -- seph and Ma -- ry to -- geth -- er did pass,
   And there to be tax -- ed with ma -- ny one mo,
@@ -314,7 +314,7 @@ wordsSingle = \lyricmode {
   Set sor -- row a -- side;
   Christ Je -- sus our Sa -- viour was born at this tide.
 
-  \set stanza = "3."
+  \stanza "3."
   But when they had en -- ter'd the ci -- ty so fair,
   A num -- ber of peo -- ple so migh -- ty was there,
   That Jo -- speh and Ma -- ry, whose subst -- ance was small,
@@ -324,7 +324,7 @@ wordsSingle = \lyricmode {
   Set sor -- row a -- side;
   Christ Je -- sus our Sa -- viour was born at this tide.
 
-  \set stanza = "4."
+  \stanza "4."
   Then they were co -- strain'd in a sta -- ble to lie,
   Where hors -- es and ass -- es they used for to tie;
   Teir lodg -- ing so sim -- ple they took it no scorn,
@@ -334,7 +334,7 @@ wordsSingle = \lyricmode {
   Set sor -- row a -- side;
   Christ Je -- sus our Sa -- viour was born at this tide.
 
-  \set stanza = "5."
+  \stanza "5."
   The King of all kings to this world be -- ing brought,
   Small store of fine lin -- en to wrap Him was sought;
   And when she had swad -- dled her young son so sweet,
@@ -344,7 +344,7 @@ wordsSingle = \lyricmode {
   Set sor -- row a -- side;
   Christ Je -- sus our Sa -- viour was born at this tide.
 
-  \set stanza = "6."
+  \stanza "6."
   Then God sent an an -- gel from hea -- ven so high,
   To cer -- tain poor shep -- herds in fields where they lie,
   And bade them no lon -- ger in sor -- row to stay,
@@ -354,7 +354,7 @@ wordsSingle = \lyricmode {
   Set sor -- row a -- side;
   Christ Je -- sus our Sa -- viour was born at this tide.
 
-  \set stanza = "7."
+  \stanza "7."
   Then pre -- sent -- ly af -- ter the shep -- herds did spy
   A num -- ber of an -- gels that stood in the sky;
   They joy -- ful -- ly talk -- ed and sweet -- ly did sing,
@@ -366,7 +366,7 @@ wordsSingle = \lyricmode {
 }
   
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "A " vir "gin " "most " "pure, " "as " "the " pro "phets " "do " "tell, "
   "\nHath " "brought " "forth " "a " ba "by, " "as " "it " "hath " be "fell; "
   "\nTo " "be " "our " Re deem "er " "from " "death, " "hell, " "and " "sin, "
@@ -376,7 +376,7 @@ wordsMidi = \lyricmode {
   "\nSet " sor "row " a "side; "
   "\nChrist " Je "sus " "our " Sa "viour " "was " "born " "at " "this " "tide. "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nIn " Beth le "hem " Jew "ry " "a " ci "ty " "there " "was, "
   "\nWhere " Jo "seph " "and " Ma "ry " to geth "er " "did " "pass, "
   "\nAnd " "there " "to " "be " tax "ed " "with " ma "ny " "one " "mo, "
@@ -386,7 +386,7 @@ wordsMidi = \lyricmode {
   "\nSet " sor "row " a "side; "
   "\nChrist " Je "sus " "our " Sa "viour " "was " "born " "at " "this " "tide. "
 
-  \set stanza = "3."
+  \stanza "3."
   "\nBut " "when " "they " "had " en "ter'd " "the " ci "ty " "so " "fair, "
   "\nA " num "ber " "of " peo "ple " "so " migh "ty " "was " "there, "
   "\nThat " Jo "speh " "and " Ma "ry, " "whose " subst "ance " "was " "small, "
@@ -396,7 +396,7 @@ wordsMidi = \lyricmode {
   "\nSet " sor "row " a "side; "
   "\nChrist " Je "sus " "our " Sa "viour " "was " "born " "at " "this " "tide. "
 
-  \set stanza = "4."
+  \stanza "4."
   "\nThen " "they " "were " co "strain'd " "in " "a " sta "ble " "to " "lie, "
   "\nWhere " hors "es " "and " ass "es " "they " "used " "for " "to " "tie; "
   "\nTeir " lodg "ing " "so " sim "ple " "they " "took " "it " "no " "scorn, "
@@ -406,7 +406,7 @@ wordsMidi = \lyricmode {
   "\nSet " sor "row " a "side; "
   "\nChrist " Je "sus " "our " Sa "viour " "was " "born " "at " "this " "tide. "
 
-  \set stanza = "5."
+  \stanza "5."
   "\nThe " "King " "of " "all " "kings " "to " "this " "world " be "ing " "brought, "
   "\nSmall " "store " "of " "fine " lin "en " "to " "wrap " "Him " "was " "sought; "
   "\nAnd " "when " "she " "had " swad "dled " "her " "young " "son " "so " "sweet, "
@@ -416,7 +416,7 @@ wordsMidi = \lyricmode {
   "\nSet " sor "row " a "side; "
   "\nChrist " Je "sus " "our " Sa "viour " "was " "born " "at " "this " "tide. "
 
-  \set stanza = "6."
+  \stanza "6."
   "\nThen " "God " "sent " "an " an "gel " "from " hea "ven " "so " "high, "
   "\nTo " cer "tain " "poor " shep "herds " "in " "fields " "where " "they " "lie, "
   "\nAnd " "bade " "them " "no " lon "ger " "in " sor "row " "to " "stay, "
@@ -426,7 +426,7 @@ wordsMidi = \lyricmode {
   "\nSet " sor "row " a "side; "
   "\nChrist " Je "sus " "our " Sa "viour " "was " "born " "at " "this " "tide. "
 
-  \set stanza = "7."
+  \stanza "7."
   "\nThen " pre sent "ly " af "ter " "the " shep "herds " "did " "spy "
   "\nA " num "ber " "of " an "gels " "that " "stood " "in " "the " "sky; "
   "\nThey " joy ful "ly " talk "ed " "and " sweet "ly " "did " "sing, "

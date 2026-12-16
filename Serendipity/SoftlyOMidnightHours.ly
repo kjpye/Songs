@@ -1,4 +1,4 @@
-\version "2.22.1"
+\version "2.27.6"
 
 \include "articulate.ly"
 
@@ -190,7 +190,7 @@ nom  = { \set   ignoreMelismata = ##t }
 yesm = { \unset ignoreMelismata       }
 
 wordsSopOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Soft -- ly, O mid -- night hours!
   Move soft -- ly o'er the bow'rs __
   Where lies in hap -- py sleep a girl __ so fair!
@@ -198,7 +198,7 @@ wordsSopOne = \lyricmode {
   Our hearts in sleep to sway, __
   And cage __ cold fan -- cies in __ a moon -- light snare. __
 
-  \set stanza = "2."
+  \stanza "2."
   Round ev -- 'ry neck and arm
   En -- clasp a sep -- 'rate charm; __
   Hang o'er her pois'd, but breathe nor sigh __ nor pray'r;
@@ -208,7 +208,7 @@ wordsSopOne = \lyricmode {
 }
 
 wordsSopTwo = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Bend down your glit -- t'ring urns,
   Ere yet the dawn re -- turns, __
   And star with dew the lawn her feet __ shall tread;
@@ -216,7 +216,7 @@ wordsSopTwo = \lyricmode {
   Bid all the woods be calm, __
   Am -- bro -- sial dreams with health -- ful slum -- bers wed. __
 
-  \set stanza = "4."
+  \stanza "4."
   That so the Maid -- en may
   With smiles your care re -- pay. __
   When from her couch she lifts her gold -- en head;
@@ -227,7 +227,7 @@ wordsSopTwo = \lyricmode {
 }
 
 wordsSopSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Soft -- ly, O mid -- night hours!
   Move soft -- ly o'er the bow'rs __
   Where lies in hap -- py sleep a girl __ so fair!
@@ -235,7 +235,7 @@ wordsSopSingle = \lyricmode {
   Our hearts in sleep to sway, __
   And cage __ cold fan -- cies in __ a moon -- light snare. __
 
-  \set stanza = "2."
+  \stanza "2."
   Round ev -- 'ry neck and arm
   En -- clasp a sep -- 'rate charm; __
   Hang o'er her pois'd, but breathe nor sigh __ nor pray'r;
@@ -243,7 +243,7 @@ wordsSopSingle = \lyricmode {
   But hold your breath __ the while, __
   And let __ the wind sweep back __ your cloud -- y hair. __
 
-  \set stanza = "3."
+  \stanza "3."
   Bend down your glit -- t'ring urns,
   Ere yet the dawn re -- turns, __
   And star with dew the lawn her feet __ shall tread;
@@ -251,7 +251,7 @@ wordsSopSingle = \lyricmode {
   Bid all the woods be calm, __
   Am -- bro -- sial dreams with health -- ful slum -- bers wed. __
 
-  \set stanza = "4."
+  \stanza "4."
   That so the Maid -- en may
   With smiles your care re -- pay. __
   When from her couch she lifts her gold -- en head;
@@ -262,7 +262,7 @@ wordsSopSingle = \lyricmode {
 }
 
 wordsSopMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Soft" "ly, " "O " mid "night " "hours! "
   "\nMove " soft "ly " "o'er " "the " "bow'rs " 
   "\nWhere " "lies " "in " hap "py " "sleep " "a " "girl "  "so " "fair! "
@@ -270,7 +270,7 @@ wordsSopMidi = \lyricmode {
   "\nOur " "hearts " "in " "sleep " "to " "sway, " 
   "\nAnd " "cage "  "cold " fan "cies " "in "  "a " moon "light " "snare. " 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nRound " ev "'ry " "neck " "and " "arm "
   "\nEn" "clasp " "a " sep "'rate " "charm; " 
   "\nHang " "o'er " "her " "pois'd, " "but " "breathe " "nor " "sigh "  "nor " "pray'r; "
@@ -278,7 +278,7 @@ wordsSopMidi = \lyricmode {
   "\nBut " "hold " "your " "breath "  "the " "while, " 
   "\nAnd " "let "  "the " "wind " "sweep " "back "  "your " cloud "y " "hair. " 
 
-  \set stanza = "3."
+  \stanza "3."
   "\nBend " "down " "your " glit "t'ring " "urns, "
   "\nEre " "yet " "the " "dawn " re "turns, " 
   "\nAnd " "star " "with " "dew " "the " "lawn " "her " "feet "  "shall " "tread; "
@@ -286,7 +286,7 @@ wordsSopMidi = \lyricmode {
   "\nBid " "all " "the " "woods " "be " "calm, " 
   "\nAm" bro "sial " "dreams " "with " health "ful " slum "bers " "wed. " 
 
-  \set stanza = "4."
+  \stanza "4."
   "\nThat " "so " "the " Maid "en " "may "
   "\nWith " "smiles " "your " "care " re "pay. " 
   "\nWhen " "from " "her " "couch " "she " "lifts " "her " gold "en " "head; "
@@ -416,7 +416,7 @@ altoSingle = \relative {
 }
 
 wordsAltoOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Soft -- ly, O mid -- night hours!
   Move soft -- ly o'er the bow'rs __
   Where lies in hap -- py sleep a girl __ so __ fair! __
@@ -424,7 +424,7 @@ wordsAltoOne = \lyricmode {
   Our hearts in sleep to sway, __
   And cage __ cold fan -- cies in __ a moon -- light snare.
 
-  \set stanza = "2."
+  \stanza "2."
   Round ev -- 'ry neck and arm
   En -- clasp a sep -- 'rate charm; __
   Hang o'er her pois'd, but breathe nor sigh __ nor __ pray'r;
@@ -434,7 +434,7 @@ wordsAltoOne = \lyricmode {
 }
 
 wordsAltoTwo = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Bend down your glit -- t'ring urns,
   Ere yet the dawn re -- turns, __
   And star with dew the lawn er feet __ shall __ tread; __
@@ -442,7 +442,7 @@ wordsAltoTwo = \lyricmode {
   Bid all the woods be calm, __
   Am -- bro -- sial dreams with health -- ful slum -- bers wed.
 
-  \set stanza = "4."
+  \stanza "4."
   That so the Maid -- en may
   With smiles your care re -- pay. __
   When from her couch she lifts her gold -- en head;
@@ -453,7 +453,7 @@ wordsAltoTwo = \lyricmode {
 }
 
 wordsAltoSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Soft -- ly, O mid -- night hours!
   Move soft -- ly o'er the bow'rs __
   Where lies in hap -- py sleep a girl __ so __ fair! __
@@ -461,7 +461,7 @@ wordsAltoSingle = \lyricmode {
   Our hearts in sleep to sway, __
   And cage __ cold fan -- cies in __ a moon -- light snare.
 
-  \set stanza = "2."
+  \stanza "2."
   Round ev -- 'ry neck and arm
   En -- clasp a sep -- 'rate charm; __
   Hang o'er her pois'd, but breathe nor sigh __ nor __ pray'r;
@@ -469,7 +469,7 @@ wordsAltoSingle = \lyricmode {
   But hold your breath __ the while, __
   And let __ the wind sweep back __ your cloud -- y hair. __
 
-  \set stanza = "3."
+  \stanza "3."
   Bend down your glit -- t'ring urns,
   Ere yet the dawn re -- turns, __
   And star with dew the lawn er feet __ shall __ tread; __
@@ -477,7 +477,7 @@ wordsAltoSingle = \lyricmode {
   Bid all the woods be calm, __
   Am -- bro -- sial dreams with health -- ful slum -- bers wed.
 
-  \set stanza = "4."
+  \stanza "4."
   That so the Maid -- en may
   With smiles your care re -- pay. __
   When from her couch she lifts her gold -- en head;
@@ -488,7 +488,7 @@ wordsAltoSingle = \lyricmode {
 }
 
 wordsAltoMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Soft" "ly, " "O " mid "night " "hours! "
   "\nMove " soft "ly " "o'er " "the " "bow'rs " 
   "\nWhere " "lies " "in " hap "py " "sleep " "a " "girl "  "so "  "fair! " 
@@ -496,7 +496,7 @@ wordsAltoMidi = \lyricmode {
   "\nOur " "hearts " "in " "sleep " "to " "sway, " 
   "\nAnd " "cage "  "cold " fan "cies " "in "  "a " moon "light " "snare. "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nRound " ev "'ry " "neck " "and " "arm "
   "\nEn" "clasp " "a " sep "'rate " "charm; " 
   "\nHang " "o'er " "her " "pois'd, " "but " "breathe " "nor " "sigh "  "nor "  "pray'r; "
@@ -504,7 +504,7 @@ wordsAltoMidi = \lyricmode {
   "\nBut " "hold " "your " "breath "  "the " "while, " 
   "\nAnd " "let "  "the " "wind " "sweep " "back "  "your " cloud "y " "hair. " 
 
-  \set stanza = "3."
+  \stanza "3."
   "\nBend " "down " "your " glit "t'ring " "urns, "
   "\nEre " "yet " "the " "dawn " re "turns, " 
   "\nAnd " "star " "with " "dew " "the " "lawn " "er " "feet "  "shall "  "tread; " 
@@ -512,7 +512,7 @@ wordsAltoMidi = \lyricmode {
   "\nBid " "all " "the " "woods " "be " "calm, " 
   "\nAm" bro "sial " "dreams " "with " health "ful " slum "bers " "wed. "
 
-  \set stanza = "4."
+  \stanza "4."
   "\nThat " "so " "the " Maid "en " "may "
   "\nWith " "smiles " "your " "care " re "pay. " 
   "\nWhen " "from " "her " "couch " "she " "lifts " "her " gold "en " "head; "
@@ -642,7 +642,7 @@ tenorSingle = \relative {
 }
 
 wordsTenorOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Soft -- ly, O mid -- night hours!
   Move soft -- ly o'er the bow'rs __
   Where lies in hap -- py sleep a girl __ so __ fair!
@@ -650,7 +650,7 @@ wordsTenorOne = \lyricmode {
   Our hearts in sleep to sway, __
   And cage __ cold fan -- cies in __ a moon -- light snare.
 
-  \set stanza = "2."
+  \stanza "2."
   Round ev -- 'ry neck and arm
   En -- clasp a sep -- 'rate charm; __
   Hang o'er her pois'd, but breathe nor sigh __ nor __ pray'r;
@@ -660,7 +660,7 @@ wordsTenorOne = \lyricmode {
 }
 
 wordsTenorTwo = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Bend down your glit -- t'ring urns,
   Ere yet the dawn re -- turns, __
   And star with dew the lawn her feet __ shall tread; __
@@ -668,7 +668,7 @@ wordsTenorTwo = \lyricmode {
   Bid all the woods be calm, __
   Am -- bro -- sial dreams with health -- ful slum -- bers wed.
 
-  \set stanza = "4."
+  \stanza "4."
   That so the Maid -- en may
   With smiles your care re -- pay. __
   When from her couch she lifts her gold -- en head;
@@ -679,7 +679,7 @@ wordsTenorTwo = \lyricmode {
 }
 
 wordsTenorSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Soft -- ly, O mid -- night hours!
   Move soft -- ly o'er the bow'rs __
   Where lies in hap -- py sleep a girl __ so __ fair!
@@ -687,7 +687,7 @@ wordsTenorSingle = \lyricmode {
   Our hearts in sleep to sway, __
   And cage __ cold fan -- cies in __ a moon -- light snare.
 
-  \set stanza = "2."
+  \stanza "2."
   Round ev -- 'ry neck and arm
   En -- clasp a sep -- 'rate charm; __
   Hang o'er her pois'd, but breathe nor sigh __ nor __ pray'r;
@@ -695,7 +695,7 @@ wordsTenorSingle = \lyricmode {
   But hold your breath __ the while, __
   And let __ the wind sweep back __ your cloud -- y hair. __
 
-  \set stanza = "3."
+  \stanza "3."
   Bend down your glit -- t'ring urns,
   Ere yet the dawn re -- turns, __
   And star with dew the lawn her feet __ shall tread; __
@@ -703,7 +703,7 @@ wordsTenorSingle = \lyricmode {
   Bid all the woods be calm, __
   Am -- bro -- sial dreams with health -- ful slum -- bers wed.
 
-  \set stanza = "4."
+  \stanza "4."
   That so the Maid -- en may
   With smiles your care re -- pay. __
   When from her couch she lifts her gold -- en head;
@@ -714,7 +714,7 @@ wordsTenorSingle = \lyricmode {
 }
 
 wordsTenorMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Soft" "ly, " "O " mid "night " "hours! "
   "\nMove " soft "ly " "o'er " "the " "bow'rs " 
   "\nWhere " "lies " "in " hap "py " "sleep " "a " "girl "  "so "  "fair! "
@@ -722,7 +722,7 @@ wordsTenorMidi = \lyricmode {
   "\nOur " "hearts " "in " "sleep " "to " "sway, " 
   "\nAnd " "cage "  "cold " fan "cies " "in "  "a " moon "light " "snare. "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nRound " ev "'ry " "neck " "and " "arm "
   "\nEn" "clasp " "a " sep "'rate " "charm; " 
   "\nHang " "o'er " "her " "pois'd, " "but " "breathe " "nor " "sigh "  "nor "  "pray'r; "
@@ -730,7 +730,7 @@ wordsTenorMidi = \lyricmode {
   "\nBut " "hold " "your " "breath "  "the " "while, " 
   "\nAnd " "let "  "the " "wind " "sweep " "back "  "your " cloud "y " "hair. " 
 
-  \set stanza = "3."
+  \stanza "3."
   "\nBend " "down " "your " glit "t'ring " "urns, "
   "\nEre " "yet " "the " "dawn " re "turns, " 
   "\nAnd " "star " "with " "dew " "the " "lawn " "her " "feet "  "shall " "tread; " 
@@ -738,7 +738,7 @@ wordsTenorMidi = \lyricmode {
   "\nBid " "all " "the " "woods " "be " "calm, " 
   "\nAm" bro "sial " "dreams " "with " health "ful " slum "bers " "wed. "
 
-  \set stanza = "4."
+  \stanza "4."
   "\nThat " "so " "the " Maid "en " "may "
   "\nWith " "smiles " "your " "care " re "pay. " 
   "\nWhen " "from " "her " "couch " "she " "lifts " "her " gold "en " "head; "
@@ -866,7 +866,7 @@ bassSingle = \relative {
 }
 
 wordsBassOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Soft -- ly, O mid -- night hours!
   Move soft -- ly o'er the bow'rs __
   Where lies in hap -- py sleep a girl __ so __ fair!
@@ -874,7 +874,7 @@ wordsBassOne = \lyricmode {
   Our hearts in sleep to sway, __
   And cage __ cold fan -- cies in __ a moon -- light snare. __
 
-  \set stanza = "2."
+  \stanza "2."
   Round ev -- 'ry neck and arm
   En -- clasp a sep -- 'rate charm; __
   Hang o'er her pois'd, but breathe nor sigh nor __ pray'r;
@@ -884,7 +884,7 @@ wordsBassOne = \lyricmode {
 }
 
 wordsBassTwo = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Bend down your glit -- t'ring urns,
   Ere yet the dawn re -- turns, __
   And star with dew the lawn her feet shall tread;
@@ -892,7 +892,7 @@ wordsBassTwo = \lyricmode {
   Bid all the woods be calm, __
   Am -- bro -- sial dreams with health -- ful slum -- bers wed. __
 
-  \set stanza = "4."
+  \stanza "4."
   That so the Maid -- en may
   With smiles your care re -- pay. __
   When from her couch she lifts her gold -- en head;
@@ -903,7 +903,7 @@ wordsBassTwo = \lyricmode {
 }
 
 wordsBassSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Soft -- ly, O mid -- night hours!
   Move soft -- ly o'er the bow'rs __
   Where lies in hap -- py sleep a girl __ so __ fair!
@@ -911,7 +911,7 @@ wordsBassSingle = \lyricmode {
   Our hearts in sleep to sway, __
   And cage __ cold fan -- cies in __ a moon -- light snare. __
 
-  \set stanza = "2."
+  \stanza "2."
   Round ev -- 'ry neck and arm
   En -- clasp a sep -- 'rate charm; __
   Hang o'er her pois'd, but breathe nor sigh nor __ pray'r;
@@ -919,7 +919,7 @@ wordsBassSingle = \lyricmode {
   But hold your breath __ the while, __
   And let __ the wind sweep back __ your cloud -- y hair. __
 
-  \set stanza = "3."
+  \stanza "3."
   Bend down your glit -- t'ring urns,
   Ere yet the dawn re -- turns, __
   And star with dew the lawn her feet shall tread;
@@ -927,7 +927,7 @@ wordsBassSingle = \lyricmode {
   Bid all the woods be calm, __
   Am -- bro -- sial dreams with health -- ful slum -- bers wed. __
 
-  \set stanza = "4."
+  \stanza "4."
   That so the Maid -- en may
   With smiles your care re -- pay. __
   When from her couch she lifts her gold -- en head;
@@ -938,7 +938,7 @@ wordsBassSingle = \lyricmode {
 }
 
 wordsBassMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Soft" "ly, " "O " mid "night " "hours! "
   "\nMove " soft "ly " "o'er " "the " "bow'rs " 
   "\nWhere " "lies " "in " hap "py " "sleep " "a " "girl "  "so "  "fair! "
@@ -946,7 +946,7 @@ wordsBassMidi = \lyricmode {
   "\nOur " "hearts " "in " "sleep " "to " "sway, " 
   "\nAnd " "cage "  "cold " fan "cies " "in "  "a " moon "light " "snare. " 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nRound " ev "'ry " "neck " "and " "arm "
   "\nEn" "clasp " "a " sep "'rate " "charm; " 
   "\nHang " "o'er " "her " "pois'd, " "but " "breathe " "nor " "sigh " "nor "  "pray'r; "
@@ -954,7 +954,7 @@ wordsBassMidi = \lyricmode {
   "\nBut " "hold " "your " "breath "  "the " "while, " 
   "\nAnd " "let "  "the " "wind " "sweep " "back "  "your " cloud "y " "hair. " 
 
-  \set stanza = "3."
+  \stanza "3."
   "\nBend " "down " "your " glit "t'ring " "urns, "
   "\nEre " "yet " "the " "dawn " re "turns, " 
   "\nAnd " "star " "with " "dew " "the " "lawn " "her " "feet " "shall " "tread; "
@@ -962,7 +962,7 @@ wordsBassMidi = \lyricmode {
   "\nBid " "all " "the " "woods " "be " "calm, " 
   "\nAm" bro "sial " "dreams " "with " health "ful " slum "bers " "wed. " 
 
-  \set stanza = "4."
+  \stanza "4."
   "\nThat " "so " "the " Maid "en " "may "
   "\nWith " "smiles " "your " "care " re "pay. " 
   "\nWhen " "from " "her " "couch " "she " "lifts " "her " gold "en " "head; "

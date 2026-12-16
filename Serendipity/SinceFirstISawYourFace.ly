@@ -1,4 +1,4 @@
-\version "2.25.16"
+\version "2.27.6"
 
 \include "kjp.ly"
 
@@ -120,7 +120,7 @@ bass = \relative c {
 }
 
 sopranoWordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Since first I saw your face I re -- solv’d to ho -- nour and re -- known ye;
   If now I be dis -- dain’d, I wish my heart had ne -- ver known ye.
   \repeat volta 2 {
@@ -131,7 +131,7 @@ sopranoWordsOne = \lyricmode {
 }
 
 sopranoWordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   The sun, whose beams most glor -- i -- ous are,
   Re -- ject -- ed no be -- hold -- er;
   And your sweet beau -- ty past com -- pare,
@@ -145,7 +145,7 @@ sopranoWordsTwo = \lyricmode {
 }
 
 sopranoWordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   If I de -- sire or praise you too much,
   That fault you may for -- give me,
   Or if my hands had strayed a touch,
@@ -159,7 +159,7 @@ sopranoWordsThree = \lyricmode {
 }
 
 sopranoWordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Since " "first " "I " "saw " "your " "face " "I " re "solv’d " "to " ho "nour " "and " re "known " "ye; "
   "\nIf " "now " "I " "be " dis "dain'd, " "I " "wish " "my " "heart " "had " ne "ver " "known " "ye.\n"
   \repeat volta 2 {
@@ -168,7 +168,7 @@ sopranoWordsMidi = \lyricmode {
     "\nNo, " "no, " "no, " "my " "heart " "is " "fast, " "And " can "not " dis en tan "gle.\n"
   }
 
-  \set stanza = "2."
+  \stanza "2."
   "\nThe " "sun, " "whose " "beams " "most " glor i "ous " "are, "
   "\nRe" ject "ed " "no " be hold "er; "
   "\nAnd " "your " "sweet " beau "ty " "past " com "pare, "
@@ -180,7 +180,7 @@ sopranoWordsMidi = \lyricmode {
     "\nI " "leave " "my " "heart " be "hind " "me.\n"
   }
 
-  \set stanza = "3."
+  \stanza "3."
   "\nIf " "I " de "sire " "or " "praise " "you " "too " "much, "
   "\nThat " "fault " "you " "may " for "give " "me, "
   "\nOr " "if " "my " "hands " "had " "strayed " "a " "touch, "
@@ -194,7 +194,7 @@ sopranoWordsMidi = \lyricmode {
 }
 
 altoWordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Since first I saw your face I re -- solv’d to ho -- nour and re -- known ye;
   If now I be dis -- dain’d, I wish my heart had ne -- ver known ye.
   \repeat volta 2 {
@@ -205,7 +205,7 @@ altoWordsOne = \lyricmode {
 }
 
 altoWordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   The sun, whose beams most glor -- i -- ous are,
   Re -- ject -- ed no be -- hold -- er;
   And your sweet beau -- ty past com -- pare,
@@ -219,7 +219,7 @@ altoWordsTwo = \lyricmode {
 }
 
 altoWordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   If I de -- sire or praise you too much,
   That fault you may for -- give me,
   Or if my hands had strayed a touch,
@@ -233,7 +233,7 @@ altoWordsThree = \lyricmode {
 }
 
 altoWordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Since " "first " "I " "saw " "your " "face " "I " re "solv’d " "to " ho "nour " "and " re "known " "ye; "
   "\nIf " "now " "I " "be " dis "dain’d, " "I " "wish " "my " "heart " "had " ne "ver " "known " "ye.\n"
   \repeat volta 2 {
@@ -242,7 +242,7 @@ altoWordsMidi = \lyricmode {
     "\nNo, " "no, " "no, " "no, " "no, " "my " "heart " "is " "fast, " "And " can "not " dis en tan "gle.\n"
   }
 
-  \set stanza = "2."
+  \stanza "2."
   "\nThe " "sun, " "whose " "beams " "most " glor i "ous " "are, "
   "\nRe" ject "ed " "no " be hold "er; "
   "\nAnd " "your " "sweet " beau "ty " "past " com "pare, "
@@ -254,7 +254,7 @@ altoWordsMidi = \lyricmode {
     "\nI " "leave " "my " "heart " be "hind " "me.\n"
   }
 
-  \set stanza = "3."
+  \stanza "3."
   "\nIf " "I " de "sire " "or " "praise " "you " "too " "much, "
   "\nThat " "fault " "you " "may " for "give " "me, "
   "\nOr " "if " "my " "hands " "had " "strayed " "a " "touch, "
@@ -268,7 +268,7 @@ altoWordsMidi = \lyricmode {
 }
 
 tenorWordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Since first I saw your face I re -- solv’d to ho -- nour and re -- known ye;
   If now I be dis -- dain’d, I wish my heart had ne -- ver known ye.
   \repeat volta 2 {
@@ -279,7 +279,7 @@ tenorWordsOne = \lyricmode {
 }
 
 tenorWordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   The sun, whose beams most glor -- i -- ous are,
   Re -- ject -- ed no be -- hold -- er;
   And your sweet beau -- ty past com -- pare,
@@ -293,7 +293,7 @@ tenorWordsTwo = \lyricmode {
 }
 
 tenorWordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   If I de -- sire or praise you too much,
   That fault you may for -- give me,
   Or if my hands had strayed a touch,
@@ -307,7 +307,7 @@ tenorWordsThree = \lyricmode {
 }
 
 tenorWordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Since " "first " "I " "saw " "your " "face " "I " re "solv’d " "to " ho "nour " "and " re "known " "ye; "
   "\nIf " "now " "I " "be " dis "dain’d, " "I " "wish " "my " "heart " "had " ne "ver " "known " "ye.\n"
   \repeat volta 2 {
@@ -316,7 +316,7 @@ tenorWordsMidi = \lyricmode {
     "\nNo, " "no, " "no, " "no, " "no, " "my " "heart " "is " "fast, " "And " can "not " dis en tan "gle.\n"
   }
 
-  \set stanza = "2."
+  \stanza "2."
   "\nThe " "sun, " "whose " "beams " "most " glor i "ous " "are, "
   "\nRe" ject "ed " "no " be hold "er; "
   "\nAnd " "your " "sweet " beau "ty " "past " com "pare, "
@@ -328,7 +328,7 @@ tenorWordsMidi = \lyricmode {
     "\nI " "leave " "my " "heart " be "hind " "me.\n"
   }
 
-  \set stanza = "3."
+  \stanza "3."
   "\nIf " "I " de "sire " "or " "praise " "you " "too " "much, "
   "\nThat " "fault " "you " "may " for "give " "me, "
   "\nOr " "if " "my " "hands " "had " "strayed " "a " "touch, "
@@ -342,7 +342,7 @@ tenorWordsMidi = \lyricmode {
 }
 
 bassWordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Since first I saw your face I re -- solv’d to ho -- nour and re -- known ye;
   If now I be dis -- dain’d, I wish my heart had ne -- ver known ye.
   \repeat volta 2 {
@@ -353,7 +353,7 @@ bassWordsOne = \lyricmode {
 }
 
 bassWordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   The sun, whose beams most glor -- i -- ous are,
   Re -- ject -- ed no be -- hold -- er;
   And your sweet beau -- ty past com -- pare,
@@ -367,7 +367,7 @@ bassWordsTwo = \lyricmode {
 }
 
 bassWordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   If I de -- sire or praise you too much,
   That fault you may for -- give me,
   Or if my hands had strayed a touch,
@@ -381,7 +381,7 @@ bassWordsThree = \lyricmode {
 }
 
 bassWordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Since " "first " "I " "saw " "your " "face " "I " re "solv’d " "to " ho "nour " "and " re "known " "ye; "
   "\nIf " "now " "I " "be " dis "dain’d, " "I " "wish " "my " "heart " "had " ne "ver " "known " "ye.\n"
   \repeat volta 2 {
@@ -390,7 +390,7 @@ bassWordsMidi = \lyricmode {
     "\nNo, " "no, " "no, " "no, " "no, " "my " "heart " "is " "fast, " "And " can "not " dis en tan "gle.\n"
   }
 
-  \set stanza = "2."
+  \stanza "2."
   "\nThe " "sun, " "whose " "beams " "most " glor i "ous " "are, "
   "\nRe" ject "ed " "no " be hold "er; "
   "\nAnd " "your " "sweet " beau "ty " "past " com "pare, "
@@ -402,7 +402,7 @@ bassWordsMidi = \lyricmode {
     "\nI " "leave " "my " "heart " be "hind " "me.\n"
   }
 
-  \set stanza = "3."
+  \stanza "3."
   "\nIf " "I " de "sire " "or " "praise " "you " "too " "much, "
   "\nThat " "fault " "you " "may " for "give " "me, "
   "\nOr " "if " "my " "hands " "had " "strayed " "a " "touch, "

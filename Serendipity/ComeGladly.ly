@@ -1,4 +1,4 @@
-\version "2.22.0"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 \include "articulate.ly"
@@ -302,7 +302,7 @@ soprano = \relative {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Come glad -- ly, come gai -- ly, come gath -- er to -- geth -- er!
   Bright is the dawn -- ing and joy -- ous the morn.
   The shep -- herds are tell -- ing of an -- gels' good tid -- ings,
@@ -312,7 +312,7 @@ wordsOne = \lyricmode {
   in ex -- cel -- sis De -- o.
   Sing glo -- ri -- \set associatedVoice = alignerT a.
 
-  \set stanza = "2."
+  \stanza "2."
   O how can this in -- fant so lit -- tle and help -- less,
   How can one ba -- by re -- deem all the \set associatedVoice = alignerS world?
   In mer -- cy and mys -- ter -- y God is a -- mong us;
@@ -322,10 +322,10 @@ wordsOne = \lyricmode {
   in ex -- cel -- sis De -- o.
   Sing glo -- ri -- \set associatedVoice = alignerT a.
 
-  \set stanza = "3."
+  \stanza "3."
   \set associatedVoice = alignerS But
 
-  \set stanza = "4."
+  \stanza "4."
   Re -- joice in the mar -- vel -- ous hope we are giv -- en.
   Ser -- a -- phim, sing what the proph -- ets pro -- claim!
   All glo -- ry to God in the heights of high heav -- en,
@@ -348,7 +348,7 @@ wordsTwo = \lyricmode {
   _ _ _ _ _ _ _ _ _ _
   _ _ _ _ _ _ _ _ _ _
   _ _ _ _ _ \set associatedVoice = alignerT _ _
-  \set stanza = "(3.)"
+  \stanza "(3.)"
   who can be -- lieve such a won -- der -- ful sto -- ry?
   Who can ac -- cept what the mes -- sen -- gers \set associatedVoice = alignerS say?
   The hum -- ble, the gen -- tle, the meek will re -- ceive it.
@@ -356,7 +356,7 @@ wordsTwo = \lyricmode {
 }
 
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Come glad -- ly, come gai -- ly, come gath -- er to -- geth -- er!
   Bright is the dawn -- ing and joy -- ous the morn.
   The shep -- herds are tell -- ing of an -- gels' good tid -- ings,
@@ -366,7 +366,7 @@ wordsSingle = \lyricmode {
   in ex -- cel -- sis De -- o.
   Sing glo -- ri -- \set associatedVoice = alignerT a.
 
-  \set stanza = "2."
+  \stanza "2."
   O how can this in -- fant so lit -- tle and help -- less,
   How can one ba -- by re -- deem all the \set associatedVoice = alignerS world?
   In mer -- cy and mys -- ter -- y God is a -- mong us;
@@ -376,7 +376,7 @@ wordsSingle = \lyricmode {
   in ex -- cel -- sis De -- o.
   Sing glo -- ri -- \set associatedVoice = alignerT a.
 
-  \set stanza = "3."
+  \stanza "3."
   \set associatedVoice = alignerS
   But who can be -- lieve such a won -- der -- ful sto -- ry?
   Who can ac -- cept what the mes -- sen -- gers \set associatedVoice = alignerS say?
@@ -386,7 +386,7 @@ wordsSingle = \lyricmode {
   in ex -- cel -- sis De -- o.
   Sing glo -- ri -- \set associatedVoice = alignerT a.
 
-  \set stanza = "4."
+  \stanza "4."
   Re -- joice in the mar -- vel -- ous hope we are giv -- en.
   Ser -- a -- phim, sing what the proph -- ets pro -- claim!
   All glo -- ry to God in the heights of high heav -- en,
@@ -402,7 +402,7 @@ wordsSingle = \lyricmode {
 }
 
 wordsMidiWomen = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Come " glad "ly, " "come " gai "ly, " "come " gath "er " to geth "er! "
   "\nBright " "is " "the " dawn "ing " "and " joy "ous " "the " "morn. "
   "\nThe " shep "herds " "are " tell "ing " "of " an "gels' " "good " tid "ings, "
@@ -412,7 +412,7 @@ wordsMidiWomen = \lyricmode {
   "\nin " ex cel "sis " De "o. "
   "\nSing " glo ri "a. "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nIn " mer "cy " "and " mys ter "y " "God " "is " a "mong " "us; "
   "\nThe " "hands " "that " "made " heav "en " "are " ti "ny " "and " "curled. "
   
@@ -420,7 +420,7 @@ wordsMidiWomen = \lyricmode {
   "\nin " ex cel "sis " De "o. "
   "\nSing " glo ri "a. "
 
-  \set stanza = "3."
+  \stanza "3."
   "\nThe " hum "ble, " "the " gen "tle, " "the " "meek " "will " re "ceive " "it. "
   "\nThe " "proud " "and " "the " "tough " "and " "the " "strong " "turn " a "way. "
   "\nSing " glo ri "a, " glo ri a ri a ri "a "
@@ -428,7 +428,7 @@ wordsMidiWomen = \lyricmode {
   "\nSing " glo ri "a. "
 
 
-  \set stanza = "4."
+  \stanza "4."
   "\nRe" "joice " "in " "the " mar vel "ous " "hope " "we " "are " giv "en. "
   "\nSer" a "phim, " "sing " "what " "the " proph "ets " pro "claim! "
   "\nAll " glo "ry " "to " "God " "in " "the " "heights " "of " "high " heav "en, "
@@ -443,18 +443,18 @@ wordsMidiWomen = \lyricmode {
 }
 
 wordsMidiMen = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "in " ex cel "sis " De "o. "
   "\nSing " glo ri "a. "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nO " "how " "can " "this " in "fant " "so " lit "tle " "and " help "less, "
   "\nHow " "can " "one " ba "by " re "deem " "all " "the " "world? "
   
   "\nin " ex cel "sis " De "o. "
   "\nSing " glo ri "a. "
 
-  \set stanza = "3."
+  \stanza "3."
   "\nBut " "who " "can " be "lieve " "such " "a " won der "ful " sto "ry? "
   "\nWho " "can " ac "cept " "what " "the " mes sen "gers " "say? "
 
@@ -462,7 +462,7 @@ wordsMidiMen = \lyricmode {
   "\nSing " glo ri "a. "
 
 
-  \set stanza = "4."
+  \stanza "4."
   "\nRe" "joice " "in " "the " mar vel "ous " "hope " "we " "are " giv "en. "
   "\nSer" a "phim, " "sing " "what " "the " proph "ets " pro "claim! "
   "\nAll " glo "ry " "to " "God " "in " "the " "heights " "of " "high " heav "en, "

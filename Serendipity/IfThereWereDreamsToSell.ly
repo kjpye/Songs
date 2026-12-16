@@ -1,4 +1,4 @@
-\version "2.25.18"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -115,7 +115,7 @@ sopranoSingle = {
 }
 
 wordsSopOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   If there were dreams to sell,
   What __ would you buy?
   Some cost a pass -- ing bell;
@@ -130,7 +130,7 @@ wordsSopOne = \lyricmode {
 }
 
 wordsSopTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   A cot -- tage lone and still,
   With __ bow -- ers nigh,
   Shad -- owy, my woes to still,
@@ -144,7 +144,7 @@ wordsSopTwo = \lyricmode {
 }
 
 wordsSopMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "If " "there " "were " "dreams " "to " "sell, "
   "\nWhat "  "would " "you " "buy? "
   "\nSome " "cost " "a " pass "ing " "bell; "
@@ -157,7 +157,7 @@ wordsSopMidi = \lyricmode {
   "\nAnd " "the " \set ignoreMelismata = ##t cri "er " \unset ignoreMelismata "rang " "the " "bell, " 
   "\nWhat " "would " "you " "buy? "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nA " cot "tage " "lone " "and " "still, "
   "\nWith "  bow "ers " "nigh, "
   "\nShad" "owy, " "my " "woes " "to " "still, "
@@ -217,7 +217,7 @@ altoSingle = {
 }
 
 wordsAltoOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   If there were dreams to sell, __
   What __ would you buy?
   Some cost a pass -- ing bell;
@@ -233,7 +233,7 @@ wordsAltoOne = \lyricmode {
 }
 
 wordsAltoTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   A cot -- tage lone and still,
   With __ bow -- ers nigh,
   Shad -- owy, my woes to still,
@@ -249,7 +249,7 @@ wordsAltoTwo = \lyricmode {
 }
 
 wordsAltoMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "If " "there " "were " "dreams " "to " "sell, " 
   "\nWhat "  "would " "you " "buy? "
   "\nSome " "cost " "a " pass "ing " "bell; "
@@ -263,7 +263,7 @@ wordsAltoMidi = \lyricmode {
   "\nAnd " "the " \set ignoreMelismata = ##t cri "er " \unset ignoreMelismata "rang " "the " "bell, " 
   "\nWhat " "would " "you " "buy? "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nA " cot "tage " "lone " "and " "still, "
   "\nWith "  bow "ers " "nigh, "
   "\nShad" "owy, " "my " "woes " "to " "still, "
@@ -325,7 +325,7 @@ tenorSingle = {
 }
 
 wordsTenorOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   If there were dreams to sell,
   What __ would you buy?
   Some cost a pass -- ing bell; __
@@ -341,7 +341,7 @@ wordsTenorOne = \lyricmode {
 }
 
 wordsTenorTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   A cot -- tage lone and still,
   With __ bow -- ers nigh,
   Shad -- owy, my woes to still,
@@ -357,7 +357,7 @@ wordsTenorTwo = \lyricmode {
 }
 
 wordsTenorMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "If " "there " "were " "dreams " "to " "sell, "
   "\nWhat "  "would " "you " "buy? "
   "\nSome " "cost " "a " pass "ing " "bell; " 
@@ -371,7 +371,7 @@ wordsTenorMidi = \lyricmode {
   "\nAnd " "the " \set ignoreMelismata = ##t cri "er " "rang " "the " \unset ignoreMelismata  "bell, " 
   "\nWhat " "would " "you " "buy? "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nA " cot "tage " "lone " "and " "still, "
   "\nWith "  bow "ers " "nigh, "
   "\nShad" "owy, " "my " "woes " "to " "still, "
@@ -434,7 +434,7 @@ bassSingle = {
 }
 
 wordsBassOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   If there were dreams to sell,
   What __ would you buy?
   Some cost a pass -- ing bell;
@@ -448,7 +448,7 @@ wordsBassOne = \lyricmode {
 }
 
 wordsBassTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   A cot -- tage lone and still,
   With __ bow -- ers nigh,
   Shad -- owy, my woes to still,
@@ -462,7 +462,7 @@ wordsBassTwo = \lyricmode {
 }
 
 wordsBassMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "If " "there " "were " "dreams " "to " "sell, "
   "\nWhat "  "would " "you " "buy? "
   "\nSome " "cost " "a " pass "ing " "bell; "
@@ -474,7 +474,7 @@ wordsBassMidi = \lyricmode {
   "\nAnd " "the " \set ignoreMelismata = ##t cri "er " \unset ignoreMelismata "rang " "the " "bell, " 
   "\nWhat " "would " "you " "buy? "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nA " cot "tage " "lone " "and " "still, "
   "\nWith "  bow "ers " "nigh, "
   "\nShad" "owy, " "my " "woes " "to " "still, "

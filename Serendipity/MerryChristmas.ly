@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 \include "articulate.ly"
@@ -95,7 +95,7 @@ soprano = \relative {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Sun gleams bright, Hearts are light,
   Mer -- ry, mer -- ry Christ -- mas.
   Bells ring out, Child -- ren shout,
@@ -107,7 +107,7 @@ wordsOne = \lyricmode {
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   Gold -- en day, When we say,
   Mer -- ry, mer -- ry Christ -- mas.
   In the street, Where we meet,
@@ -117,7 +117,7 @@ wordsTwo = \lyricmode {
   Earth and sky, Sound the cry,
   “Wel -- come Christ -- mas morn -- ing”
 
-  \set stanza = "3."
+  \stanza "3."
   So with joy, Girl and boy,
   Sing with us to -- geth -- er;
   On this morn, Christ __ was born,
@@ -129,7 +129,7 @@ wordsTwo = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Sun " "gleams " "bright, " "Hearts " "are " "light, "
   "\nMer" "ry, " mer "ry " Christ "mas. "
   "\nBells " "ring " "out, " Child "ren " "shout, "
@@ -139,7 +139,7 @@ wordsMidi = \lyricmode {
   "\nRid" "ing " "by " Stock "men " "cry, "
   "\n“Wel" "come " Christ "mas " morn "ing”\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nGold" "en " "day, " "When " "we " "say, "
   "\nMer" "ry, " mer "ry " Christ "mas. "
   "\nIn " "the " "street, " "Where " "we " "meet, "
@@ -149,7 +149,7 @@ wordsMidi = \lyricmode {
   "\nEarth " "and " "sky, " "Sound " "the " "cry, "
   "\n“Wel" "come " Christ "mas " morn "ing”\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nSo " "with " "joy, " "Girl " "and " "boy, "
   "\nSing " "with " "us " to geth "er; "
   "\nOn " "this " "morn, " "Christ "  "was " "born, "

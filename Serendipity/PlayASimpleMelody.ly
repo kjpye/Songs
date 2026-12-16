@@ -1,4 +1,4 @@
-\version "2.25.9"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 \include "articulate.ly"

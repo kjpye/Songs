@@ -1,4 +1,4 @@
-\version "2.22.0"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 \include "articulate.ly"
@@ -215,7 +215,7 @@ soprano = \relative {
 }
 
 words = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Thou must leave thy low -- ly dwell -- ing,
   The hum -- ble crib, the sta -- ble bare,
   Babe, all mor -- tal babes ex -- cel -- ling,
@@ -226,7 +226,7 @@ words = \lyricmode {
   Shel -- ter thee with ten -- der care,
   shel -- ter thee with ten -- der care!
   
-  \set stanza = "2."
+  \stanza "2."
   Bless -- ed Je -- sus, we __ im -- plore thee
   With hum -- ble love and ho -- ly fear,
   In the land that lies __ be -- fore thee,
@@ -237,7 +237,7 @@ words = \lyricmode {
   Ev -- er to thy heart be dear,
   ev -- er to thy heart be dear!
 
-  \set stanza = "3."
+  \stanza "3."
   Blest are ye be -- yond all mea -- sure,
   Thou hap -- py fa -- ther, mo -- ther mild!
   Guard ye well your heav'n -- ly trea -- sure,
@@ -250,7 +250,7 @@ words = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Thou " "must " "leave " "thy " low "ly " dwell "ing, "
   "\nThe " hum "ble " "crib, " "the " sta "ble " "bare, "
   "\nBabe, " "all " mor "tal " "babes " ex cel "ling, "
@@ -261,7 +261,7 @@ wordsMidi = \lyricmode {
   "\nShel" "ter " "thee " "with " ten "der " "care, "
   "\nshel" "ter " "thee " "with " ten "der " "care!\n"
   
-  \set stanza = "2."
+  \stanza "2."
   "\nBless" "ed " Je "sus, " "we "  im "plore " "thee "
   "\nWith " hum "ble " "love " "and " ho "ly " "fear, "
   "\nIn " "the " "land " "that " "lies "  be "fore " "thee, "
@@ -272,7 +272,7 @@ wordsMidi = \lyricmode {
   "\nEv" "er " "to " "thy " "heart " "be " "dear, "
   "\nev" "er " "to " "thy " "heart " "be " "dear!\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nBlest " "are " "ye " be "yond " "all " mea "sure, "
   "\nThou " hap "py " fa "ther, " mo "ther " "mild! "
   "\nGuard " "ye " "well " "your " heav'n "ly " trea "sure, "
@@ -679,7 +679,7 @@ bassAlternate = \relative {
 }
 
 wordsBass = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Thou must leave thy low -- ly dwell -- ing,
   The hum -- ble crib, the sta -- ble bare,
   Babe, all babes ex -- cel -- ling,
@@ -690,7 +690,7 @@ wordsBass = \lyricmode {
   Shel -- ter thee with ten -- der care,
   shel -- ter thee with ten -- der care!
   
-  \set stanza = "2."
+  \stanza "2."
   Bless -- ed Je -- sus, we __ im -- plore thee
   With hum -- ble love and ho -- ly fear,
   In the land that lies __ be -- fore thee,
@@ -701,7 +701,7 @@ wordsBass = \lyricmode {
   Ev -- er to thy heart be dear,
   ev -- er to thy heart be dear!
 
-  \set stanza = "3."
+  \stanza "3."
   Blest are ye be -- yond all mea -- sure,
   Thou hap -- py fa -- ther, mo -- ther mild!
   Guard ye well your heav'n -- ly trea -- sure,
@@ -714,7 +714,7 @@ wordsBass = \lyricmode {
 }
 
 wordsBassMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Thou " "must " "leave " "thy " low "ly " dwell "ing, "
   "\nThe " hum "ble " "crib, " "the " sta "ble " "bare, "
   "\nBabe, " "all " "babes " ex cel "ling, "
@@ -725,7 +725,7 @@ wordsBassMidi = \lyricmode {
   "\nShel" "ter " "thee " "with " ten "der " "care, "
   "\nshel" "ter " "thee " "with " ten "der " "care!\n"
   
-  \set stanza = "2."
+  \stanza "2."
   "\nBless" "ed " Je "sus, " "we "  im "plore " "thee "
   "\nWith " hum "ble " "love " "and " ho "ly " "fear, "
   "\nIn " "the " "land " "that " "lies "  be "fore " "thee, "
@@ -736,7 +736,7 @@ wordsBassMidi = \lyricmode {
   "\nEv" "er " "to " "thy " "heart " "be " "dear, "
   "\nev" "er " "to " "thy " "heart " "be " "dear!\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nBlest " "are " "ye " be "yond " "all " mea "sure, "
   "\nThou " hap "py " fa "ther, " mo "ther " "mild! "
   "\nGuard " "ye " "well " "your " heav'n "ly " trea "sure, "

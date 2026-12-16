@@ -1,4 +1,4 @@
-\version "2.25.14"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "articulate.ly"
@@ -134,7 +134,7 @@ yesm = { \unset ignoreMelismata       }
 verses = 2
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Be -- lieve me, if all those en -- dear -- ing young charms which I gaze on so fond -- ly to -- day,
   Were to change by to -- mor -- row, and fleet in my arms,
   Like _ fair -- y gifts fad -- ing a -- way,
@@ -145,7 +145,7 @@ wordsOne = \lyricmode {
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   It is not while beau -- ty and youth are thine own,
   And thy cheeks un -- pro -- faned by a tear,
   That the ferv -- our and faith of a soul can be known,
@@ -157,7 +157,7 @@ wordsTwo = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Be" "lieve " "me, " "if " "all " "those " en dear "ing " "young " "charms " "which " "I " "gaze " "on " "so " fond "ly " to "day, "
   "\nWere " "to " "change " "by " to mor "row, " "and " "fleet " "in " "my " "arms, "
   "\nLike " "" fair "y " "gifts " fad "ing " a "way, "
@@ -166,7 +166,7 @@ wordsMidi = \lyricmode {
   "\nAnd " a "round " "the " "dear " ru "in, " "each " "wish " "of " "my " "heart, "
   "\nWould " en "twine " it "self " ver dant "ly " "still.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nIt " "is " "not " "while " beau "ty " "and " "youth " "are " "thine " "own, "
   "\nAnd " "thy " "cheeks " un pro "faned " "by " "a " "tear, "
   "\nThat " "the " ferv "our " "and " "faith " "of " "a " "soul " "can " "be " "known, "

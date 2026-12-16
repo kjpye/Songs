@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 \include "articulate.ly"
 
@@ -103,7 +103,7 @@ chorusMen = \lyricmode {
 verses = 2
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Glor- y to Thee, my God, this day,
   For all the mer- cies on my way;
   Glor- y to Thee for strength re- newed,
@@ -111,7 +111,7 @@ wordsOne = \lyricmode {
 }
   
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   Sup- ply my need, be Thou my store,
   My treas- ure and my bound- less lore;
   Teach me to use Thy gifts, Thy grace,
@@ -119,13 +119,13 @@ wordsTwo = \lyricmode {
 }
   
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Glor" "y " "to " "Thee, " "my " "God, " "this " "day, "
   "\nFor " "all " "the " mer "cies " "on " "my " "way; "
   "\nGlor" "y " "to " "Thee " "for " "strength " re "newed, "
   "\nFor " e "very " "thought " "by " "Thee " im "bued.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nSup" "ply " "my " "need, " "be " "Thou " "my " "store, "
   "\nMy " treas "ure " "and " "my " bound "less " "lore; "
   "\nTeach " "me " "to " "use " "Thy " "gifts, " "Thy " "grace, "

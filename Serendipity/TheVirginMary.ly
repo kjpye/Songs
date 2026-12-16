@@ -1,4 +1,4 @@
-\version "2.25.18"
+\version "2.27.6"
 
 \include "kjp.ly"
 
@@ -195,7 +195,7 @@ pianoLHtwo = \relative c, {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   The vir- gin Ma- ry had a ba- by boy,
   the vir- gin Ma- ry had a ba- by boy,
   the vir- gin Ma- ry had a ba- by boy,
@@ -203,7 +203,7 @@ wordsOne = \lyricmode {
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   The an- gels sang _ when the ba- by born,
   the an- gels sang _ when the ba- by born,
   the an- gels sang _ when the ba- by born,
@@ -224,7 +224,7 @@ chorus = \lyricmode {
 }
 
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   The wise men saw _ where the ba- by born,
   the wise men saw _ where the ba- by born,
   the wise men saw _ where the ba- by born,
@@ -232,7 +232,7 @@ wordsThree = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "The " vir "gin " Ma "ry " "had " "a " ba "by " "boy, "
   "\nthe " vir "gin " Ma "ry " "had " "a " ba "by " "boy, "
   "\nthe " vir "gin " Ma "ry " "had " "a " ba "by " "boy, "
@@ -248,7 +248,7 @@ wordsMidi = \lyricmode {
   "\nhe " "come " "from " "the " glo "ry, "
   "\nhe " "come " "from " "the " glo "rious " king "dom. "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nThe " an "gels " "sang " "" "when " "the " ba "by " "born, "
   "\nthe " an "gels " "sang " "" "when " "the " ba "by " "born, "
   "\nthe " an "gels " "sang " "" "when " "the " ba "by " "born, "
@@ -265,7 +265,7 @@ wordsMidi = \lyricmode {
   "\nhe " "come " "from " "the " glo "ry, "
   "\nhe " "come " "from " "the " glo "rious " king "dom, "
 
-  \set stanza = "3."
+  \stanza "3."
   "\nThe " "wise " "men " "saw " "" "where " "the " ba "by " "born, "
   "\nthe " "wise " "men " "saw " "" "where " "the " ba "by " "born, "
   "\nthe " "wise " "men " "saw " "" "where " "the " ba "by " "born, "
@@ -288,7 +288,7 @@ wordsOYes = \lyricmode {
   O yes, be- liev- er,
 }
   
-#(set-global-staff-size 17)
+#(set-global-staff-size 16)
 
 \book {
   \paper {

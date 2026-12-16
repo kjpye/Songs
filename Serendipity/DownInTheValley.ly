@@ -1,4 +1,4 @@
-\version "2.25.16"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -196,7 +196,7 @@ sopranoSingle = {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Down in the val -- ley,
   Val -- ley so low, __
   late in the eve -- nin’,
@@ -207,11 +207,11 @@ wordsOne = \lyricmode {
   Late in the eve -- nin’,
   Hear that train blow. __
 
-  \set stanza = "2."
+  \stanza "2."
   The train don’t
   _ __
 
-  \set stanza = "3."
+  \stanza "3."
   Down in the val -- ley,
   Val -- ley so low __
   Late in the eve -- nin’,
@@ -225,7 +225,7 @@ wordsOne = \lyricmode {
 
 wordsTwo = \lyricmode {
   _ _ _
-  \set stanza = "2."
+  \stanza "2."
   stay, Love, it goes right through, __
   And now it’s gone, Love,
   And so are you. __
@@ -236,7 +236,7 @@ wordsTwo = \lyricmode {
 }
 
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Down in the val -- ley,
   Val -- ley so low, __
   late in the eve -- nin’,
@@ -247,7 +247,7 @@ wordsSingle = \lyricmode {
   Late in the eve -- nin’,
   Hear that train blow. __
 
-  \set stanza = "2."
+  \stanza "2."
   The train don’t stay, Love,
   it goes right through, __
   And now it’s gone, Love,
@@ -257,7 +257,7 @@ wordsSingle = \lyricmode {
   Put your arms ’round me
   Feel my heart break. __
 
-  \set stanza = "3."
+  \stanza "3."
   Down in the val -- ley,
   Val -- ley so low __
   Late in the eve -- nin’,
@@ -270,7 +270,7 @@ wordsSingle = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Down " "in " "the " val "ley, "
   "\nVal" "ley " "so " "low, " 
   "\nlate " "in " "the " eve "nin’, "
@@ -281,7 +281,7 @@ wordsMidi = \lyricmode {
   "\nLate " "in " "the " eve "nin’, "
   "\nHear " "that " "train " "blow. " 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nThe " "train " "don’t " "stay, " "Love, "
   "\nit " "goes " "right " "through, " 
   "\nAnd " "now " "it’s " "gone, " "Love, "
@@ -291,7 +291,7 @@ wordsMidi = \lyricmode {
   "\nPut " "your " "arms " "’round " "me "
   "\nFeel " "my " "heart " "break. " 
 
-  \set stanza = "3."
+  \stanza "3."
   "\nDown " "in " "the " val "ley, "
   "\nVal" "ley " "so " "low " 
   "\nLate " "in " "the " eve "nin’, "
@@ -376,13 +376,13 @@ alto = \relative {
 }
 
 wordsAltoOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Down in the
 }
 
 wordsAltoTwo = \lyricmode {
   _ _ _
-  \set stanza = "2."
+  \stanza "2."
   stay, Love,
 }
 
@@ -460,13 +460,13 @@ tenor = \relative {
 }
 
 wordsTenorOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Down in the
 }
 
 wordsTenorTwo = \lyricmode {
   _ _ _
-  \set stanza = "2."
+  \stanza "2."
   stay, Love,
 }
 
@@ -545,13 +545,13 @@ bass = \relative {
 }
 
 wordsBassOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Down in the
 }
 
 wordsBassTwo = \lyricmode {
   _ _ _
-  \set stanza = "2."
+  \stanza "2."
   stay, Love,
 }
 

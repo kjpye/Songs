@@ -1,4 +1,4 @@
-\version "2.25.13"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "articulate.ly"
@@ -131,7 +131,7 @@ bass = \relative {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Bring me, said Da -- vid, the harp I a -- \nom dore,
   I \yesm long, ere death calls me, to play it once more __
   Help me to reach my be -- lov'd strings a -- gain, __
@@ -139,7 +139,7 @@ wordsOne = \lyricmode {
 }
   
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   Last night I heard a kind an -- gel thus say, __
   "\"Da" -- vid, fly home on the wings of thy "lay,\"" __
   Harp of my youth, and thy mus -- ic, a -- dieu, __
@@ -147,12 +147,12 @@ wordsTwo = \lyricmode {
 }
   
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Bring me, said Da -- vid, the harp I a -- dore,
   I long, ere death calls me, to play it once more __
   Help me to reach my be -- lov'd strings a -- gain, __
   On wid -- ow and child -- ren, God's bless -- ing re -- main.
-  \set stanza = "2."
+  \stanza "2."
   Last night I heard a kind an -- gel thus say, __
   "\"Da" -- vid, fly home on the wings of thy "lay,\"" __
   Harp of my youth, and thy mus -- ic, a -- dieu, __
@@ -160,12 +160,12 @@ wordsSingle = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Bring " "me, " "said " Da "vid, " "the " "harp " "I " a \set ignoreMelismata = ##t "dore, "
   "\nI " \unset ignoreMelismata "long, " "ere " "death " "calls " "me, " "to " "play " "it " "once " "more "
   "\nHelp " "me " "to " "reach " "my " be "lov'd " "strings " a "gain, "
   "\nOn " wid "ow " "and " child "ren, " "God's " bless "ing " re "main.\n"
-  \set stanza = "2."
+  \stanza "2."
   "\nLast " "night " "I " "heard " "a " "kind " an "gel " "thus " "say, "
   "\n\"Da" "vid, " "fly " "home " "on " "the " "wings " "of " "thy " "lay,\" "
   "\nHarp " "of " "my " "youth, " "and " "thy " mus "ic, " a "dieu, "

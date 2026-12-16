@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 \include "predefined-ukulele-fretboards.ly"
 \include "articulate.ly"
@@ -76,7 +76,7 @@ chorus = \lyricmode {
 }
 
 verseOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Dar -- ling, I am grow -- ing old, __
   Sil -- ver threads a -- mong the gold
   Shine up -- on my brow to -- day, __
@@ -88,7 +88,7 @@ verseOne = \lyricmode {
 }
 
 verseTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   When your hair is sil -- ver white __
   And your cheeks no long -- er bright
   With the ros -- es of the May, __
@@ -100,7 +100,7 @@ verseTwo = \lyricmode {
 }
 
 verseThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Love can nev -- er more grow old, __
   Locks may lose their brown and gold;
   Cheeks may fade and hol -- low grow, __

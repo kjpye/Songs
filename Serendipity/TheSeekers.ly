@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 
@@ -154,7 +154,7 @@ nom  = {   \set ignoreMelismata = ##t }
 yesm = { \unset ignoreMelismata       }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Friends and loves we have none, nor wealth nor blessed a -- bode, __
   \nom But the \yesm hope, the burn -- ing hope, and the road, the o -- pen road. __
   Not for us are con -- tent, and qui -- \nom et and \yesm peace of mind,
@@ -162,7 +162,7 @@ wordsOne = \lyricmode {
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   \nom There is \yesm no so -- lace on earth for us __ for such as __ we, __
   Who __ \nom search for \yesm the hid -- den beau -- ty that eyes may nev -- er see. __
   \nom On -- ly \yesm the road and the dawn, the sun, the wind, \nom and the \yesm rain,
@@ -171,7 +171,7 @@ wordsTwo = \lyricmode {
 }
 
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   We tra -- vel the dus -- ty __ road, till the light of the day is __ dim,__
   And __ sun -- set shows the spires __ a -- way on the world's __ rim. __
   Friends and loves we have none, nor wealth nor blessed a -- bode,
@@ -180,19 +180,19 @@ wordsThree = \lyricmode {
 }
 
 midiWords = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Friends " "and " "loves " "we " "have " "none, " "nor " "wealth " "nor " "blessed " a "bode, " 
   "\nBut " "the " "hope, " "the " burn "ing " "hope, " "and " "the " "road, " "the " o "pen " "road. " 
   "\nNot " "for " "us " "are " con "tent, " "and " qui "et " "and " "peace " "of " "mind, "
   "\nFor " "we " "go " seek "ing " ci "ties " "that " "we "  "shall " nev "er " "find.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nThere " "is " "no " so "lace " "on " "earth " "for " "us "  "for " "such " "as "  "we, " 
   "\nWho "  "search " "for " "the " hid "den " beau "ty " "that " "eyes " "may " nev "er " "see. " 
   "\nOn" "ly " "the " "road " "and " "the " "dawn, " "the " "sun, " "the " "wind, " "and " "the " "rain, "
   "\nAnd " "the " watch "fire " un "der " "the "   "\nstars, "  "and " "sleep, " "" "and " "the " "road " a "gain.\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nWe " tra "vel " "the " dus "ty "  "road, " "till " "the " "light " "of " "the " "day " "is "  "dim,__ "
   "\nAnd "  sun "set " "shows " "the " "spires "  a "way " "on " "the " "world's "  "rim. " 
   "\nFriends " "and " "loves " "we " "have " "none, " "nor " "wealth " "nor " "blessed " a "bode, "

@@ -1,4 +1,4 @@
-\version "2.22.1"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 \include "articulate.ly"
@@ -154,13 +154,13 @@ nom  = {   \set ignoreMelismata = ##t }
 yesm = { \unset ignoreMelismata       }
 
 wordsSopOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Strew __ on __ her ros -- es, ros -- es,
   And ne'er __ a spray __ of yew. __
   In qui -- et she re -- pos -- es:
   Ah! would that I did too. __
 
-  \set stanza = "2."
+  \stanza "2."
   Her mirth the world re -- quir'd: __
   She bath'd it in smiles of glee. __
   \nom But her \yesm heart was tired, __ tired, __
@@ -168,13 +168,13 @@ wordsSopOne = \lyricmode {
 }
 
 wordsSopTwo = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Her __ life __ was turn -- ing, turn -- ing,
   In \nom maz -- es \yesm of heat __ and \nom sound. __ _
   But for peace her soul was \yesm yearn -- ing,
   And now peace laps her round. __
 
-  \set stanza = "4."
+  \stanza "4."
   Her cab -- in'd, am -- ple \nom Spir -- it,
   It flut -- ter'd and fail'd for \yesm breath. __
   To -- night it \nom doth in -- her -- \yesm it __
@@ -182,25 +182,25 @@ wordsSopTwo = \lyricmode {
 }
 
 wordsSopSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Strew __ on __ her ros -- es, ros -- es,
   And ne'er __ a spray __ of yew. __
   In qui -- et she re -- pos -- es:
   Ah! would that I did too. __
 
-  \set stanza = "2."
+  \stanza "2."
   Her mirth the world re -- quir'd: __
   She bath'd it in smiles of glee. __
   But her heart was tired, __ tired, __
   And now they let her be.
 
-  \set stanza = "3."
+  \stanza "3."
   Her __ life __ was turn -- ing, turn -- ing,
   In maz -- es of heat __ and sound. __
   But for peace her soul was yearn -- ing,
   And now peace laps her round. __
 
-  \set stanza = "4."
+  \stanza "4."
   Her cab -- in'd, am -- ple Spir -- it,
   It flut -- ter'd and fail'd for breath. __
   To -- night it doth in -- her -- it __
@@ -208,25 +208,25 @@ wordsSopSingle = \lyricmode {
 }
 
 wordsSopMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Strew "  "on "  "her " ros "es, " ros "es, "
   "\nAnd " "ne'er "  "a " "spray "  "of " "yew. " 
   "\nIn " qui "et " "she " re pos "es: "
   "\nAh! " "would " "that " "I " "did " "too. " 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nHer " "mirth " "the " "world " re "quir'd: " 
   "\nShe " "bath'd " "it " "in " "smiles " "of " "glee. " 
   "\nBut " "her " "heart " "was " "tired, "  "tired, " 
   "\nAnd " "now " "they " "let " "her " "be. "
 
-  \set stanza = "3."
+  \stanza "3."
   "\nHer "  "life "  "was " turn "ing, " turn "ing, "
   "\nIn " maz "es " "of " "heat "  "and " "sound. " 
   "\nBut " "for " "peace " "her " "soul " "was " yearn "ing, "
   "\nAnd " "now " "peace " "laps " "her " "round. " 
 
-  \set stanza = "4."
+  \stanza "4."
   "\nHer " cab "in'd, " am "ple " Spir "it, "
   "\nIt " flut "ter'd " "and " "fail'd " "for " "breath. " 
   "\nTo" "night " "it " "doth " in her "it " 
@@ -317,13 +317,13 @@ altoSingle = \relative {
 }
 
 wordsAltoOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Strew __ on __ her ros -- es, ros -- es,
   And ne'er a spray of yew. __
   In qui -- et she re -- pos -- es:
   Would that I did too. __
 
-  \set stanza = "2."
+  \stanza "2."
   Her mirth the world re -- quir'd: __
   She bath'd it in smiles of glee. __
   \nom But her \yesm heart was tired, __ tired, __
@@ -331,13 +331,13 @@ wordsAltoOne = \lyricmode {
 }
 
 wordsAltoTwo = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Her __ life __ was turn -- ing, turn -- ing,
   In \nom maz -- es \yesm of heat __ and \nom sound. __ _
   \yesm For peace __ her soul __ was yearn -- ing,
   Now peace laps her round. __
 
-  \set stanza = "4."
+  \stanza "4."
   Her cab -- in'd, am -- ple \nom Spir -- it,
   It flut -- ter'd and fail'd for \yesm breath. __
   To -- night it \nom doth in -- her -- \yesm it __
@@ -345,25 +345,25 @@ wordsAltoTwo = \lyricmode {
 }
 
 wordsAltoSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Strew __ on __ her ros -- es, ros -- es,
   And ne'er a spray of yew. __
   In qui -- et she re -- pos -- es:
   Would that I did too. __
 
-  \set stanza = "2."
+  \stanza "2."
   Her mirth the world re -- quir'd: __
   She bath'd it in smiles of glee. __
   But her heart was tired, __ tired, __
   And now they let her be.
 
-  \set stanza = "3."
+  \stanza "3."
   Her __ life __ was turn -- ing, turn -- ing,
   In maz -- es of heat __ and sound. __
   For peace __ her soul __ was yearn -- ing,
   Now peace laps her round. __
 
-  \set stanza = "4."
+  \stanza "4."
   Her cab -- in'd, am -- ple Spir -- it,
   It flut -- ter'd and fail'd for breath. __
   To -- night it doth in -- her -- it __
@@ -371,25 +371,25 @@ wordsAltoSingle = \lyricmode {
 }
 
 wordsAltoMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Strew "  "on "  "her " ros "es, " ros "es, "
   "\nAnd " "ne'er " "a " "spray " "of " "yew. " 
   "\nIn " qui "et " "she " re pos "es: "
   "\nWould " "that " "I " "did " "too. " 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nHer " "mirth " "the " "world " re "quir'd: " 
   "\nShe " "bath'd " "it " "in " "smiles " "of " "glee. " 
   "\nBut " "her " "heart " "was " "tired, "  "tired, " 
   "\nAnd " "now " "they " "let " "her " "be. "
 
-  \set stanza = "3."
+  \stanza "3."
   "\nHer "  "life "  "was " turn "ing, " turn "ing, "
   "\nIn " maz "es " "of " "heat "  "and " "sound. " 
   "\nFor " "peace "  "her " "soul "  "was " yearn "ing, "
   "\nNow " "peace " "laps " "her " "round. " 
 
-  \set stanza = "4."
+  \stanza "4."
   "\nHer " cab "in'd, " am "ple " Spir "it, "
   "\nIt " flut "ter'd " "and " "fail'd " "for " "breath. " 
   "\nTo" "night " "it " "doth " in her "it " 
@@ -480,13 +480,13 @@ tenorSingle = \relative {
 }
 
 wordsTenorOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Strew __ on __ her ros -- es, ros -- es,
   And ne'er a spray of yew, __ of yew. __
   In qui -- et she re -- pos -- es:
   Would that I did too. __
 
-  \set stanza = "2."
+  \stanza "2."
   Her mirth the world re -- quir'd: __
   She bath'd it in smiles of glee. __
   \nom But her \yesm heart was tired, __ tired, __
@@ -494,13 +494,13 @@ wordsTenorOne = \lyricmode {
 }
 
 wordsTenorTwo = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Her __ life __ was turn -- ing, turn -- ing,
   In \nom maz -- es \yesm of heat __ and \nom sound, __ _ of \yesm sound.
   \yesm For peace __ her soul __ was yearn -- ing,
   Now peace laps her round. __
 
-  \set stanza = "4."
+  \stanza "4."
   Her cab -- in'd, am -- ple \nom Spir -- it,
   It flut -- ter'd and fail'd for \yesm breath. __
   To -- night it \nom doth in -- her -- \yesm it __
@@ -508,25 +508,25 @@ wordsTenorTwo = \lyricmode {
 }
 
 wordsTenorSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Strew __ on __ her ros -- es, ros -- es,
   And ne'er a spray of yew, __ of yew. __
   In qui -- et she re -- pos -- es:
   Would that I did too. __
 
-  \set stanza = "2."
+  \stanza "2."
   Her mirth the world re -- quir'd: __
   She bath'd it in smiles of glee. __
   But her heart was tired, __ tired, __
   And now they let her be.
 
-  \set stanza = "3."
+  \stanza "3."
   Her __ life __ was turn -- ing, turn -- ing,
   In maz -- es of heat __ and sound, __ of sound.
   For peace __ her soul __ was yearn -- ing,
   Now peace laps her round. __
 
-  \set stanza = "4."
+  \stanza "4."
   Her cab -- in'd, am -- ple Spir -- it,
   It flut -- ter'd and fail'd for breath. __
   To -- night it doth in -- her -- it __
@@ -534,25 +534,25 @@ wordsTenorSingle = \lyricmode {
 }
 
 wordsTenorMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Strew "  "on "  "her " ros "es, " ros "es, "
   "\nAnd " "ne'er " "a " "spray " "of " "yew, "  "of " "yew. " 
   "\nIn " qui "et " "she " re pos "es: "
   "\nWould " "that " "I " "did " "too. " 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nHer " "mirth " "the " "world " re "quir'd: " 
   "\nShe " "bath'd " "it " "in " "smiles " "of " "glee. " 
   "\nBut " "her " "heart " "was " "tired, "  "tired, " 
   "\nAnd " "now " "they " "let " "her " "be. "
 
-  \set stanza = "3."
+  \stanza "3."
   "\nHer "  "life "  "was " turn "ing, " turn "ing, "
   "\nIn " maz "es " "of " "heat "  "and " "sound, "  "of " "sound. "
   "\nFor " "peace "  "her " "soul "  "was " yearn "ing, "
   "\nNow " "peace " "laps " "her " "round. " 
 
-  \set stanza = "4."
+  \stanza "4."
   "\nHer " cab "in'd, " am "ple " Spir "it, "
   "\nIt " flut "ter'd " "and " "fail'd " "for " "breath. " 
   "\nTo" "night " "it " "doth " in her "it " 
@@ -643,13 +643,13 @@ bassSingle = \relative {
 }
 
 wordsBassOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Strew __ on __ her ros -- es, ros -- es,
   And ne'er a spray of yew, __ of yew. __
 
   Ah! would that I did too. __
 
-  \set stanza = "2."
+  \stanza "2."
   Her mirth the world re -- quir'd: __
   She bath'd it in smiles of glee. __
   \nom But her \yesm heart was tired, __ tired, __
@@ -657,13 +657,13 @@ wordsBassOne = \lyricmode {
 }
 
 wordsBassTwo = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Her __ life __ was turn -- ing, turn -- ing,
   In \nom maz -- es \yesm of heat __ and \nom sound, __ and \yesm sound.
 
   And now peace laps her round. __
 
-  \set stanza = "4."
+  \stanza "4."
   Her cab -- in'd, am -- ple \nom Spir -- it,
   It flut -- ter'd and fail'd for \yesm breath. __
   To -- night it \nom doth in -- her -- \yesm it __
@@ -671,25 +671,25 @@ wordsBassTwo = \lyricmode {
 }
 
 wordsBassSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Strew __ on __ her ros -- es, ros -- es,
   And ne'er a spray of yew, __ of yew. __
 
   Ah! would that I did too. __
 
-  \set stanza = "2."
+  \stanza "2."
   Her mirth the world re -- quir'd: __
   She bath'd it in smiles of glee. __
   But her heart was tired, __ tired, __
   And now they let her be.
 
-  \set stanza = "3."
+  \stanza "3."
   Her __ life __ was turn -- ing, turn -- ing,
   In maz -- es of heat __ and sound, __ and sound.
 
   And now peace laps her round. __
 
-  \set stanza = "4."
+  \stanza "4."
   Her cab -- in'd, am -- ple Spir -- it,
   It flut -- ter'd and fail'd for breath. __
   To -- night it doth in -- her -- it __
@@ -697,25 +697,25 @@ wordsBassSingle = \lyricmode {
 }
 
 wordsBassMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Strew "  "on "  "her " ros "es, " ros "es, "
   "\nAnd " "ne'er " "a " "spray " "of " "yew, "  "of " "yew. " 
 
   "\nAh! " "would " "that " "I " "did " "too. " 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nHer " "mirth " "the " "world " re "quir'd: " 
   "\nShe " "bath'd " "it " "in " "smiles " "of " "glee. " 
   "\nBut " "her " "heart " "was " "tired, "  "tired, " 
   "\nAnd " "now " "they " "let " "her " "be. "
 
-  \set stanza = "3."
+  \stanza "3."
   "\nHer "  "life "  "was " turn "ing, " turn "ing, "
   "\nIn " maz "es " "of " "heat "  "and " "sound, "  "and " "sound. "
 
   "\nAnd " "now " "peace " "laps " "her " "round. " 
 
-  \set stanza = "4."
+  \stanza "4."
   "\nHer " cab "in'd, " am "ple " Spir "it, "
   "\nIt " flut "ter'd " "and " "fail'd " "for " "breath. " 
   "\nTo" "night " "it " "doth " in her "it " 

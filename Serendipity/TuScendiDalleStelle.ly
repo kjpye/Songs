@@ -1,6 +1,6 @@
 % Original from John Lemcke
 
-\version "2.25.9"
+\version "2.27.6"
 
 \include "english.ly"
 \include "articulate.ly"
@@ -106,7 +106,7 @@ nom  = {   \set ignoreMelismata = ##t }
 yesm = { \unset ignoreMelismata       }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Tu scen -- di dal -- le stel -- le o Re del cie --  lo,
   \repeat volta 2 {
     e vie -- ni~in u -- na grot -- ta al fred -- do~al ge --
@@ -128,7 +128,7 @@ wordsOne = \lyricmode {
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   A te che sei del mon -- do il Cre -- a -- to -- re,
   \repeat volta 2 {
     or man -- can pan -- ni~e fuo -- co, O mi -- o Signo --
@@ -154,7 +154,7 @@ wordsTwo = \lyricmode {
 nl = { \bar "||" \break }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Tu " scen "di " dal "le " stel "le " "o " "Re " "del " cie  "lo, "
   \repeat volta 2 {
     "e " vie "ni~in " u "na " grot "ta " "al " fred "do~al " ge
@@ -174,7 +174,7 @@ wordsMidi = \lyricmode {
     }
   }
 
-  \set stanza = "2."
+  \stanza "2."
   "\nA " "te " "che " "sei " "del " mon "do " "il " Cre a to "re, "
   \repeat volta 2 {
     "or " man "can " pan "ni~e " fuo "co, " "O " mi "o " Signo

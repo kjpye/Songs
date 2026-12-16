@@ -1,4 +1,4 @@
-\version "2.18.2"
+\version "2.27.6"
 
 \include "kjp.ly"
 
@@ -235,13 +235,13 @@ AltoLyrics = \lyricmode {
   Each lit -- tle bird that sings, __
   He made their glow -- ing col -- ours,
   He made their ti -- ny wings.
-  \set stanza = "A.T.B."
+  \stanza "A.T.B."
   Ah. __
   Ah. __
-  \set stanza = "A."
+  \stanza "A."
   The Lord God made them all.
 
-  \set stanza = "S.A."
+  \stanza "S.A."
   The cold wind __ in the win -- ter, __
   The plea -- sant sum -- mer sun, __
   The ripe fruits in the gar -- den,
@@ -267,7 +267,7 @@ AltoLyrics = \lyricmode {
 TenorLyrics = \lyricmode {
 %  Ah __ Ah __ Ah __
   "" ""
-  \set stanza = "T.B."
+  \stanza "T.B."
   Ah __
   The pur -- ple -- head -- ed moun -- tain,
   The riv -- er run -- ning by,

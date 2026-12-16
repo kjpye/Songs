@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 \include "articulate.ly"
@@ -189,7 +189,7 @@ wordsHannah = \lyricmode {
   Win -- ter still is far a -- way, far a -- way—
   Fa la la la la!
 
-  \set stanza = "2."
+  \stanza "2."
   In the spring -- time seed is sown;
   In the sum -- mer grass is mown;
   In the au -- tumn you may reap;
@@ -217,7 +217,7 @@ wordsHannahMidi = \lyricmode {
   "\nWin" "ter " "still " "is " "far " a "way, " "far " a "way— "
   "\nFa " "la " "la " "la " "la! "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nIn " "the " spring "time " "seed " "is " "sown; "
   "\nIn " "the " sum "mer " "grass " "is " "mown; "
   "\nIn " "the " au "tumn " "you " "may " "reap; "

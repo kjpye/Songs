@@ -1,4 +1,4 @@
-\version "2.25.13"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -68,7 +68,7 @@ soprano = {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   While the moon her watch is kee -- ping
   All through the night
   While the wea -- ry world is slee -- ping
@@ -80,7 +80,7 @@ wordsOne = \lyricmode {
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   Love, to thee my thoughts are tur -- ning
   All through the night
   And for thee my heart is year -- ning,
@@ -92,7 +92,7 @@ wordsTwo = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "While " "the " "moon " "her " "watch " "is " kee "ping "
   "\nAll " "through " "the " "night "
   "\nWhile " "the " wea "ry " "world " "is " slee "ping "
@@ -102,7 +102,7 @@ wordsMidi = \lyricmode {
   "\nBreathes " "a " "pure " "and " ho "ly " fee "ling "
   "\nAll " "through " "the " "night. "
  
-  \set stanza = "2."
+  \stanza "2."
   "\nLove, " "to " "thee " "my " "thoughts " "are " tur "ning "
   "\nAll " "through " "the " "night "
   "\nAnd " "for " "thee " "my " "heart " "is " year "ning, "

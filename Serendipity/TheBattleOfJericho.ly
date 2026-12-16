@@ -1,4 +1,4 @@
-\version "2.25.9"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 \include "articulate.ly"
@@ -1041,7 +1041,9 @@ pianoLH = \relative {
 }
 
 \book {
-  \bookOutputSuffix "repeat"
+  \paper {
+    output-suffix = repeat
+  }
   \score {
     <<
       <<
@@ -1119,16 +1121,9 @@ pianoLH = \relative {
 }
 
 \book {
-  \bookOutputSuffix "single"
-%  \paper {
-%    top-margin = 0
-%    left-margin = 7
-%    right-margin = 1
-%    paper-width = 190\mm
-%    page-breaking = #ly:one-page-breaking
-%    system-system-spacing.basic-distance = #22
-%    system-separator-markup = \slashSeparator
-%  }
+  \paper {
+    output-suffix = single
+  }
   \score {
     \unfoldRepeats
 %   \articulate
@@ -1208,8 +1203,8 @@ pianoLH = \relative {
 }
 
 \book {
-  \bookOutputSuffix "singlepage"
   \paper {
+    output-suffix = singlepage
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -1297,8 +1292,266 @@ pianoLH = \relative {
 }
 
 \book {
-  \bookOutputSuffix "singlepage-i"
   \paper {
+    output-suffix = single-i
+  }
+  \score {
+    \unfoldRepeats
+%   \articulate
+    <<
+      <<
+        \new ChoirStaff <<
+                                % Single part I staff
+          \new Staff = "part1" \with {
+            instrumentName = #"Part I"
+            shortInstrumentName = #"I"
+%            midiInstrument = "choir aahs"
+            \accidentalStyle Score.modern
+          }
+          <<
+            \new Voice \TempoTrack
+            \new Voice \RehearsalTrack
+            \new Voice \partI
+            \addlyrics \wordsISingle
+          >>
+                                % Single Part II staff
+          \new Staff = "part2" \with {
+            instrumentName = #"Part II"
+            shortInstrumentName = #"II"
+%            midiInstrument = "choir aahs"
+            \accidentalStyle Score.modern
+          }
+          <<
+            \magnifyStaff #4/7
+            \new Voice \partII
+            \addlyrics {\tiny \wordsIISingle}
+          >>
+                                % Single Part III staff
+          \new Staff = "part3" \with {
+            instrumentName = #"Part III"
+            shortInstrumentName = #"III"
+%            midiInstrument = "choir aahs"
+            \accidentalStyle Score.modern
+          }
+          <<
+            \magnifyStaff #4/7
+            \clef "bass"
+            \new Voice \partIII
+            \addlyrics {\tiny \wordsIIISingle}
+          >>
+        >>
+%      <<
+%        \new ChordNames { \ChordTrack }
+%        \new FretBoards { \ChordTrack }
+%      >>
+        \new PianoStaff = piano <<
+          \new Staff = pianorh \with {
+            printPartCombineTexts = ##f
+            midiInstrument = "acoustic grand piano"
+            \accidentalStyle Score.modern
+          }
+          <<
+            \magnifyStaff #4/7
+            \new Voice \pianoRH
+          >>
+          \new Dynamics {\teeny \dynamicsPiano}
+          \new Staff = pianolh \with {
+            printPartCombineTexts = ##f
+            midiInstrument = "acoustic grand piano"
+            \accidentalStyle Score.modern
+          }
+          <<
+            \magnifyStaff #4/7
+            \clef "bass"
+            \new Voice \pianoLH
+          >>
+        >>
+      >>
+    >>
+    \layout {
+      indent = 1.5\cm
+      \context {
+        \Staff \RemoveAllEmptyStaves
+      }
+    }
+  }
+}
+
+\book {
+  \paper {
+    output-suffix = single-ii
+  }
+  \score {
+    \unfoldRepeats
+%   \articulate
+    <<
+      <<
+        \new ChoirStaff <<
+                                % Single part I staff
+          \new Staff = "part1" \with {
+            instrumentName = #"Part I"
+            shortInstrumentName = #"I"
+%            midiInstrument = "choir aahs"
+            \accidentalStyle Score.modern
+          }
+          <<
+            \magnifyStaff #4/7
+            \new Voice \TempoTrack
+            \new Voice \RehearsalTrack
+            \new Voice \partI
+            \addlyrics {\tiny \wordsISingle}
+          >>
+                                % Single Part II staff
+          \new Staff = "part2" \with {
+            instrumentName = #"Part II"
+            shortInstrumentName = #"II"
+%            midiInstrument = "choir aahs"
+            \accidentalStyle Score.modern
+          }
+          <<
+            \new Voice \partII
+            \addlyrics \wordsIISingle
+          >>
+                                % Single Part III staff
+          \new Staff = "part3" \with {
+            instrumentName = #"Part III"
+            shortInstrumentName = #"III"
+%            midiInstrument = "choir aahs"
+            \accidentalStyle Score.modern
+          }
+          <<
+            \magnifyStaff #4/7
+            \clef "bass"
+            \new Voice \partIII
+            \addlyrics {\tiny \wordsIIISingle}
+          >>
+        >>
+%      <<
+%        \new ChordNames { \ChordTrack }
+%        \new FretBoards { \ChordTrack }
+%      >>
+        \new PianoStaff = piano <<
+          \new Staff = pianorh \with {
+            printPartCombineTexts = ##f
+            midiInstrument = "acoustic grand piano"
+            \accidentalStyle Score.modern
+          }
+          <<
+            \magnifyStaff #4/7
+            \new Voice \pianoRH
+          >>
+          \new Dynamics {\teeny \dynamicsPiano}
+          \new Staff = pianolh \with {
+            printPartCombineTexts = ##f
+            midiInstrument = "acoustic grand piano"
+            \accidentalStyle Score.modern
+          }
+          <<
+            \magnifyStaff #4/7
+            \clef "bass"
+            \new Voice \pianoLH
+          >>
+        >>
+      >>
+    >>
+    \layout {
+      indent = 1.5\cm
+      \context {
+        \Staff \RemoveAllEmptyStaves
+      }
+    }
+  }
+}
+
+\book {
+  \paper {
+    output-suffix = single-iii
+  }
+  \score {
+    \unfoldRepeats
+%   \articulate
+    <<
+      <<
+        \new ChoirStaff <<
+                                % Single part I staff
+          \new Staff = "part1" \with {
+            instrumentName = #"Part I"
+            shortInstrumentName = #"I"
+%            midiInstrument = "choir aahs"
+            \accidentalStyle Score.modern
+          }
+          <<
+            \magnifyStaff #4/7
+            \new Voice \TempoTrack
+            \new Voice \RehearsalTrack
+            \new Voice \partI
+            \addlyrics {\tiny \wordsISingle}
+          >>
+                                % Single Part II staff
+          \new Staff = "part2" \with {
+            instrumentName = #"Part II"
+            shortInstrumentName = #"II"
+%            midiInstrument = "choir aahs"
+            \accidentalStyle Score.modern
+          }
+          <<
+            \magnifyStaff #4/7
+            \new Voice \partII
+            \addlyrics {\tiny \wordsIISingle}
+          >>
+                                % Single Part III staff
+          \new Staff = "part3" \with {
+            instrumentName = #"Part III"
+            shortInstrumentName = #"III"
+%            midiInstrument = "choir aahs"
+            \accidentalStyle Score.modern
+          }
+          <<
+            \clef "bass"
+            \new Voice \partIII
+            \addlyrics \wordsIIISingle
+          >>
+        >>
+%      <<
+%        \new ChordNames { \ChordTrack }
+%        \new FretBoards { \ChordTrack }
+%      >>
+        \new PianoStaff = piano <<
+          \new Staff = pianorh \with {
+            printPartCombineTexts = ##f
+            midiInstrument = "acoustic grand piano"
+            \accidentalStyle Score.modern
+          }
+          <<
+            \magnifyStaff #4/7
+            \new Voice \pianoRH
+          >>
+          \new Dynamics {\teeny \dynamicsPiano}
+          \new Staff = pianolh \with {
+            printPartCombineTexts = ##f
+            midiInstrument = "acoustic grand piano"
+            \accidentalStyle Score.modern
+          }
+          <<
+            \magnifyStaff #4/7
+            \clef "bass"
+            \new Voice \pianoLH
+          >>
+        >>
+      >>
+    >>
+    \layout {
+      indent = 1.5\cm
+      \context {
+        \Staff \RemoveAllEmptyStaves
+      }
+    }
+  }
+}
+
+\book {
+  \paper {
+    output-suffix = singlepage-i
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -1390,8 +1643,8 @@ pianoLH = \relative {
 }
 
 \book {
-  \bookOutputSuffix "singlepage-ii"
   \paper {
+    output-suffix = singlepage-ii
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -1483,8 +1736,8 @@ pianoLH = \relative {
 }
 
 \book {
-  \bookOutputSuffix "singlepage-iii"
   \paper {
+    output-suffix = singlepage-iii
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -1576,7 +1829,9 @@ pianoLH = \relative {
 }
 
 \book {
-  \bookOutputSuffix "midi-1"
+  \paper {
+    output-suffix = "midi-1"
+  }
   \score {
     \unfoldRepeats
 %   \articulate
@@ -1658,7 +1913,9 @@ pianoLH = \relative {
 }
 
 \book {
-  \bookOutputSuffix "midi-2"
+  \paper {
+    output-suffix = "midi-2"
+  }
   \score {
     \unfoldRepeats
 %   \articulate
@@ -1740,7 +1997,9 @@ pianoLH = \relative {
 }
 
 \book {
-  \bookOutputSuffix "midi-3"
+  \paper {
+    output-suffix = "midi-3"
+  }
   \score {
     \unfoldRepeats
 %   \articulate

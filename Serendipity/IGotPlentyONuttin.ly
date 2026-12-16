@@ -1,4 +1,4 @@
-\version "2.25.9"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 \include "articulate.ly"
@@ -368,7 +368,7 @@ wordsAltoSingle = \lyricmode {
   Got my gal,
   Got my Lawd, Got my song. __
 
-  \set stanza = "2."
+  \stanza "2."
   I got plen -- ty o' nut -- tin', __
   An' nut -- tin's plen -- ty fo' me.
   I got the sun, got the moon,
@@ -408,7 +408,7 @@ wordsAltoMidi = \lyricmode {
   "\nGot " "my " "gal, "
   "\nGot " "my " "Lawd, " "Got " "my " "song. " 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nI " "got " plen "ty " "o' " nut "tin', " 
   "\nAn' " nut "tin's " plen "ty " "fo' " "me. "
   "\nI " "got " "the " "sun, " "got " "the " "moon, "
@@ -740,7 +740,7 @@ wordsBassSingle = \lyricmode {
   Got my gal, __
   Got my Lawd, Got my song. __
 
-  \set stanza = "2."
+  \stanza "2."
   I got plen -- ty o' nut -- tin', __
   An' nut -- tin's plen -- ty fo' me.
   I got the sun, got the moon,
@@ -786,7 +786,7 @@ wordsBassMidi = \lyricmode {
   "\nGot " "my " "gal, " 
   "\nGot " "my " "Lawd, " "Got " "my " "song. " 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nI " "got " plen "ty " "o' " nut "tin', " 
   "\nAn' " nut "tin's " plen "ty " "fo' " "me. "
   "\nI " "got " "the " "sun, " "got " "the " "moon, "

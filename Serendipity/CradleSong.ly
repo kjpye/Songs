@@ -1,4 +1,4 @@
-\version "2.25.12"
+\version "2.27.6"
 
 \include "../kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -86,7 +86,7 @@ solo = \relative {
 }
 
 wordsSolo = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   ‘Ho -- san -- na in the high -- est hea -- ven;
   Peace, good -- will to men on earth.’
   Se -- ra -- phim on high __ in cho -- rus
@@ -99,7 +99,7 @@ wordsSolo = \lyricmode {
 }
 
 wordsSoloMidi = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   "‘Ho" san "na " "in " "the " high "est " hea "ven; "
   "\nPeace, " good "will " "to " "men " "on " "earth.’ "
   "\nSe" ra "phim " "on " "high "  "in " cho "rus "
@@ -162,7 +162,7 @@ words = \lyricmode {
   Lul -- la -- by, __
   "" \repeat unfold 9 \skip 1
   \revert LyricText.font-shape
-  \set stanza = "3."
+  \stanza "3."
   ‘Ho -- san -- na in the high -- est;
   peace __ to __ men \set associatedVoice = alto  on earth.’ __
   Se -- ra -- phim in cho -- rus
@@ -202,7 +202,7 @@ wordsSop = \lyricmode {
   Lul -- la -- by, __ lul -- la -- by, __
   lul -- la, __ lul -- la, lul -- la -- by.
   \revert LyricText.font-shape
-  \set stanza = "3."
+  \stanza "3."
   ‘Ho -- san -- na in the high -- est;
   peace __ to __ men on earth.’ __
   Se -- ra -- phim on high,
@@ -230,7 +230,7 @@ wordsSopMidi = \lyricmode {
   "\nLul" la "by, "  lul la "by, " 
   "\nlul" "la, "  lul "la, " lul la "by. "
   \revert LyricText.font-shape
-  \set stanza = "3."
+  \stanza "3."
   "\n‘Ho" san "na " "in " "the " high "est; "
   "\npeace "  "to "  "men " "on " "earth.’ " 
   "\nSe" ra "phim " "on " "high, "
@@ -287,7 +287,7 @@ wordsAlto = \lyricmode {
   Lul -- la -- by, __
   lul -- la -- by, lul -- la, lul -- la, lul -- la -- by.
   \revert LyricText.font-shape
-  \set stanza = "3."
+  \stanza "3."
   ‘Ho -- san -- na in the high -- est;
   peace __ to __ men on earth.’ __
   Se -- ra -- phim in cho -- rus
@@ -314,7 +314,7 @@ wordsAltoMidi = \lyricmode {
   "\nLul" la "by, " 
   "\nlul" la "by, " lul "la, " lul "la, " lul la "by. "
   \revert LyricText.font-shape
-  \set stanza = "3."
+  \stanza "3."
   "\n‘Ho" san "na " "in " "the " high "est; "
   "\npeace "  "to "  "men " "on " "earth.’ " 
   "\nSe" ra "phim " "in " cho "rus "
@@ -386,7 +386,7 @@ wordsTenor = \lyricmode {
   Lul -- la, lul -- la -- by;
   An -- gels round __ you watch __ will keep.
   \revert LyricText.font-shape
-  \set stanza = "2."
+  \stanza "2."
   Saint Jo -- seph stands be -- side __ the cra -- dle,
   Fill'd with won -- der, awe, and love.
   See, the in -- fant King __ lies sleep -- ing,
@@ -397,7 +397,7 @@ wordsTenor = \lyricmode {
   Lul -- la -- by, O lit -- tle one sleep;
   An -- gels round you watch will keep.
   \revert LyricText.font-shape
-  \set stanza = "3."
+  \stanza "3."
   ‘Ho -- san -- na in the high -- est;
   peace __ to __ men on earth.’ __
   Se -- ra -- phim in cho -- rus
@@ -421,7 +421,7 @@ wordsTenorMidi = \lyricmode {
   "\nLul" "la, " lul la "by; "
   "\nAn" "gels " "round "  "you " "watch "  "will " "keep. "
   \revert LyricText.font-shape
-  \set stanza = "2."
+  \stanza "2."
   "\nSaint " Jo "seph " "stands " be "side "  "the " cra "dle, "
   "\nFill'd " "with " won "der, " "awe, " "and " "love. "
   "\nSee, " "the " in "fant " "King "  "lies " sleep "ing, "
@@ -432,7 +432,7 @@ wordsTenorMidi = \lyricmode {
   "\nLul" la "by, " "O " lit "tle " "one " "sleep; "
   "\nAn" "gels " "round " "you " "watch " "will " "keep. "
   \revert LyricText.font-shape
-  \set stanza = "3."
+  \stanza "3."
   "\n‘Ho" san "na " "in " "the " high "est; "
   "\npeace "  "to "  "men " "on " "earth.’ " 
   "\nSe" ra "phim " "in " cho "rus "
@@ -447,7 +447,7 @@ wordsTenorMidi = \lyricmode {
 
 wordsTenorBelow = \lyricmode {
   \repeat unfold 55 \skip 1
-  \set stanza = "2."
+  \stanza "2."
   Saint Jo -- seph stands be -- side __ the cra -- dle,
   Fill'd with won -- der, awe, and love.
   See, the in -- fant King __ lies sleep -- ing,
@@ -519,7 +519,7 @@ wordsBass = \lyricmode {
   Lul -- la -- by;
   An -- gels round __ you watch __ will keep.
   \revert LyricText.font-shape
-  \set stanza = "2."
+  \stanza "2."
   Saint Jo -- seph stands be -- side __ the cra -- dle,
   Fill'd with won -- der, awe, and love.
   See, the in -- fant King __ lies sleep -- ing,
@@ -530,7 +530,7 @@ wordsBass = \lyricmode {
   Lul -- la -- by, O lit -- tle one sleep;
   An -- gels round you watch will keep.
   \revert LyricText.font-shape
-  \set stanza = "3."
+  \stanza "3."
   ‘Ho -- san -- na in the high -- est;
   peace __ to __ men on earth.’ __
   Se -- ra -- phim in cho -- rus
@@ -554,7 +554,7 @@ wordsBassMidi = \lyricmode {
   "\nLul" la "by; "
   "\nAn" "gels " "round "  "you " "watch "  "will " "keep. "
   \revert LyricText.font-shape
-  \set stanza = "2."
+  \stanza "2."
   "\nSaint " Jo "seph " "stands " be "side "  "the " cra "dle, "
   "\nFill'd " "with " won "der, " "awe, " "and " "love. "
   "\nSee, " "the " in "fant " "King "  "lies " sleep "ing, "
@@ -565,7 +565,7 @@ wordsBassMidi = \lyricmode {
   "\nLul" la "by, " "O " lit "tle " "one " "sleep; "
   "\nAn" "gels " "round " "you " "watch " "will " "keep. "
   \revert LyricText.font-shape
-  \set stanza = "3."
+  \stanza "3."
   "\n‘Ho" san "na " "in " "the " high "est; "
   "\npeace "  "to "  "men " "on " "earth.’ " 
   "\nSe" ra "phim " "in " cho "rus "

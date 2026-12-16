@@ -1,4 +1,4 @@
-\version "2.25.13"
+\version "2.27.6"
 
 \include "kjp.ly"
 
@@ -249,7 +249,7 @@ bassSingle = {
 
 textSopOne = \lyricmode {
   _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-  \set stanza = "1." Fare -- well to old Eng -- land for e -- ver
+  \stanza "1." Fare -- well to old Eng -- land for e -- ver
   Fare -- well to my rum culls as well
   Fare -- well to the well -- known old Bail -- ey
   \nom Where I \yesm once used to cut such a swell.
@@ -260,7 +260,7 @@ textSopTwo = \lyricmode {
   Too -- ra -- li oo -- ra -- li,
   Too -- ra -- li oo -- ra -- li,
   Too -- ra -- li -- ay
-  \set stanza = "2."
+  \stanza "2."
   \nom There's the \yesm cap -- tain he is our com -- man -- der
   \nom There's the \yesm bo -- sun and all the ship's crew
   \nom There's the \yesm first and the sec -- ond class \nom pas -- sen -- \yesm gers
@@ -274,7 +274,7 @@ textSopTwo = \lyricmode {
 
 textSopThree = \lyricmode {
   _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-  \set stanza = "3." If I had the wings of a \nom tur -- tle \yesm dove
+  \stanza "3." If I had the wings of a \nom tur -- tle \yesm dove
   It's far on my pin -- ions I'd fly
   Right back to the arms of my \nom Pol -- ly \yesm love
   And in her emb -- race I would die.
@@ -286,7 +286,7 @@ textSopSingle = \lyricmode {
   Too -- ra -- li oo -- ra -- li,
   Too -- ra -- li -- ay
 
-  \set stanza = "1." Fare -- well to old Eng -- land for e -- ver
+  \stanza "1." Fare -- well to old Eng -- land for e -- ver
   Fare -- well to my rum culls as well
   Fare -- well to the well -- known old Bail -- ey
   Where I once used to cut such a swell.
@@ -299,7 +299,7 @@ textSopSingle = \lyricmode {
   Too -- ra -- li oo -- ra -- li,
   Too -- ra -- li oo -- ra -- li,
   Too -- ra -- li -- ay
-  \set stanza = "2."
+  \stanza "2."
   There's the cap -- tain he is our com -- man -- der
   There's the bo -- sun and all the ship's crew
   There's the first and the sec -- ond class pas -- sen -- gers
@@ -315,7 +315,7 @@ textSopSingle = \lyricmode {
   Too -- ra -- li oo -- ra -- li,
   Too -- ra -- li -- ay
 
-  \set stanza = "3."  If I had the wings of a tur -- tle dove
+  \stanza "3."  If I had the wings of a tur -- tle dove
   It's far on my pin -- ions I'd fly
   Right back to the arms of my Pol -- ly love
   And in her emb -- race I would die.
@@ -331,7 +331,7 @@ textSopMidi = \lyricmode {
   "\nToo" ra "li " oo ra "li, "
   "\nToo" ra li "ay\n"
 
-  \set stanza = "1."
+  \stanza "1."
   "\nFare" "well " "to " "old " Eng "land " "for " e "ver "
   "\nFare" "well " "to " "my " "rum " "culls " "as " "well "
   "\nFare" "well " "to " "the " well "known " "old " Bail "ey "
@@ -346,7 +346,7 @@ textSopMidi = \lyricmode {
   "\nToo" ra "li " oo ra "li, "
   "\nToo" ra li "ay\n"
   
-  \set stanza = "2."
+  \stanza "2."
   "\nThere's " "the " cap "tain " "he " "is " "our " com man "der "
   "\nThere's " "the " bo "sun " "and " "all " "the " "ship's " "crew "
   "\nThere's " "the " "first " "and " "the " sec "ond " "class " pas sen "gers "
@@ -362,7 +362,7 @@ textSopMidi = \lyricmode {
   "\nToo" ra "li " oo ra "li, "
   "\nToo" ra li "ay\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nIf " "I " "had " "the " "wings " "of " "a " tur "tle " "dove "
   "\nIt's " "far " "on " "my " pin "ions " "I'd " "fly "
   "\nRight " "back " "to " "the " "arms " "of " "my " Pol "ly " "love "
@@ -376,7 +376,7 @@ textSopMidi = \lyricmode {
 textAltoOne = \lyricmode {
 
   _ _ _ _ _ _ _ _ _ _
-  \set stanza = "1." Fare -- well to old Eng -- land for e -- ver
+  \stanza "1." Fare -- well to old Eng -- land for e -- ver
   Fare -- well to my rum culls as well
   Fare -- well to the well -- known old Bail -- ey
   \nom Where I \yesm once used to cut such a swell.
@@ -385,7 +385,7 @@ textAltoOne = \lyricmode {
 textAltoTwo = \lyricmode {
   Too -- ra -- li oo -- ra -- li,
   Too -- ra -- li -- ay
-  \set stanza = "2."
+  \stanza "2."
   \nom There's the \yesm cap -- tain he is our com -- man -- der
   \nom There's the \yesm bo -- sun and all the ship's crew
   \nom There's the \yesm first and the sec -- ond class \nom pas -- sen -- \yesm gers
@@ -401,7 +401,7 @@ textAltoTwo = \lyricmode {
 
 textAltoThree = \lyricmode {
   _ _ _ _ _ _ _ _ _ _
-  \set stanza = "3." If I had the wings of a \nom tur -- tle \yesm dove
+  \stanza "3." If I had the wings of a \nom tur -- tle \yesm dove
   It's far on my pin -- ions I'd fly
   Right back to the arms of my \nom Pol -- ly \yesm love
   And in her emb -- race I would die.
@@ -410,7 +410,7 @@ textAltoThree = \lyricmode {
 textAltoSingle = \lyricmode {
   Too -- ra -- li oo -- ra -- li,
   Too -- ra -- li -- ay
-  \set stanza = "1."
+  \stanza "1."
   Fare -- well to old Eng -- land for e -- ver
   Fare -- well to my rum culls as well
   Fare -- well to the well -- known old Bail- ey
@@ -424,7 +424,7 @@ textAltoSingle = \lyricmode {
 
   Too -- ra -- li oo -- ra -- li,
   Too -- ra -- li -- ay
-  \set stanza = "2."
+  \stanza "2."
   There's the cap -- tain he is our com -- man -- der
   There's the bo -- sun and all the ship's crew
   There's the first and the sec -- ond class pas -- sen -- gers
@@ -439,7 +439,7 @@ textAltoSingle = \lyricmode {
 
   Too -- ra -- li oo -- ra -- li,
   Too -- ra -- li -- ay
-  \set stanza = "3."
+  \stanza "3."
   If I had the wings of a tur -- tle dove
   It's far on my pin -- ions I'd fly
   Right back to the arms of my Pol -- ly love
@@ -456,7 +456,7 @@ textAltoMidi = \lyricmode {
   "\nToo" ra "li " oo ra "li, "
   "\nToo" ra li "ay\n"
   
-  \set stanza = "1."
+  \stanza "1."
   "\nFare" "well " "to " "old " Eng "land " "for " e "ver "
   "\nFare" "well " "to " "my " "rum " "culls " "as " "well "
   "\nFare" "well " "to " "the " well "known " "old " Bail "ey "
@@ -471,7 +471,7 @@ textAltoMidi = \lyricmode {
   "\nToo" ra "li " oo ra "li, "
   "\nToo" ra li "ay\n"
   
-  \set stanza = "2."
+  \stanza "2."
   "\nThere's " "the " cap "tain " "he " "is " "our " com man "der "
   "\nThere's " "the " bo "sun " "and " "all " "the " "ship's " "crew "
   "\nThere's " "the " "first " "and " "the " sec "ond " "class " pas sen "gers "
@@ -487,7 +487,7 @@ textAltoMidi = \lyricmode {
   "\nToo" ra "li " oo ra "li, "
   "\nToo" ra li "ay\n"
   
-  \set stanza = "3."
+  \stanza "3."
   "\nIf " "I " "had " "the " "wings " "of " "a " tur "tle " "dove "
   "\nIt's " "far " "on " "my " pin "ions " "I'd " "fly "
   "\nRight " "back " "to " "the " "arms " "of " "my " Pol "ly " "love "
@@ -670,7 +670,7 @@ textTenorMidi = \lyricmode {
 
 textBassOne = \lyricmode {
   _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-  \set stanza = "1."
+  \stanza "1."
   Fare -- well to old Eng -- land for -- e -- ver
   Fare -- well to my rum culls as well
   Fare -- well to the well -- known old Bail -- ey
@@ -683,7 +683,7 @@ textBassTwo = \lyricmode {
   Too -- ra -- li oo -- ra -- li,
   Too -- ra -- li oo -- ra -- li,
   Too -- ra -- li oo -- ra -- li -- ay
-  \set stanza = "2."
+  \stanza "2."
   \nom There's the \yesm cap -- tain as is our com -- man -- der
   \nom There's the \yesm bo -- sun and all the ship's crew
   \nom There's the \yesm first and the sec -- ond class \nom pas -- sen -- \yesm gers
@@ -701,7 +701,7 @@ textBassTwo = \lyricmode {
 
 textBassThree = \lyricmode {
   _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-  \set stanza = "1."
+  \stanza "1."
   If I had the wings of a \nom tur -- tle \yesm dove
   It's far on my pin -- ions I'd fly
   Right back to the arms of my \nom Pol -- ly \yesm love
@@ -714,7 +714,7 @@ textBassSingle = \lyricmode {
   Too -- ra -- li oo -- ra -- li,
   Too -- ra -- li oo -- ra -- li,
   Too -- ra -- li oo -- ra -- li -- ay
-  \set stanza = "1."
+  \stanza "1."
   Fare -- well to old Eng -- land for -- e -- ver
   Fare -- well to my rum culls as well
   Fare -- well to the well -- known old Bail -- ey
@@ -729,7 +729,7 @@ textBassSingle = \lyricmode {
   Too -- ra -- li oo -- ra -- li,
   Too -- ra -- li oo -- ra -- li,
   Too -- ra -- li oo -- ra -- li -- ay
-  \set stanza = "2."
+  \stanza "2."
   There's the cap -- tain as is our com -- man -- der
   There's the bo -- sun and all the ship's crew
   There's the first and the sec -- ond class pas -- sen -- gers
@@ -745,7 +745,7 @@ textBassSingle = \lyricmode {
   Too- -- ra- -- li oo -- ra -- li,
   Too -- ra -- li oo- -- ra -- li,
   Too -- ra-  -- li oo -- ra -- li -- ay
-  \set stanza = "3."
+  \stanza "3."
   If I had the wings of a tur -- tle dove
   It's far on my pin -- 'ions I'd fly
   Right back to the arms of my Pol -- ly love
@@ -767,7 +767,7 @@ textBassMidi = \lyricmode {
   "\nToo" ra "li " oo ra "li, "
   "\nToo" ra "li " oo ra "li, "
   "\nToo" ra "li " oo ra li "ay "
-  \set stanza = "1."
+  \stanza "1."
   "\nFare" "well " "to " "old " Eng "land " for e "ver "
   "\nFare" "well " "to " "my " "rum " "culls " "as " "well "
   "\nFare" "well " "to " "the " well "known " "old " Bail "ey "
@@ -782,7 +782,7 @@ textBassMidi = \lyricmode {
   "\nToo" ra "li " oo ra "li, "
   "\nToo" ra "li " oo ra "li, "
   "\nToo" ra "li " oo ra li "ay "
-  \set stanza = "2."
+  \stanza "2."
   "\nThere's " "the " cap "tain " "as " "is " "our " com man "der "
   "\nThere's " "the " bo "sun " "and " "all " "the " "ship's " "crew "
   "\nThere's " "the " "first " "and " "the " sec "ond " "class " pas sen "gers "
@@ -798,7 +798,7 @@ textBassMidi = \lyricmode {
   "\nToo" ra "li " oo ra "li, "
   "\nToo" ra "li " oo ra "li, "
   "\nToo" ra "li " oo ra li "ay "
-  \set stanza = "3."
+  \stanza "3."
   "\nIf " "I " "had " "the " "wings " "of " "a " tur "tle " "dove "
   "\nIt's " "far " "on " "my " pin "ions " "I'd " "fly "
   "\nRight " "back " "to " "the " "arms " "of " "my " Pol "ly " "love "

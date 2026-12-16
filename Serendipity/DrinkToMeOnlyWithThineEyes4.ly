@@ -1,4 +1,4 @@
-\version "2.24.2"
+\version "2.27.6"
 
 \include "articulate.ly"
 
@@ -84,7 +84,7 @@ yesm = { \unset ignoreMelismata       }
 verses = 2
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Drink to me on -- ly with thine eyes,
   And I will pledge with mine,
   Or leave a kiss with -- in the cup,
@@ -96,7 +96,7 @@ wordsOne = \lyricmode {
 }
   
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   I sent thee late a ro -- sy wreath,
   Not si much hon -- 'ring thee
   As giv -- ing it a hope that there
@@ -108,7 +108,7 @@ wordsTwo = \lyricmode {
 }
   
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Drink " "to " "me " on "ly " "with " "thine " "eyes, "
   "\nAnd " "I " "will " "pledge " "with " "mine, "
   "\nOr " "leave " "a " "kiss " with "in " "the " "cup, "
@@ -118,7 +118,7 @@ wordsMidi = \lyricmode {
   "\nThat " "might " "I " "of " "Jove's " nec "tar " "sip "
   "\nI " "would " "not " "change " "for " "thine.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nI " "sent " "thee " "late " "a " ro "sy " "wreath, "
   "\nNot " "si " "much " hon "'ring " "thee "
   "\nAs " giv "ing " "it " "a " "hope " "that " "there "

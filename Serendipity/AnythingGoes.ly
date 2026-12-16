@@ -1,4 +1,4 @@
-\version "2.25.14"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "articulate.ly"
@@ -444,12 +444,12 @@ soprano = \relative c' {
 }
        
 wordsAll = \lyricmode {
-  \set stanza = "1. (Women only)"
+  \stanza "1. (Women only)"
   In old -- en days a glimpse of stock -- ing
   was looked on as some -- thing shock -- ing,
   now heav -- en knows,
   an -- y -- thing goes.
-  \set stanza = "2. (Men)" Good _
+  \stanza "2. (Men)" Good _
 
   The world has gone mad to -- day __
   and good's bad to -- day, __
@@ -504,7 +504,7 @@ wordsAll = \lyricmode {
 }
 
 wordsAllTwo = \lyricmode {
-  \set stanza = "2. (Men only)"
+  \stanza "2. (Men only)"
   Good auth -- ors, too, who once knew bet -- ter words
   now on -- ly use four -- let -- ter words
   writ -- ing prose,
@@ -524,7 +524,7 @@ wordsAllTwo = \lyricmode {
 }
 
 wordsSingleWomen = \lyricmode {
-  \set stanza = "1. (Women only)"
+  \stanza "1. (Women only)"
   In old -- en days a glimpse of stock -- ing
   was looked on as some -- thing shock -- ing,
   now heav -- en knows,
@@ -586,7 +586,7 @@ wordsSingleWomen = \lyricmode {
 }
 
 wordsSingleWomenMidi = \lyricmode {
-  \set stanza = "1. (Women only)"
+  \stanza "1. (Women only)"
   "In " old "en " "days " "a " "glimpse " "of " stock "ing "
   "\nwas " "looked " "on " "as " some "thing " shock "ing, "
   "\nnow " heav "en " "knows, "
@@ -648,7 +648,7 @@ wordsSingleWomenMidi = \lyricmode {
 }
 
 wordsSingleMen = \lyricmode {
-  \set stanza = "2. (Men)"
+  \stanza "2. (Men)"
   Good auth -- ors, too, who once knew bet -- ter words
   now on -- ly use four -- let -- ter words
   writ -- ing prose,
@@ -709,7 +709,7 @@ wordsSingleMen = \lyricmode {
 }
 
 wordsSingleMenMidi = \lyricmode {
-  \set stanza = "2. (Men)"
+  \stanza "2. (Men)"
   "Good " auth "ors, " "too, " "who " "once " "knew " bet "ter " "words "
   "\nnow " on "ly " "use " "four-" let "ter " "words "
   "\nwrit" "ing " "prose, "

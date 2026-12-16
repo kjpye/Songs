@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 \include "articulate.ly"
@@ -439,7 +439,7 @@ pianoLHtwo = \relative {
             \accidentalStyle Score.modern
           }
           <<
-            \set Staff.timeSignatureFraction = 6/8
+            \set Staff.timeSignature = 6/8
             \new Voice \TempoTrack
             \new Voice \scaleDurations 2/3 \pianoRHone
             \new Voice \scaleDurations 2/3 \pianoRHtwo
@@ -451,7 +451,7 @@ pianoLHtwo = \relative {
           }
           <<
             \clef "bass"
-            \set Staff.timeSignatureFraction = 6/8
+            \set Staff.timeSignature = 6/8
             \new Voice \scaleDurations 2/3 \pianoLHone
             \new Voice \scaleDurations 2/3 \pianoLHtwo
           >>
@@ -563,7 +563,7 @@ pianoLHtwo = \relative {
             \accidentalStyle Score.modern
           }
           <<
-            \set Staff.timeSignatureFraction = 6/8
+            \set Staff.timeSignature = 6/8
             \new Voice \TempoTrack
             \new Voice \scaleDurations 2/3 \pianoRHone
             \new Voice \scaleDurations 2/3 \pianoRHtwo
@@ -575,7 +575,7 @@ pianoLHtwo = \relative {
           }
           <<
             \clef "bass"
-            \set Staff.timeSignatureFraction = 6/8
+            \set Staff.timeSignature = 6/8
             \new Voice \scaleDurations 2/3 \pianoLHone
             \new Voice \scaleDurations 2/3 \pianoLHtwo
           >>
@@ -689,7 +689,7 @@ pianoLHtwo = \relative {
           }
           <<
             \magnifyStaff #4/7
-            \set Staff.timeSignatureFraction = 6/8
+            \set Staff.timeSignature = 6/8
             \new Voice \TempoTrack
             \new Voice \scaleDurations 2/3 \pianoRHone
             \new Voice \scaleDurations 2/3 \pianoRHtwo
@@ -702,7 +702,7 @@ pianoLHtwo = \relative {
           <<
             \magnifyStaff #4/7
             \clef "bass"
-            \set Staff.timeSignatureFraction = 6/8
+            \set Staff.timeSignature = 6/8
             \new Voice \scaleDurations 2/3 \pianoLHone
             \new Voice \scaleDurations 2/3 \pianoLHtwo
           >>
@@ -816,7 +816,7 @@ pianoLHtwo = \relative {
           }
           <<
             \magnifyStaff #4/7
-            \set Staff.timeSignatureFraction = 6/8
+            \set Staff.timeSignature = 6/8
             \new Voice \TempoTrack
             \new Voice \scaleDurations 2/3 \pianoRHone
             \new Voice \scaleDurations 2/3 \pianoRHtwo
@@ -829,7 +829,7 @@ pianoLHtwo = \relative {
           <<
             \magnifyStaff #4/7
             \clef "bass"
-            \set Staff.timeSignatureFraction = 6/8
+            \set Staff.timeSignature = 6/8
             \new Voice \scaleDurations 2/3 \pianoLHone
             \new Voice \scaleDurations 2/3 \pianoLHtwo
           >>
@@ -943,7 +943,7 @@ pianoLHtwo = \relative {
           }
           <<
             \magnifyStaff #4/7
-            \set Staff.timeSignatureFraction = 6/8
+            \set Staff.timeSignature = 6/8
             \new Voice \TempoTrack
             \new Voice \scaleDurations 2/3 \pianoRHone
             \new Voice \scaleDurations 2/3 \pianoRHtwo
@@ -956,7 +956,7 @@ pianoLHtwo = \relative {
           <<
             \magnifyStaff #4/7
             \clef "bass"
-            \set Staff.timeSignatureFraction = 6/8
+            \set Staff.timeSignature = 6/8
             \new Voice \scaleDurations 2/3 \pianoLHone
             \new Voice \scaleDurations 2/3 \pianoLHtwo
           >>
@@ -1070,7 +1070,7 @@ pianoLHtwo = \relative {
           }
           <<
             \magnifyStaff #4/7
-            \set Staff.timeSignatureFraction = 6/8
+            \set Staff.timeSignature = 6/8
             \new Voice \TempoTrack
             \new Voice \scaleDurations 2/3 \pianoRHone
             \new Voice \scaleDurations 2/3 \pianoRHtwo
@@ -1083,7 +1083,7 @@ pianoLHtwo = \relative {
           <<
             \magnifyStaff #4/7
             \clef "bass"
-            \set Staff.timeSignatureFraction = 6/8
+            \set Staff.timeSignature = 6/8
             \new Voice \scaleDurations 2/3 \pianoLHone
             \new Voice \scaleDurations 2/3 \pianoLHtwo
           >>
@@ -1186,12 +1186,12 @@ pianoLHtwo = \relative {
             \accidentalStyle Score.modern
           }
           <<
-            \set Staff.timeSignatureFraction = 6/8
+            \set Staff.timeSignature = 6/8
             \new Voice \TempoTrack
             \new Voice \scaleDurations 2/3 \pianoRHone
             \new Voice \scaleDurations 2/3 \pianoRHtwo
             \new Dynamics \dynamicsPiano
-            \set Staff.timeSignatureFraction = 6/8
+            \set Staff.timeSignature = 6/8
             \new Voice \scaleDurations 2/3 \pianoLHone
             \new Voice \scaleDurations 2/3 \pianoLHtwo
           >>
@@ -1275,12 +1275,12 @@ pianoLHtwo = \relative {
             \accidentalStyle Score.modern
           }
           <<
-            \set Staff.timeSignatureFraction = 6/8
+            \set Staff.timeSignature = 6/8
             \new Voice \TempoTrack
             \new Voice \scaleDurations 2/3 \pianoRHone
             \new Voice \scaleDurations 2/3 \pianoRHtwo
             \new Dynamics \dynamicsPiano
-            \set Staff.timeSignatureFraction = 6/8
+            \set Staff.timeSignature = 6/8
             \new Voice \scaleDurations 2/3 \pianoLHone
             \new Voice \scaleDurations 2/3 \pianoLHtwo
           >>
@@ -1364,12 +1364,12 @@ pianoLHtwo = \relative {
             \accidentalStyle Score.modern
           }
           <<
-            \set Staff.timeSignatureFraction = 6/8
+            \set Staff.timeSignature = 6/8
             \new Voice \TempoTrack
             \new Voice \scaleDurations 2/3 \pianoRHone
             \new Voice \scaleDurations 2/3 \pianoRHtwo
             \new Dynamics \dynamicsPiano
-            \set Staff.timeSignatureFraction = 6/8
+            \set Staff.timeSignature = 6/8
             \new Voice \scaleDurations 2/3 \pianoLHone
             \new Voice \scaleDurations 2/3 \pianoLHtwo
           >>
@@ -1453,12 +1453,12 @@ pianoLHtwo = \relative {
             \accidentalStyle Score.modern
           }
           <<
-            \set Staff.timeSignatureFraction = 6/8
+            \set Staff.timeSignature = 6/8
             \new Voice \TempoTrack
             \new Voice \scaleDurations 2/3 \pianoRHone
             \new Voice \scaleDurations 2/3 \pianoRHtwo
             \new Dynamics \dynamicsPiano
-            \set Staff.timeSignatureFraction = 6/8
+            \set Staff.timeSignature = 6/8
             \new Voice \scaleDurations 2/3 \pianoLHone
             \new Voice \scaleDurations 2/3 \pianoLHtwo
           >>

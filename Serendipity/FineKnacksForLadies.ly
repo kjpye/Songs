@@ -1,4 +1,4 @@
-\version "2.25.8"
+\version "2.27.6"
 
 RehearsalTrack = {
   \repeat volta 3 {
@@ -188,7 +188,7 @@ sopranoWordsThree = \lyricmode {
 }
 
 sopranoWordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Fine knacks for La -- dies cheap, choice, brave __ and new
   Good pen -- ny worths, but mo -- ney can -- not move!
   I keep a fair, but for the fair to view.
@@ -198,7 +198,7 @@ sopranoWordsSingle = \lyricmode {
   Though all my wares be trash, __ the heart is true,
   the heart is true, the heart __ is true
 
-  \set stanza = "2."
+  \stanza "2."
   Great gifts are guiles and look for gifts __ a -- gain,
   My Trif -- les come as treas -- ures from my mind.
   It is a prec -- ious jew -- el to be plain.
@@ -208,7 +208,7 @@ sopranoWordsSingle = \lyricmode {
   Of oth -- ers take a sheaf, of me a grain,
   of me a grain, of me __ a grain.
 
-  \set stanza = "3."
+  \stanza "3."
   With -- in this pack, pins, points, lac -- es __ and gloves
   and di -- vers toys fit -- ting a count -- ry fair.
   But in this heart where dut -- y serves and loves
@@ -220,7 +220,7 @@ sopranoWordsSingle = \lyricmode {
 }
 
 sopranoWordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Fine " "knacks " "for " La "dies " "cheap, " "choice, " "brave " "" "and " "new "
   "\nGood " pen "ny " "worths, " "but " mo "ney " can "not " "move! "
   "\nI " "keep " "a " "fair, " "but " "for " "the " "fair " "to " "view. "
@@ -230,7 +230,7 @@ sopranoWordsMidi = \lyricmode {
   "\nThough " "all " "my " "wares " "be " "trash, " "the " "heart " "is " "true, "
   "\nthe " "heart " "is " "true, " "the " "heart " "" "is " "true\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nGreat " "gifts " "are " "guiles " "and " "look " "for " "gifts " "" a "gain, "
   "\nMy " Trif "les " "come " "as " treas "ures " "from " "my " "mind. "
   "\nIt " "is " "a " prec "ious " jew "el " "to " "be " "plain. "
@@ -240,7 +240,7 @@ sopranoWordsMidi = \lyricmode {
   "\nOf " oth "ers " "take " "a " "sheaf, " "of " "me " "a " "grain, "
   "\nof " "me " "a " "grain, " "of " "me " "" "a " "grain.\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nWith" "in " "this " "pack, " "pins, " "points, " lac "es " "" "and " "gloves "
   "\nand " di "vers " "toys " fit "ting " "a " count "ry " "fair. "
   "\nBut " "in " "this " "heart " "where " dut "y " "serves " "and " "loves "
@@ -277,7 +277,7 @@ altoWordsThree = \lyricmode {
 }
 
 altoWordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Fine knacks for La -- dies cheap, choice, brave and new
   Good pen -- ny worths, but mo -- ney can -- not move!
   I keep a fair, but for the fair to view.
@@ -287,7 +287,7 @@ altoWordsSingle = \lyricmode {
   Though all my wares be trash, the heart is true,
   the heart is true, the heart is true, is true.
 
-  \set stanza = "2."
+  \stanza "2."
   Great gifts are guiles and look for gifts a -- gain,
   My Trif -- les come as treas -- ures from my mind.
   It is a prec -- ious jew -- el to be plain.
@@ -297,7 +297,7 @@ altoWordsSingle = \lyricmode {
   Of oth -- ers take a sheaf, of me a grain,
   of me a grain, of me a grain a grain.
 
-  \set stanza = "3."
+  \stanza "3."
   With -- in this pack, pins, points, lac -- es and gloves
   and di -- vers toys fit -- ting a count -- ry fair.
   But in this heart where dut -- y serves and loves
@@ -309,7 +309,7 @@ altoWordsSingle = \lyricmode {
 }
 
 altoWordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Fine " "knacks " "for " La "dies " "cheap, " "choice, " "brave " "and " "new "
   "\nGood " pen "ny " "worths, " "but " mo "ney " can "not " "move! "
   "\nI " "keep " "a " "fair, " "but " "for " "the " "fair " "to " "view. "
@@ -319,7 +319,7 @@ altoWordsMidi = \lyricmode {
   "\nThough " "all " "my " "wares " "be " "trash, " "the " "heart " "is " "true, "
   "\nthe " "heart " "is " "true, " "the " "heart " "is " "true, " "is " "true.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nGreat " "gifts " "are " "guiles " "and " "look " "for " "gifts " a "gain, "
   "\nMy " Trif "les " "come " "as " treas "ures " "from " "my " "mind. "
   "\nIt " "is " "a " prec "ious " jew "el " "to " "be " "plain. "
@@ -329,7 +329,7 @@ altoWordsMidi = \lyricmode {
   "\nOf " oth "ers " "take " "a " "sheaf, " "of " "me " "a " "grain, "
   "\nof " "me " "a " "grain, " "of " "me " "a " "grain " "a " "grain.\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nWith" "in " "this " "pack, " "pins, " "points, " lac "es " "and " "gloves "
   "\nand " di "vers " "toys " fit "ting " "a " count "ry " "fair. "
   "\nBut " "in " "this " "heart " "where " dut "y " "serves " "and " "loves "
@@ -366,7 +366,7 @@ tenorWordsThree = \lyricmode {
 }
 
 tenorWordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Fine knacks for La -- dies cheap, choice, brave and new
   Good pen -- ny worths, but mo -- ney can -- not move!
   I keep a fair, but for the fair to view.
@@ -376,7 +376,7 @@ tenorWordsSingle = \lyricmode {
   Though all my wares be trash, the heart, the heart is true, the heart, the heart is true,
   the heart, the heart is true, the heart is true.
 
-  \set stanza = "2."
+  \stanza "2."
   Great gifts are guiles and look for gifts a -- gain,
   My Trif -- les come as treas -- ures from my mind.
   It is a prec -- ious jew -- el to be plain.
@@ -384,7 +384,7 @@ tenorWordsSingle = \lyricmode {
   Of oth -- ers take a sheaf, of me, of me a grain, of me, of me a grain, of me, of me a grain, of me a grain.
   Of oth -- ers take a sheaf, of me, of me a grain, of me, of me a grain, of me, of me a grain, of me a grain.
 
-  \set stanza = "3."
+  \stanza "3."
   With -- in this pack, pins, points, lac -- es and gloves
   and di -- vers toys fit -- ting a count -- ry fair.
   But in this heart where dut -- y serves and loves
@@ -394,7 +394,7 @@ tenorWordsSingle = \lyricmode {
 }
 
 tenorWordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Fine " "knacks " "for " La "dies " "cheap, " "choice, " "brave " "and " "new "
   "\nGood " pen "ny " "worths, " "but " mo "ney " can "not " "move! "
   "\nI " "keep " "a " "fair, " "but " "for " "the " "fair " "to " "view. "
@@ -404,7 +404,7 @@ tenorWordsMidi = \lyricmode {
   "\nThough " "all " "my " "wares " "be " "trash, " "the " "heart, " "the " "heart " "is " "true, " "the " "heart, " "the " "heart " "is " "true, "
   "\nthe " "heart, " "the " "heart " "is " "true, " "the " "heart " "is " "true.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nGreat " "gifts " "are " "guiles " "and " "look " "for " "gifts " a "gain, "
   "\nMy " Trif "les " "come " "as " treas "ures " "from " "my " "mind. "
   "\nIt " "is " "a " prec "ious " jew "el " "to " "be " "plain. "
@@ -412,7 +412,7 @@ tenorWordsMidi = \lyricmode {
   "\nOf " oth "ers " "take " "a " "sheaf, " "of " "me, " "of " "me " "a " "grain, " "of " "me, " "of " "me " "a " "grain, " "of " "me, " "of " "me " "a " "grain, " "of " "me " "a " "grain. "
   "\nOf " oth "ers " "take " "a " "sheaf, " "of " "me, " "of " "me " "a " "grain, " "of " "me, " "of " "me " "a " "grain, " "of " "me, " "of " "me " "a " "grain, " "of " "me " "a " "grain.\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nWith" "in " "this " "pack, " "pins, " "points, " lac "es " "and " "gloves "
   "\nand " di "vers " "toys " fit "ting " "a " count "ry " "fair. "
   "\nBut " "in " "this " "heart " "where " dut "y " "serves " "and " "loves "
@@ -447,7 +447,7 @@ bassWordsThree = \lyricmode {
 }
 
 bassWordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Fine knacks for La -- dies cheap, choice, brave and new
   Good pen -- ny worths, but mo -- ney can -- not move!
   I keep a fair, but for the fair to view.
@@ -457,7 +457,7 @@ bassWordsSingle = \lyricmode {
   Though all my wares be trash, the heart is true, is true, the heart is true,
   the heart is true, the heart is true.
 
-  \set stanza = "2."
+  \stanza "2."
   Great gifts are guiles and look for gifts a -- gain,
   My Trif -- les come as treas -- ures from my mind.
   It is a prec -- ious jew -- el to be plain.
@@ -465,7 +465,7 @@ bassWordsSingle = \lyricmode {
   Of oth -- ers take a sheaf, of me a grain, a grain, of me a grain, of me a grain, of me a grain.
   Of oth -- ers take a sheaf, of me a grain, a grain, of me a grain, of me a grain, of me a grain.
 
-  \set stanza = "3."
+  \stanza "3."
   With -- in this pack, pins, points, lac -- es and gloves
   and di -- vers toys fit -- ting a count -- ry fair.
   But in this heart where dut -- y serves and loves
@@ -475,7 +475,7 @@ bassWordsSingle = \lyricmode {
 }
 
 bassWordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Fine " "knacks " "for " La "dies " "cheap, " "choice, " "brave " "and " "new "
   "\nGood " pen "ny " "worths, " "but " mo "ney " can "not " "move! "
   "\nI " "keep " "a " "fair, " "but " "for " "the " "fair " "to " "view. "
@@ -485,7 +485,7 @@ bassWordsMidi = \lyricmode {
   "\nThough " "all " "my " "wares " "be " "trash, " "the " "heart " "is " "true, " "is " "true, " "the " "heart " "is " "true, "
   "\nthe " "heart " "is " "true, " "the " "heart " "is " "true.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nGreat " "gifts " "are " "guiles " "and " "look " "for " "gifts " a "gain, "
   "\nMy " Trif "les " "come " "as " treas "ures " "from " "my " "mind. "
   "\nIt " "is " "a " prec "ious " jew "el " "to " "be " "plain. "
@@ -493,7 +493,7 @@ bassWordsMidi = \lyricmode {
   "\nOf " oth "ers " "take " "a " "sheaf, " "of " "me " "a " "grain, " "a " "grain, " "of " "me " "a " "grain, " "of " "me " "a " "grain, " "of " "me " "a " "grain. "
   "\nOf " oth "ers " "take " "a " "sheaf, " "of " "me " "a " "grain, " "a " "grain, " "of " "me " "a " "grain, " "of " "me " "a " "grain, " "of " "me " "a " "grain.\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nWith" "in " "this " "pack, " "pins, " "points, " lac "es " "and " "gloves "
   "\nand " di "vers " "toys " fit "ting " "a " count "ry " "fair. "
   "\nBut " "in " "this " "heart " "where " dut "y " "serves " "and " "loves "

@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 \include "articulate.ly"
 
@@ -284,7 +284,7 @@ words = \lyricmode { % start on tenor line
   in dat heb -- ben -- ly lan',
   Dere'll be joy! joy! __\set associatedVoice = alignerS joy!
 
-  \set stanza = "3."
+  \stanza "3."
   Jes' take one brick from Sa -- tan's wall,
   I'm a -- gon -- na serve God till I \set associatedVoice = alignerA die,
   Sa -- tan's wall gon -- na tum -- ble and fall, __
@@ -306,7 +306,7 @@ words = \lyricmode { % start on tenor line
 wordsSopAbove = \lyricmode {
   _ _ _ _ _ _ _ _ _
   _ _ _ _ _ _ _ _ _
-  \set stanza = "1."
+  \stanza "1."
   Hyp -- o -- crite,
   _ _ _ _ _ _ _ _ _
   He'll talk a -- bout me, __
@@ -314,7 +314,7 @@ wordsSopAbove = \lyricmode {
   _ _ _ _ _ _ _ _ _
   _ _ _ _ _ _ _ _ _
 
-  \set stanza =  "2."
+  \stanza "2."
   Deb -- bil, he's got a slip -- per -- y shoe,
   _ _ _ _ _ _ _ _ _
   _ _ _ _ _ _ _ _ _
@@ -421,7 +421,7 @@ wordsSepSop = \lyricmode {
   I'm a -- gon -- na serve God till I die, __
   I'm a -- gon -- na serve God till I die, __
 
-  \set stanza = "2."
+  \stanza "2."
   Deb -- bil, he's __ got a slip -- per -- y shoe,
   I'm a -- gon -- na serve God till I die, __
   I'm a -- gon -- na serve God till I die, __
@@ -433,7 +433,7 @@ wordsSepSop = \lyricmode {
   In dat heb -- ben -- ly lan',
   Dere'll be joy! joy! joy!
 
-  \set stanza = "3."
+  \stanza "3."
   Jes' take one brick from Sa -- tan's wall,
   I'm a -- gon -- na serve God till I die,
   I'm a -- gon -- na serve God till I die. __
@@ -573,7 +573,7 @@ wordsSopMidi = \lyricmode {
   "\nI'm " a gon "na " "serve " "God " "till " "I " "die, " 
   "\nI'm " a gon "na " "serve " "God " "till " "I " "die, " 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nDeb" "bil, " "he's "  "got " "a " slip per "y " "shoe, "
   "\nI'm " a gon "na " "serve " "God " "till " "I " "die, " 
   "\nI'm " a gon "na " "serve " "God " "till " "I " "die, " 
@@ -585,7 +585,7 @@ wordsSopMidi = \lyricmode {
   "\nIn " "dat " heb ben "ly " "lan', "
   "\nDere'll " "be " "joy! " "joy! " "joy! "
 
-  \set stanza = "3."
+  \stanza "3."
   "\nJes' " "take " "one " "brick " "from " Sa "tan's " "wall, "
   "\nI'm " a gon "na " "serve " "God " "till " "I " "die, "
   "\nI'm " a gon "na " "serve " "God " "till " "I " "die. " 

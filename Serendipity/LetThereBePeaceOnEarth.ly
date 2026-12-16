@@ -1,4 +1,4 @@
-\version "2.25.18"
+\version "2.27.6"
 
 \include "kjp.ly"
 
@@ -414,7 +414,7 @@ bass = \relative c {
           <<
             \new Voice {\partCombine #'(2 . 88) {\global R2.*63 \soprano} {\global R2.*63 \alto} \bar "|." }
             \new NullVoice {R2.*63 \soprano}
-            \addlyrics {\set stanza = "2." \words}
+            \addlyrics {\stanza "2." \words}
           >>
                                 % Joint tenor/bass staff
           \new Staff = men \with {
@@ -493,7 +493,7 @@ bass = \relative c {
           <<
             \new Voice {\partCombine #'(2 . 88) {\global R2.*63 \soprano} {\global R2.*63 \alto} \bar "|." }
             \new NullVoice {R2.*63 \soprano}
-            \addlyrics {\set stanza = "2." \words}
+            \addlyrics {\stanza "2." \words}
           >>
                                 % Joint tenor/bass staff
           \new Staff = men \with {
@@ -572,7 +572,7 @@ bass = \relative c {
           <<
             \new Voice \TempoTrack
             \new Voice {\global R2.*63 \soprano \bar "|." }
-            \addlyrics {\set stanza = "2." \words}
+            \addlyrics {\stanza "2." \words}
           >>
                                 % Alto staff
           \new Staff = alto \with {
@@ -581,7 +581,7 @@ bass = \relative c {
           }
           <<
             \new Voice {\global R2.*63 \alto}
-            \addlyrics {\set stanza = "2." \words}
+            \addlyrics {\stanza "2." \words}
           >>
                                 % Tenor staff
           \new Staff = tenor \with {
@@ -591,7 +591,7 @@ bass = \relative c {
           <<
             \clef "treble_8"
             \new Voice {\global R2.*63 \tenor}
-            \addlyrics {\set stanza = "2." \words}
+            \addlyrics {\stanza "2." \words}
           >>
                                 % Bass staff
           \new Staff = bass \with {
@@ -601,7 +601,7 @@ bass = \relative c {
           <<
             \clef "bass"
             \new Voice {\global R2.*63 \bass}
-            \addlyrics {\set stanza = "2." \words}
+            \addlyrics {\stanza "2." \words}
           >>
         >>
       >>
@@ -672,7 +672,7 @@ bass = \relative c {
           <<
             \new Voice \TempoTrack
             \new Voice {\global R2.*63 \soprano \bar "|." }
-            \addlyrics {\set stanza = "2." \words}
+            \addlyrics {\stanza "2." \words}
           >>
                                 % Alto staff
           \new Staff = alto \with {
@@ -682,7 +682,7 @@ bass = \relative c {
           <<
             \magnifyStaff #4/7
             \new Voice {\global R2.*63 \alto}
-            \addlyrics {\tiny \set stanza = "2." \words}
+            \addlyrics {\tiny \stanza "2." \words}
           >>
                                 % Tenor staff
           \new Staff = tenor \with {
@@ -693,7 +693,7 @@ bass = \relative c {
             \magnifyStaff #4/7
             \clef "treble_8"
             \new Voice {\global R2.*63 \tenor}
-            \addlyrics {\tiny \set stanza = "2." \words}
+            \addlyrics {\tiny \stanza "2." \words}
           >>
                                 % Bass staff
           \new Staff = bass \with {
@@ -704,7 +704,7 @@ bass = \relative c {
             \magnifyStaff #4/7
             \clef "bass"
             \new Voice {\global R2.*63 \bass}
-            \addlyrics {\tiny \set stanza = "2." \words}
+            \addlyrics {\tiny \stanza "2." \words}
           >>
         >>
       >>
@@ -776,7 +776,7 @@ bass = \relative c {
             \magnifyStaff #4/7
             \new Voice \TempoTrack
             \new Voice {\global R2.*63 \soprano \bar "|." }
-            \addlyrics {\tiny \set stanza = "2." \words}
+            \addlyrics {\tiny \stanza "2." \words}
           >>
                                 % Alto staff
           \new Staff = alto \with {
@@ -785,7 +785,7 @@ bass = \relative c {
           }
           <<
             \new Voice {\global R2.*63 \alto}
-            \addlyrics {\set stanza = "2." \words}
+            \addlyrics {\stanza "2." \words}
           >>
                                 % Tenor staff
           \new Staff = tenor \with {
@@ -796,7 +796,7 @@ bass = \relative c {
             \magnifyStaff #4/7
             \clef "treble_8"
             \new Voice {\global R2.*63 \tenor}
-            \addlyrics {\tiny \set stanza = "2." \words}
+            \addlyrics {\tiny \stanza "2." \words}
           >>
                                 % Bass staff
           \new Staff = bass \with {
@@ -807,7 +807,7 @@ bass = \relative c {
             \magnifyStaff #4/7
             \clef "bass"
             \new Voice {\global R2.*63 \bass}
-            \addlyrics {\tiny \set stanza = "2." \words}
+            \addlyrics {\tiny \stanza "2." \words}
           >>
         >>
       >>
@@ -879,7 +879,7 @@ bass = \relative c {
             \magnifyStaff #4/7
             \new Voice \TempoTrack
             \new Voice {\global R2.*63 \soprano \bar "|." }
-            \addlyrics {\tiny \set stanza = "2." \words}
+            \addlyrics {\tiny \stanza "2." \words}
           >>
                                 % Alto staff
           \new Staff = alto \with {
@@ -889,7 +889,7 @@ bass = \relative c {
           <<
             \magnifyStaff #4/7
             \new Voice {\global R2.*63 \alto}
-            \addlyrics {\tiny \set stanza = "2." \words}
+            \addlyrics {\tiny \stanza "2." \words}
           >>
                                 % Tenor staff
           \new Staff = tenor \with {
@@ -899,7 +899,7 @@ bass = \relative c {
           <<
             \clef "treble_8"
             \new Voice {\global R2.*63 \tenor}
-            \addlyrics {\set stanza = "2." \words}
+            \addlyrics {\stanza "2." \words}
           >>
                                 % Bass staff
           \new Staff = bass \with {
@@ -910,7 +910,7 @@ bass = \relative c {
             \magnifyStaff #4/7
             \clef "bass"
             \new Voice {\global R2.*63 \bass}
-            \addlyrics {\tiny \set stanza = "2." \words}
+            \addlyrics {\tiny \stanza "2." \words}
           >>
         >>
       >>
@@ -982,7 +982,7 @@ bass = \relative c {
             \magnifyStaff #4/7
             \new Voice \TempoTrack
             \new Voice {\global R2.*63 \soprano \bar "|." }
-            \addlyrics {\tiny \set stanza = "2." \words}
+            \addlyrics {\tiny \stanza "2." \words}
           >>
                                 % Alto staff
           \new Staff = alto \with {
@@ -992,7 +992,7 @@ bass = \relative c {
           <<
             \magnifyStaff #4/7
             \new Voice {\global R2.*63 \alto}
-            \addlyrics {\tiny \set stanza = "2." \words}
+            \addlyrics {\tiny \stanza "2." \words}
           >>
                                 % Tenor staff
           \new Staff = tenor \with {
@@ -1003,7 +1003,7 @@ bass = \relative c {
             \magnifyStaff #4/7
             \clef "treble_8"
             \new Voice {\global R2.*63 \tenor}
-            \addlyrics {\tiny \set stanza = "2." \words}
+            \addlyrics {\tiny \stanza "2." \words}
           >>
                                 % Bass staff
           \new Staff = bass \with {
@@ -1013,7 +1013,7 @@ bass = \relative c {
           <<
             \clef "bass"
             \new Voice {\global R2.*63 \bass}
-            \addlyrics {\set stanza = "2." \words}
+            \addlyrics {\stanza "2." \words}
           >>
         >>
       >>

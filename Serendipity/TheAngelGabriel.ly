@@ -1,4 +1,4 @@
-\version "2.25.13"
+\version "2.27.6"
 
 \include "kjp.ly"
 
@@ -101,28 +101,28 @@ verseFour = \lyricmode {
 }
 
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   The ang -- el Gab -- ri -- el from heav -- en came,
   his wings as drift -- ed snow, his eyes as flame;
   ‘All hail,’ said he, ‘thou low -- ly maid -- en Mar -- y,
   most high -- ly fav -- oured lad -- y,
   Glor -- i -- a!
 
-  \set stanza = "2."
+  \stanza "2."
   ‘for now a bles -- sed Moth -- er thou shalt be,
   all gen -- er -- a -- tions laud and hon -- our thee,
   the Son shall be Em -- man -- u -- el, by \nom seers fore -- \yesm told;
   most high -- ly fav -- oured lad -- y.’
   Glor -- i -- a!
 
-  \set stanza = "3."
+  \stanza "3."
   The gent -- le Mar -- y meek -- ly bowed her head,
   ‘To me be as it pleas -- eth God,’ she said,
   ‘my soul shall laud and mag -- ni -- fy his \nom ho -- ly \yesm name’;
   most high -- ly fav -- oured lad -- y.
   Glor -- i -- a!
 
-  \set stanza = "4."
+  \stanza "4."
   of her, Em -- man -- u -- el, the Christ was born
   in Beth -- le -- hem, all on a Christ -- mas morn,
   and christ -- ian folk through -- out the world will \nom e -- ver \yesm say
@@ -131,28 +131,28 @@ wordsSingle = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "The " ang "el " Gab ri "el " "from " heav "en " "came, "
   "\nhis " "wings " "as " drift "ed " "snow, " "his " "eyes " "as " "flame; "
   "\n‘All " "hail,’ " "said " "he, " "‘thou " low "ly " maid "en " Mar "y, "
   "\nmost " high "ly " fav "oured " lad "y, "
   "\nGlor" i "a!\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\n‘for " "now " "a " bles "sed " Moth "er " "thou " "shalt " "be, "
   "\nall " gen er a "tions " "laud " "and " hon "our " "thee, "
   "\nthe " "Son " "shall " "be " Em man u "el, " "by " "seers " fore "told; "
   "\nmost " high "ly " fav "oured " lad "y.’ "
   "\nGlor" i "a!\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nThe " gent "le " Mar "y " meek "ly " "bowed " "her " "head, "
   "\n‘To " "me " "be " "as " "it " pleas "eth " "God,’ " "she " "said, "
   "\n‘my " "soul " "shall " "laud " "and " mag ni "fy " "his " ho "ly " "name’; "
   "\nmost " high "ly " fav "oured " lad "y. "
   "\nGlor" i "a!\n"
 
-  \set stanza = "4."
+  \stanza "4."
   "\nof " "her, " Em man u "el, " "the " "Christ " "was " "born "
   "\nin " Beth le "hem, " "all " "on " "a " Christ "mas " "morn, "
   "\nand " christ "ian " "folk " through "out " "the " "world " "will " e "ver " "say "

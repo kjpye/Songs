@@ -1,4 +1,4 @@
-\version "2.25.13"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 \include "articulate.ly"
@@ -144,13 +144,13 @@ chorusMidi = \lyricmode {
 
 words = \lyricmode {
   \chorus
-  \set stanza = "1."
+  \stanza "1."
   O -- ver hill -- ways __ up and __ down,
   Myr -- tle green and brack -- en brown, __
   Past the shiel -- ing, __ thru the town,
   All for sake of __ Mai -- ri.
   \chorus
-  \set stanza = "2."
+  \stanza "2."
   Plen -- ty her -- ring, __ plen -- ty __ meal,
   Plen -- ty peat to fill her creel, __
   Plen -- ty bon -- ny __ bairns as __ weel.
@@ -158,7 +158,7 @@ words = \lyricmode {
   \chorus
                                 % verse 3
   \chorus
-  \set stanza = "4."
+  \stanza "4."
   O -- ver hill -- ways up and __ down,
   Myr -- tle green and brack -- en brown, __
   Past the shiel -- ing, __ thru the __ town,
@@ -168,13 +168,13 @@ words = \lyricmode {
 
 wordsMidi = \lyricmode {
   \chorusMidi
-  \set stanza = "1."
+  \stanza "1."
   "\n[W] O" "ver " hill "ways "  "up " "and "  "down, "
   "\nMyr" "tle " "green " "and " brack "en " "brown, " 
   "\nPast " "the " shiel "ing, "  "thru " "the " "town, "
   "\nAll " "for " "sake " "of "  Mai "ri. "
   \chorusMidi
-  \set stanza = "2."
+  \stanza "2."
   "\n[M] Plen" "ty " her "ring, "  plen "ty "  "meal, "
   "\nPlen" "ty " "peat " "to " "fill " "her " "creel, " 
   "\nPlen" "ty " bon "ny "  "bairns " "as "  "weel. "
@@ -182,7 +182,7 @@ wordsMidi = \lyricmode {
   \chorusMidi
                                 % verse 3
   \chorusMidi
-  \set stanza = "4."
+  \stanza "4."
   "\nO" "ver " hill "ways " "up " "and "  "down, "
   "\nMyr" "tle " "green " "and " brack "en " "brown, " 
   "\nPast " "the " shiel "ing, "  "thru " "the "  "town, "
@@ -208,7 +208,7 @@ soprano = \relative {
 }
 
 wordsSop = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Red her cheeks as __ row -- ans __ are,
   Bright her eye as an -- y star, __
   Fair -- est of them __ all by __ far,
@@ -217,7 +217,7 @@ wordsSop = \lyricmode {
 }
 
 wordsSopMidi = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   "\nRed " "her " "cheeks " "as "  row "ans "  "are, "
   "\nBright " "her " "eye " "as " an "y " "star, " 
   "\nFair" "est " "of " "them "  "all " "by "  "far, "

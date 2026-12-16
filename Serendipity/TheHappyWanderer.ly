@@ -1,4 +1,4 @@
-\version "2.25.28"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -119,51 +119,51 @@ emptychorus = \lyricmode {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   I love to go a -- wan -- der -- ing,
   A -- long the moun -- tain track, __
   And as I go, I love to sing,
   My knap -- sack on my back. __
   \emptychorus
   My knap -- sack on my back. __
-  \set stanza = "2." I
+  \stanza "2." I
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   I love to wan -- der by the stream
   That danc -- es in the sun. __
   So joy -- ous -- ly it calls to me,
   “Come! Join my hap -- py song!” __
   \emptychorus
   “Come! Join my hap -- py song!” __
-  \set stanza = "3." I
+  \stanza "3." I
 }
 
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   I wave my hat to all I meet,
   And they wave back to me. __
   And black -- birds call so loud and sweet
   From ev -- ’ry green -- wood tree. __
   \chorus
   From ev -- ’ry green -- wood tree. __
-  \set stanza = "4." High
+  \stanza "4." High
 }
 
 wordsFour = \lyricmode {
-  \set stanza = "4."
+  \stanza "4."
   High o -- ver -- head, the sky -- larks wing.
   They nev -- er rest at home. __
   But just like me, they love to sing,
   As o’er the world we roam. __
   \emptychorus
   As o’er the world we roam. __
-  \set stanza = "5. " Oh,
+  \stanza "5. " Oh,
 }
 
 wordsFive = \lyricmode {
-  \set stanza = "5."
+  \stanza "5."
   Oh, may I go a -- wan -- der -- ing
   Un -- til the day I die! __
   Oh, may I al -- ways laugh and sing,
@@ -173,7 +173,7 @@ wordsFive = \lyricmode {
 }
 
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   I love to go a -- wan -- der -- ing,
   A -- long the moun -- tain track, __
   And as I go, I love to sing,
@@ -181,7 +181,7 @@ wordsSingle = \lyricmode {
   \chorus
   My knap -- sack on my back. __
 
-  \set stanza = "2."
+  \stanza "2."
   I love to wan -- der by the stream
   That danc -- es in the sun. __
   So joy -- ous -- ly it calls to me,
@@ -189,7 +189,7 @@ wordsSingle = \lyricmode {
   \chorus
   “Come! Join my hap -- py song!” __
 
-  \set stanza = "3."
+  \stanza "3."
   I wave my hat to all I meet,
   And they wave back to me. __
   And black -- birds call so loud and sweet
@@ -197,7 +197,7 @@ wordsSingle = \lyricmode {
   \chorus
   From ev -- ’ry green -- wood tree. __
 
-  \set stanza = "4."
+  \stanza "4."
   High o -- ver -- head, the sky -- larks wing.
   They nev -- er rest at home. __
   But just like me, they love to sing,
@@ -205,7 +205,7 @@ wordsSingle = \lyricmode {
   \chorus
   As o’er the world we roam. __
 
-  \set stanza = "5."
+  \stanza "5."
   Oh, may I go a -- wan -- der -- ing
   Un -- til the day I die! __
   Oh, may I al -- ways laugh and sing,
@@ -215,7 +215,7 @@ wordsSingle = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "I " "love " "to " "go " a wan der "ing, "
   "\nA" "long " "the " moun "tain " "track, " 
   "\nAnd " "as " "I " "go, " "I " "love " "to " "sing, "
@@ -223,7 +223,7 @@ wordsMidi = \lyricmode {
   \chorusMidi
   "\nMy " knap "sack " "on " "my " "back.\n" 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nI " "love " "to " wan "der " "by " "the " "stream "
   "\nThat " danc "es " "in " "the " "sun. " 
   "\nSo " joy ous "ly " "it " "calls " "to " "me, "
@@ -231,7 +231,7 @@ wordsMidi = \lyricmode {
   \chorusMidi
   "\n“Come! " "Join " "my " hap "py " "song!”\n" 
 
-  \set stanza = "3."
+  \stanza "3."
   "\nI " "wave " "my " "hat " "to " "all " "I " "meet, "
   "\nAnd " "they " "wave " "back " "to " "me. " 
   "\nAnd " black "birds " "call " "so " "loud " "and " "sweet "
@@ -239,7 +239,7 @@ wordsMidi = \lyricmode {
   \chorusMidi
   "\nFrom " ev "’ry " green "wood " "tree.\n" 
 
-  \set stanza = "4."
+  \stanza "4."
   "\nHigh " o ver "head, " "the " sky "larks " "wing. "
   "\nThey " nev "er " "rest " "at " "home. " 
   "\nBut " "just " "like " "me, " "they " "love " "to " "sing, "
@@ -247,7 +247,7 @@ wordsMidi = \lyricmode {
   \chorusMidi
   "\nAs " "o’er " "the " "world " "we " "roam.\n" 
 
-  \set stanza = "5."
+  \stanza "5."
   "\nOh, " "may " "I " "go " a wan der "ing "
   "\nUn" "til " "the " "day " "I " "die! " 
   "\nOh, " "may " "I " al "ways " "laugh " "and " "sing, "

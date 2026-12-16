@@ -1,4 +1,4 @@
-\version "2.25.14"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -142,7 +142,7 @@ soprano = \relative {
 }
 
 wordsSopOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Bright -- ly dawns our wed -- ding day;
   Joy -- ous hour, we give thee greet -- ing!
   Whith -- er, __ whith -- er art thou fleet -- ing?
@@ -173,7 +173,7 @@ wordsSopOne = \lyricmode {
 }
 
 wordsSopTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   Let us dry the read -- y tear.
   Though the hours are sure -- ly creep -- ing,
   Lit -- tle __ need for woe -- ful weep -- ing,
@@ -205,7 +205,7 @@ wordsSopTwo = \lyricmode {
 }
 
 wordsSopSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Bright -- ly dawns our wed -- ding day;
   Joy -- ous hour, we give thee greet -- ing!
   Whith -- er, __ whith -- er art thou fleet -- ing?
@@ -232,7 +232,7 @@ wordsSopSingle = \lyricmode {
   Fa __ la, Fa la la, Fa la la,
   Fa la __ la.
 
-  \set stanza = "2."
+  \stanza "2."
   Let us dry the read -- y tear.
   Though the hours are sure -- ly creep -- ing,
   Lit -- tle __ need for woe -- ful weep -- ing,
@@ -262,7 +262,7 @@ wordsSopSingle = \lyricmode {
 }
 
 wordsSopMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Bright" "ly " "dawns " "our " wed "ding " "day; "
   "\nJoy" "ous " "hour, " "we " "give " "thee " greet "ing! "
   "\nWhith" "er, "  whith "er " "art " "thou " fleet "ing? "
@@ -289,7 +289,7 @@ wordsSopMidi = \lyricmode {
   "\nFa "  "la, " "Fa " "la " "la, " "Fa " "la " "la, "
   "\nFa " "la "  "la. "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nLet " "us " "dry " "the " read "y " "tear. "
   "\nThough " "the " "hours " "are " sure "ly " creep "ing, "
   "\nLit" "tle "  "need " "for " woe "ful " weep "ing, "

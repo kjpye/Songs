@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 \include "articulate.ly"
@@ -113,7 +113,7 @@ wordsWomenThree = \lyricmode {
 }
 
 wordsWomen = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Mar -- got, la -- bou -- rez les vig -- nes,
   vig -- nes, vig -- nes, vi -- gno -- let,
   Mar -- got, la -- bou -- rez les vig -- nes, bien -- tôt.
@@ -125,7 +125,7 @@ wordsWomen = \lyricmode {
   vig -- nes, vig -- nes, vig -- no -- let,
   Mar -- got, la -- bou -- rez les vig -- nes, bien -- tôt.
 
-  \set stanza = "2."
+  \stanza "2."
   Ils m'ont ap -- pe -- lé vi -- lai -- ne,
   vig -- nes, vig -- nes, vi -- gno -- let,
   Ils m'ont ap -- pe -- lé vi -- lai -- ne, bine -- tôt.
@@ -137,7 +137,7 @@ wordsWomen = \lyricmode {
   vig -- nes, vig -- nes, vig -- no -- let,
   Mar -- got, la -- bou -- rez les vig -- nes, bien -- tôt.
 
-  \set stanza = "3."
+  \stanza "3."
   Il ma don -- né pour e -- tren -- ne,
   vig -- nes, vig -- nes, vig -- no -- let.
   Il m'a don -- né pour e -- tren -- ne, bien -- tôt.
@@ -151,7 +151,7 @@ wordsWomen = \lyricmode {
 }
 
 wordsWomenMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Mar" "got, " la bou "rez " "les " vig "nes, "
   "\nvig" "nes, " vig "nes, " vi gno "let, "
   "\nMar" "got, " la bou "rez " "les " vig "nes, " bien "tôt. "
@@ -163,7 +163,7 @@ wordsWomenMidi = \lyricmode {
   "\nvig" "nes, " vig "nes, " vig no "let, "
   "\nMar" "got, " la bou "rez " "les " vig "nes, " bien "tôt.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nIls " "m'ont " ap pe "lé " vi lai "ne, "
   "\nvig" "nes, " vig "nes, " vi gno "let, "
   "\nIls " "m'ont " ap pe "lé " vi lai "ne, " bine "tôt. "
@@ -175,7 +175,7 @@ wordsWomenMidi = \lyricmode {
   "\nvig" "nes, " vig "nes, " vig no "let, "
   "\nMar" "got, " la bou "rez " "les " vig "nes, " bien "tôt.\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nIl " "ma " don "né " "pour " e tren "ne, "
   "\nvig" "nes, " vig "nes, " vig no "let. "
   "\nIl " "m'a " don "né " "pour " e tren "ne, " bien "tôt. "
@@ -260,7 +260,7 @@ wordsMenThree = \lyricmode {
 }
 
 wordsMen = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Mar -- got, la -- bou -- rez les vig -- nes,
   vig -- nes, vig -- nes, vig -- no -- let,
   Mar -- got, la -- bou -- rez les vig -- nes, bien -- tôt.
@@ -272,7 +272,7 @@ wordsMen = \lyricmode {
   vig -- nes, vig -- nes, vig -- no -- let,
   Mar -- got, la -- bou -- rez les vig -- nes, bien -- tôt.
 
-  \set stanza = "2."
+  \stanza "2."
   Ils m'ont ap -- pe -- lé i -- lai -- ne,
   vig -- nes, vig -- nes, vig -- no -- let,
   Ils m'ont ap -- pe -- lé i -- lai -- ne, bien -- tôt.
@@ -284,7 +284,7 @@ wordsMen = \lyricmode {
   vig -- nes, vig -- nes, vig -- no -- let,
   Mar -- got, la -- bou -- rez les vig -- nes, bien -- tôt.
 
-  \set stanza = "3."
+  \stanza "3."
   Il m'a don -- né pour e -- tren -- ne,
   vig -- nes, vig -- nes, vig -- no -- let,
   Il m'a don -- né pour e -- tren -- ne, bien -- tôt.
@@ -298,7 +298,7 @@ wordsMen = \lyricmode {
 }
 
 wordsMenMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Mar" "got, " la bou "rez " "les " vig "nes, "
   "\nvig" "nes, " vig "nes, " vig no "let, "
   "\nMar" "got, " la bou "rez " "les " vig "nes, " bien "tôt. "
@@ -310,7 +310,7 @@ wordsMenMidi = \lyricmode {
   "\nvig" "nes, " vig "nes, " vig no "let, "
   "\nMar" "got, " la bou "rez " "les " vig "nes, " bien "tôt.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nIls " "m'ont " ap pe "lé " i lai "ne, "
   "\nvig" "nes, " vig "nes, " vig no "let, "
   "\nIls " "m'ont " ap pe "lé " i lai "ne, " bien "tôt. "
@@ -322,7 +322,7 @@ wordsMenMidi = \lyricmode {
   "\nvig" "nes, " vig "nes, " vig no "let, "
   "\nMar" "got, " la bou "rez " "les " vig "nes, " bien "tôt.\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nIl " "m'a " don "né " "pour " e tren "ne, "
   "\nvig" "nes, " vig "nes, " vig no "let, "
   "\nIl " "m'a " don "né " "pour " e tren "ne, " bien "tôt. "

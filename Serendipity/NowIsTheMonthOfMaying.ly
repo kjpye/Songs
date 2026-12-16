@@ -1,4 +1,4 @@
-\version "2.19.82"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -501,7 +501,7 @@ wordsAltoSingle = \lyricmode {
   fa la la la la
   fa la la la la la la
 
-  \set stanza = "2."
+  \stanza "2."
   The spring clad all in glad- ness
   Doth laugh at Win- ter's sad- ness
   Fa la la la la la la,
@@ -524,7 +524,7 @@ wordsAltoSingle = \lyricmode {
   fa la la la la
   fa la la la la la la
 
-  \set stanza = "3."
+  \stanza "3."
   Fie then! why sit we mus- ing,
   Love's sweet de- light re- fus- ing?
   Fa la la la la la la,
@@ -567,7 +567,7 @@ wordsAltoMidi = \lyricmode {
   "\nfa " "la " "la " "la " "la "
   "\nfa " "la " "la " "la " "la " "la " "la "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nThe " "spring " "clad " "all " "in " glad "ness "
   "\nDoth " "laugh " "at " Win "ter's " sad "ness "
   "\nFa " "la " "la " "la " "la " "la " "la, "
@@ -590,7 +590,7 @@ wordsAltoMidi = \lyricmode {
   "\nfa " "la " "la " "la " "la "
   "\nfa " "la " "la " "la " "la " "la " "la "
 
-  \set stanza = "3."
+  \stanza "3."
   "\nFie " "then! " "why " "sit " "we " mus "ing, "
   "\nLove's " "sweet " de "light " re fus "ing? "
   "\nFa " "la " "la " "la " "la " "la " "la, "
@@ -667,7 +667,7 @@ wordsTenorOneC = \lyricmode {
 }
 
 wordsTenorOneSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Now is the month of may- ing when mer- ry lads are play- ing:
   Fa la la la la la la,
   fa la la la la la la.
@@ -685,7 +685,7 @@ wordsTenorOneSingle = \lyricmode {
   fa la la la la
   fa la la la
 
-  \set stanza = "2."
+  \stanza "2."
   The spring clad all in glad- ness
   Doth laugh at Win- ter's sad- ness
   Fa la la la la la la,
@@ -708,7 +708,7 @@ wordsTenorOneSingle = \lyricmode {
   fa la la la la
   fa la la la
 
-  \set stanza = "3."
+  \stanza "3."
   Fie then! why sit we mus- ing,
   Love's sweet de- light re- fus- ing?
   Fa la la la la la la,
@@ -733,7 +733,7 @@ wordsTenorOneSingle = \lyricmode {
 }
 
 wordsTenorOneMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Now " "is " "the " "month " "of " may "ing " "when " mer "ry " "lads " "are " play "ing: "
   "\nFa " "la " "la " "la " "la " "la " "la, "
   "\nfa " "la " "la " "la " "la " "la " "la. "
@@ -751,7 +751,7 @@ wordsTenorOneMidi = \lyricmode {
   "\nfa " "la " "la " "la " "la "
   "\nfa " "la " "la " "la "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nThe " "spring " "clad " "all " "in " glad "ness "
   "\nDoth " "laugh " "at " Win "ter's " sad "ness "
   "\nFa " "la " "la " "la " "la " "la " "la, "
@@ -774,7 +774,7 @@ wordsTenorOneMidi = \lyricmode {
   "\nfa " "la " "la " "la " "la "
   "\nfa " "la " "la " "la "
 
-  \set stanza = "3."
+  \stanza "3."
   "\nFie " "then! " "why " "sit " "we " mus "ing, "
   "\nLove's " "sweet " de "light " re fus "ing? "
   "\nFa " "la " "la " "la " "la " "la " "la, "
@@ -861,7 +861,7 @@ wordsTenorTwoSingle = \lyricmode {
   fa la la la la la
   fa la
 
-  \set stanza = "2."
+  \stanza "2."
   The spring clad all in glad- ness
   Doth laugh at Win- ter's sad- ness
   Fa la la la la la la,
@@ -882,7 +882,7 @@ wordsTenorTwoSingle = \lyricmode {
   fa la la la la la
   fa la
 
-  \set stanza = "3."
+  \stanza "3."
   Fie then! why sit we mus- ing,
   Love's sweet de- light re- fus- ing?
   Fa la la la la la la,
@@ -921,7 +921,7 @@ wordsTenorTwoMidi = \lyricmode {
   "\nfa " "la " "la " "la " "la " "la "
   "\nfa " "la "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nThe " "spring " "clad " "all " "in " glad "ness "
   "\nDoth " "laugh " "at " Win "ter's " sad "ness "
   "\nFa " "la " "la " "la " "la " "la " "la, "
@@ -942,7 +942,7 @@ wordsTenorTwoMidi = \lyricmode {
   "\nfa " "la " "la " "la " "la " "la "
   "\nfa " "la "
 
-  \set stanza = "3."
+  \stanza "3."
   "\nFie " "then! " "why " "sit " "we " mus "ing, "
   "\nLove's " "sweet " de "light " re fus "ing? "
   "\nFa " "la " "la " "la " "la " "la " "la, "
@@ -1011,7 +1011,7 @@ wordsBassC = \lyricmode {
 }
 
 wordsBassSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Now is the month of may- ing when mer- ry lads are play- ing:
   Fa la la la la la la,
   fa la la la la la la.
@@ -1028,7 +1028,7 @@ wordsBassSingle = \lyricmode {
   fa la la la la la
   fa la la la la la
 
-  \set stanza = "2."
+  \stanza "2."
   The spring clad all in glad- ness
   Doth laugh at Win- ter's sad- ness
   Fa la la la la la la,
@@ -1049,7 +1049,7 @@ wordsBassSingle = \lyricmode {
   fa la la la la la
   fa la la la la la
 
-  \set stanza = "3."
+  \stanza "3."
   Fie then! why sit we mus- ing,
   Love's sweet de- light re- fus- ing?
   Fa la la la la la la,
@@ -1072,7 +1072,7 @@ wordsBassSingle = \lyricmode {
 }
 
 wordsBassMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Now " "is " "the " "month " "of " may "ing " "when " mer "ry " "lads " "are " play "ing: "
   "\nFa " "la " "la " "la " "la " "la " "la, "
   "\nfa " "la " "la " "la " "la " "la " "la. "
@@ -1089,7 +1089,7 @@ wordsBassMidi = \lyricmode {
   "\nfa " "la " "la " "la " "la " "la "
   "\nfa " "la " "la " "la " "la " "la "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nThe " "spring " "clad " "all " "in " glad "ness "
   "\nDoth " "laugh " "at " Win "ter's " sad "ness "
   "\nFa " "la " "la " "la " "la " "la " "la, "
@@ -1110,7 +1110,7 @@ wordsBassMidi = \lyricmode {
   "\nfa " "la " "la " "la " "la " "la "
   "\nfa " "la " "la " "la " "la " "la "
 
-  \set stanza = "3."
+  \stanza "3."
   "\nFie " "then! " "why " "sit " "we " mus "ing, "
   "\nLove's " "sweet " de "light " re fus "ing? "
   "\nFa " "la " "la " "la " "la " "la " "la, "

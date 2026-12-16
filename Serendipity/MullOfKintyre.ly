@@ -1,4 +1,4 @@
-\version "2.25.18"
+\version "2.27.6"
 
 \include "kjp.ly"
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))

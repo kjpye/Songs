@@ -1,4 +1,4 @@
-\version "2.22.0"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 \include "articulate.ly"
@@ -288,13 +288,13 @@ melody = \relative {
 }
 
 words = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   I've been __ to ci -- ties __ that nev -- er __ close down
   From New York, __ to Ri -- o __ and old Lon -- don town,
   But no mat -- ter __ how far or how wide __ I roam,
   I still call __ Aus -- tra -- lia home.
 
-  \set stanza = "2."
+  \stanza "2."
   I'm al -- ways trav' -- lin' __ I love be -- ing free,
   And so I __ keep leav -- ing the sun and the sea,
   But my heart lies wait -- ing __ o -- ver __ the foam.
@@ -305,7 +305,7 @@ words = \lyricmode {
   But as the world gets old -- er and cold -- er,
   It's good to know where your jour -- ney ends.
 
-  \set stanza = "3."
+  \stanza "3."
   But some -- day __ we'll all be  to -- geth -- er __ once more.
   When all of the ships come back to the shore.
   I re -- al -- ize __ some -- thing I've al -- ways known,
@@ -323,13 +323,13 @@ words = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "I've " "been "  "to " ci "ties "  "that " nev "er "  "close " "down "
   "\nFrom " "New " "York, "  "to " Ri "o "  "and " "old " Lon "don " "town, "
   "\nBut " "no " mat "ter "  "how " "far " "or " "how " "wide "  "I " "roam, "
   "\nI " "still " "call "  Aus tra "lia " "home. "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nI'm " al "ways " trav' "lin' "  "I " "love " be "ing " "free, "
   "\nAnd " "so " "I "  "keep " leav "ing " "the " "sun " "and " "the " "sea, "
   "\nBut " "my " "heart " "lies " wait "ing "  o "ver "  "the " "foam. "
@@ -340,7 +340,7 @@ wordsMidi = \lyricmode {
   "\nBut " "as " "the " "world " "gets " old "er " "and " cold "er, "
   "\nIt's " "good " "to " "know " "where " "your " jour "ney " "ends. "
 
-  \set stanza = "3."
+  \stanza "3."
   "\nBut " some "day "  "we'll " "all " "be "  to geth "er "  "once " "more. "
   "\nWhen " "all " "of " "the " "ships " "come " "back " "to " "the " "shore. "
   "\nI " re al "ize "  some "thing " "I've " al "ways " "known, "
@@ -687,7 +687,7 @@ pianoLH = \relative {
   c,4 4 4
   f2~8. 16
   e2~8. 16
-  d2\omit\dim ~8. 16 \bar ".|:"
+  d2\omit\dim ~8. 16 \bar ".|:-|"
   f2~8. 16
   e2~8. 16
   d2~8. 16 |

@@ -1,6 +1,6 @@
 % Original from John Lemcke
 
-\version "2.25.15"
+\version "2.27.6"
 
 \include "kjp.ly"
 
@@ -164,7 +164,7 @@ sopranoVerseOne = \lyricmode {
 }
 
 sopVerseTwo = \lyricmode {
-  \set stanza = "Unison -"
+  \stanza "Unison -"
   Core of my heart my coun -- try,
   land of the rain -- bow gold.
   For flood and fire and fa -- mine,
@@ -240,13 +240,13 @@ wordsMidi = \lyricmode {
 }
 
 bassVerseOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   % Lyrics follow here.
 
 }
 
 bassVerseTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   % Lyrics follow here.
 
 }
@@ -401,7 +401,7 @@ bassVerseTwo = \lyricmode {
       <<
         \new Dynamics \with {alignAboveContext = unison} { s4 s2.*23 s2 \dynamicsPiano }
         \new Voice { s4 s2.*23 s2 \section \sectionLabel TUTTI \break \melody }
-        \addlyrics { \set stanza = "2." \VerseTwo }
+        \addlyrics { \stanza "2." \VerseTwo }
         >>
       \new Staff = soprano \with {
         instrumentName = S
@@ -410,7 +410,7 @@ bassVerseTwo = \lyricmode {
       <<
         \new Dynamics \with {alignAboveContext = soprano} \dynamicsPiano
         \new Voice { \soprano \section \break }
-        \addlyrics { \set stanza = "1." \sopranoVerseOne }
+        \addlyrics { \stanza "1." \sopranoVerseOne }
       >>
       \new Staff = alto \with {
         instrumentName = A
@@ -489,7 +489,7 @@ bassVerseTwo = \lyricmode {
       \new Staff
       <<
         \new Voice { \soprano \section \break \melody \bar "|." }
-        \addlyrics { \set stanza = "1." \sopranoVerseOne \set stanza = "2." \VerseTwo}
+        \addlyrics { \stanza "1." \sopranoVerseOne \stanza "2." \VerseTwo}
       >>
       \new Staff
       <<
@@ -555,20 +555,20 @@ bassVerseTwo = \lyricmode {
       <<
         \new Dynamics \with {alignAboveContext = unison} {s4 s2.*23 s2 \dynamicsPiano}
         \new Voice { s4 s2.*23 s2 \section \sectionLabel TUTTI \break \melody \bar "|." }
-        \addlyrics { \set stanza = "2." \VerseTwo }
+        \addlyrics { \stanza "2." \VerseTwo }
       >>
       \new Staff = soprano
       <<
         \new Dynamics \with {alignAboveContext = soprano} \dynamicsPiano
         \new Voice { \soprano \section \break }
-        \addlyrics { \set stanza = "1." \sopranoVerseOne }
+        \addlyrics { \stanza "1." \sopranoVerseOne }
       >>
       \new Staff = alto
       <<
         \magnifyStaff #4/7
         \new Dynamics \with {alignAboveContext = alto} {\teeny \dynamicsPiano}
         \new Voice {\alto \section}
-        \addlyrics { \tiny \set stanza = "1." \VerseOne }
+        \addlyrics { \tiny \stanza "1." \VerseOne }
       >>
       \new Staff = tenor
       <<
@@ -576,7 +576,7 @@ bassVerseTwo = \lyricmode {
         \new Dynamics \with {alignAboveContext = tenor} {\teeny \dynamicsPiano}
         \clef "treble_8"
         \new Voice { \tenor \section }
-        \addlyrics { \tiny \set stanza = "1." \VerseOne }
+        \addlyrics { \tiny \stanza "1." \VerseOne }
       >>
       \new Staff = bass
       <<
@@ -584,7 +584,7 @@ bassVerseTwo = \lyricmode {
         \clef bass
         \new Dynamics \with {alignAboveContext = bass} {\teeny \dynamicsPiano}
         \new Voice {\bass \section}
-        \addlyrics { \tiny \set stanza = "1." \VerseOne }
+        \addlyrics { \tiny \stanza "1." \VerseOne }
       >>
     >>
     \layout {
@@ -635,20 +635,20 @@ bassVerseTwo = \lyricmode {
       <<
         \new Dynamics \with {alignAboveContext = unison} {s4 s2.*23 s2 \dynamicsPiano}
         \new Voice { s4 s2.*23 s2 \section \sectionLabel TUTTI \break \melody \bar "|." }
-        \addlyrics { \set stanza = "2." \VerseTwo }
+        \addlyrics { \stanza "2." \VerseTwo }
       >>
       \new Staff = soprano
       <<
         \magnifyStaff #4/7
         \new Dynamics \with {alignAboveContext = soprano} {\teeny \dynamicsPiano}
         \new Voice { \soprano \section \break }
-        \addlyrics { \tiny \set stanza = "1." \sopranoVerseOne }
+        \addlyrics { \tiny \stanza "1." \sopranoVerseOne }
       >>
       \new Staff = alto
       <<
         \new Dynamics \with {alignAboveContext = alto} \dynamicsPiano
         \new Voice {\alto \section}
-        \addlyrics { \set stanza = "1." \VerseOne }
+        \addlyrics { \stanza "1." \VerseOne }
       >>
       \new Staff = tenor
       <<
@@ -656,7 +656,7 @@ bassVerseTwo = \lyricmode {
         \new Dynamics \with {alignAboveContext = tenor} {\teeny \dynamicsPiano}
         \clef "treble_8"
         \new Voice { \tenor \section }
-        \addlyrics { \tiny \set stanza = "1." \VerseOne }
+        \addlyrics { \tiny \stanza "1." \VerseOne }
       >>
       \new Staff = bass
       <<
@@ -664,7 +664,7 @@ bassVerseTwo = \lyricmode {
         \clef bass
         \new Dynamics \with {alignAboveContext = bass} {\teeny \dynamicsPiano}
         \new Voice {\bass \section}
-        \addlyrics { \tiny \set stanza = "1." \VerseOne }
+        \addlyrics { \tiny \stanza "1." \VerseOne }
       >>
     >>
     \layout {
@@ -715,28 +715,28 @@ bassVerseTwo = \lyricmode {
       <<
         \new Dynamics \with {alignAboveContext = unison} {s4 s2.*23 s2 \dynamicsPiano}
         \new Voice { s4 s2.*23 s2 \section \break \melody \bar "|." }
-        \addlyrics { \set stanza = "2." \VerseTwo }
+        \addlyrics { \stanza "2." \VerseTwo }
       >>
       \new Staff = soprano
       <<
         \magnifyStaff #4/7
         \new Dynamics \with {alignAboveContext = soprano} {\teeny \dynamicsPiano}
         \new Voice { \soprano \section \break }
-        \addlyrics { \tiny \set stanza = "1." \sopranoVerseOne }
+        \addlyrics { \tiny \stanza "1." \sopranoVerseOne }
       >>
       \new Staff = alto
       <<
         \magnifyStaff #4/7
         \new Dynamics \with {alignAboveContext = alto} {\teeny \dynamicsPiano}
         \new Voice {\alto \section}
-        \addlyrics { \tiny \set stanza = "1." \VerseOne }
+        \addlyrics { \tiny \stanza "1." \VerseOne }
       >>
       \new Staff = tenor
       <<
         \new Dynamics \with {alignAboveContext = tenor} \dynamicsPiano
         \clef "treble_8"
         \new Voice { \tenor \section }
-        \addlyrics { \set stanza = "1." \VerseOne }
+        \addlyrics { \stanza "1." \VerseOne }
       >>
       \new Staff = bass
       <<
@@ -744,7 +744,7 @@ bassVerseTwo = \lyricmode {
         \clef bass
         \new Dynamics \with {alignAboveContext = bass} {\teeny \dynamicsPiano}
         \new Voice {\bass \section}
-        \addlyrics { \tiny \set stanza = "1." \VerseOne }
+        \addlyrics { \tiny \stanza "1." \VerseOne }
       >>
     >>
     \layout {
@@ -795,21 +795,21 @@ bassVerseTwo = \lyricmode {
       <<
         \new Dynamics \with {alignAboveContext = unison} {s4 s2.*23 s2 \dynamicsPiano}
         \new Voice { s4 s2.*23 s2 \section \sectionLabel TUTTI \break \melody \bar "|." }
-        \addlyrics { \set stanza = "2." \VerseTwo }
+        \addlyrics { \stanza "2." \VerseTwo }
       >>
       \new Staff = soprano
       <<
         \magnifyStaff #4/7
         \new Dynamics \with {alignAboveContext = soprano} {\teeny \dynamicsPiano}
         \new Voice { \soprano \section \break }
-        \addlyrics { \tiny \set stanza = "1." \sopranoVerseOne }
+        \addlyrics { \tiny \stanza "1." \sopranoVerseOne }
       >>
       \new Staff = alto
       <<
         \magnifyStaff #4/7
         \new Dynamics \with {alignAboveContext = alto} {\teeny \dynamicsPiano}
         \new Voice {\alto \section}
-        \addlyrics { \tiny \set stanza = "1." \VerseOne }
+        \addlyrics { \tiny \stanza "1." \VerseOne }
       >>
       \new Staff = tenor
       <<
@@ -817,14 +817,14 @@ bassVerseTwo = \lyricmode {
         \new Dynamics \with {alignAboveContext = tenor} {\teeny \dynamicsPiano}
         \clef "treble_8"
         \new Voice { \tenor \section }
-        \addlyrics { \tiny \set stanza = "1." \VerseOne }
+        \addlyrics { \tiny \stanza "1." \VerseOne }
       >>
       \new Staff = bass
       <<
         \clef bass
         \new Dynamics \with {alignAboveContext = bass} \dynamicsPiano
         \new Voice {\bass \section}
-        \addlyrics { \set stanza = "1." \VerseOne }
+        \addlyrics { \stanza "1." \VerseOne }
       >>
     >>
     \layout {

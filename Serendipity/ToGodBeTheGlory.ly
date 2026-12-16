@@ -1,4 +1,4 @@
-\version "2.25.9"
+\version "2.27.6"
 
 \header {
   title    = "To God Be the Glory"
@@ -185,7 +185,7 @@ bas = \relative c {
 }
 
 textOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   To God be the glor- y!
   Great things He has done,
   so loved He the world that he gave us His Son
@@ -194,7 +194,7 @@ textOne = \lyricmode {
 }
 
 textTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   O per- fect re- dempt- ion
   the pur- chase of blood!
   To e- very be- liev- er
@@ -217,7 +217,7 @@ chorus = \lyricmode {
 }
 
 textThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Great things He has taught us,
   great things He has done,
   and great our re- joic- ing
@@ -229,7 +229,7 @@ textThree = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "To " "God " "be " "the " glor "y! "
   "\nGreat " "things " "He " "has " "done, "
   "\nso " "loved " "He " "the " "world " "that " "he " "gave " "us " "His " "Son "
@@ -244,7 +244,7 @@ wordsMidi = \lyricmode {
   "\nO " "come " "to " "the " Fa "ther " "through " Je "sus " "the " "Son "
   "\nand " "give " "Him " "the " glo "ry; " "great " "things " "He " "has " "done.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nO " per "fect " re dempt "ion "
   "\nthe " pur "chase " "of " "blood! "
   "\nTo " e "very " be liev "er "
@@ -262,7 +262,7 @@ wordsMidi = \lyricmode {
   "\nO " "come " "to " "the " Fa "ther " "through " Je "sus " "the " "Son "
   "\nand " "give " "Him " "the " glo "ry; " "great " "things " "He " "has " "done.\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nGreat " "things " "He " "has " "taught " "us, "
   "\ngreat " "things " "He " "has " "done, "
   "\nand " "great " "our " re joic "ing "

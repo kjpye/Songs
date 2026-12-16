@@ -1,4 +1,4 @@
-\version "2.22.1"
+\version "2.27.6"
 
 \include "articulate.ly"
 
@@ -160,7 +160,7 @@ chorusMen = \lyricmode {
 verses = 2
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   A -- wake were they on -- ly,
   those shep -- herds so lone -- ly,
   On guard in that si -- lence pro -- found: __
@@ -177,7 +177,7 @@ wordsOne = \lyricmode {
 }
   
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   May light now en -- fold us,
   O Lord, for be -- hold us
   Like shep -- herds, from tu -- mult with -- drawn, __
@@ -193,7 +193,7 @@ wordsTwo = \lyricmode {
 }
   
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   A -- wake were they on -- ly,
   those shep -- herds so lone -- ly,
   On guard in that si -- lence pro -- found: __
@@ -208,7 +208,7 @@ wordsSingle = \lyricmode {
   And heav'n to the earth that they trod.
   Lo, __
 
-  \set stanza = "2."
+  \stanza "2."
   May light now en -- fold us,
   O Lord, for be -- hold us
   Like shep -- herds, from tu -- mult with -- drawn, __
@@ -224,7 +224,7 @@ wordsSingle = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "A" "wake " "were " "they " on "ly, "
   "\nthose " shep "herds " "so " lone "ly, "
   "\nOn " "guard " "in " "that " si "lence " pro "found: " 
@@ -239,7 +239,7 @@ wordsMidi = \lyricmode {
   "\nAnd " "heav'n " "to " "the " "earth " "that " "they " "trod. "
   "\nLo, " 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nMay " "light " "now " e "fold " "us, "
   "\nO " "Lord, " "for " be "hold " "us "
   "\nLike " shep "herds, " "from " tu "mult " with "drawn, " 

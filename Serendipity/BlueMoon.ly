@@ -1,4 +1,4 @@
-\version "2.25.9"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 \include "articulate.ly"
@@ -208,7 +208,7 @@ ChordTrack = \chordmode {
   s1
 }
 
-soprano = \tripletFeel 8 \relative {
+soprano = \relative {
   \global
   R1*3
   r2 r8 bes'8\omit\mf^\markup \italic unis. (g) bes~ % 2b
@@ -271,6 +271,132 @@ soprano = \tripletFeel 8 \relative {
   \bar "|."
 }
 
+sopranoOne = \relative {
+  \global
+  R1*3
+  r2 r8 bes'8\omit\mf^\markup \italic unis. (g) bes~ % 2b
+  bes1
+  r8 aes bes c bes bes aes bes~
+  bes1 % 3a
+  r8 f g aes g g f g~
+  g1
+  r8 ees f g ees ees c ees~ % 3b
+  ees4 r8^\markup \italic "S. div." c'~4.(bes8~
+  bes4. aes8~q) bes8(g) bes~
+  bes1 % 3c
+  r8 aes bes c bes8 8 aes bes~
+  bes4. 8~2
+  r8 f g aes g g f g~ % 4a
+  g4. g8~2
+  r8 ees\omit\p^\markup\italic unis. ees ees ees ees ees ees~
+  ees4. ees8~4. r8 % 4b
+  ees8\omit\cresc( f4 g8~4) r
+  aes2\omit\mp(bes
+  g2.) r4 % 4c
+  c4.(aes8 bes8) r bes8(g~
+  g2) r8 ees ees ees
+  ees8 ees ees ees f4 r8 f % 5a
+  des4 des r8\omit\cresc des des des
+  d8 d d d f4 f8 bes~(
+  bes4. aes8~4) g8\omit\mf(g) % 5b
+  bes1
+  r8 aes bes c bes8 8 aes bes~
+  bes1 % 5c
+  r8 f g aes g g4 f8
+  g4.(~c8--~4 ees4--~
+  ees2.) r4 % 6a
+  r8 ees,\omit\p ees ees \tuplet 3/2 {ees4 ees ees}
+  ees4 r r2
+                                % skip a page
+  r2 r8 ees'\omit\mf ees ees % 7b
+  ees16 c c4. r4 r8 c^\markup\italic unis.
+  d4. bes8 g ees4.
+  r8 f f f bes,4 bes'-> % 7c
+  g8. f16 g aes bes8~2
+  R1
+  r2 r4 r8 des % 8a
+  d8 f, f f f f f f
+  bes4.(c8--~4. d8--~
+  d4. f8--~4) ees8--(d) % 8b
+  ees4( bes g8 ees4.)
+  r8 aes bes c bes8 8 aes bes~
+  bes1 % 8c
+  r8 f g aes g g4 f8
+  g4.(~c8~4 ees--~
+  ees2.) r4 % 9a
+  r8 ees,\omit\p ees ees \tuplet 3/2 {ees4 ees ees}
+  ees4 r bes'8->\omit\mf( g bes c~
+  c4) r8 ees8\omit\f \tuplet 3/2 {4 4 4}
+  g1 % 9b
+  r2 des\omit\fp^\markup\bold\italic "slight rit."
+  c1\omit\fp~
+  c1
+  \bar "|."
+}
+
+sopranoTwo = \relative {
+  \global
+  R1*3
+  r2 r8 bes'8\omit\mf^\markup \italic unis. (g) bes~ % 2b
+  bes1
+  r8 aes bes c bes bes aes bes~
+  bes1 % 3a
+  r8 f g aes g g f g~
+  g1
+  r8 ees f g ees ees c ees~ % 3b
+  ees4 r8^\markup \italic "S. div." aes~4.(g8~
+  g4. f8~q) g8(d) g~
+  g1 % 3c
+  r8 f g aes g g f g~
+  g4. 8~2
+  r8 f g aes g g f g~ % 4a
+  g4. g8~2
+  r8 ees\omit\p^\markup\italic unis. ees ees ees ees ees ees~
+  ees4. ees8~4. r8 % 4b
+  ees8\omit\cresc( f4 g8~4) r
+  ees2\omit\mp(d
+  ees2.) r4 % 4c
+  aes4.(ees8 d8) r d8(ees~
+  ees2) r8 ees ees ees
+  ees8 ees ees ees ees4 r8 des % 5a
+  des4 des r8\omit\cresc des des des
+  d8 d d d f4 f8 bes~(
+  bes4. aes8~4) ees8\omit\mf(d) % 5b
+  g1
+  r8 f g aes g g f g~
+  g1 % 5c
+  r8 f g aes g g4 f8
+  g4.(~g8--~4 aes4--~
+  aes2.) r4 % 6a
+  r8 ees\omit\p ees ees \tuplet 3/2 {ees4 ees ees}
+  ees4 r r2
+                                % skip a page
+  r2 r8 ees'\omit\mf ees ees % 7b
+  ees16 c c4. r4 r8 c^\markup\italic unis.
+  d4. bes8 g ees4.
+  r8 f f f bes,4 bes'-> % 7c
+  g8. f16 g aes bes8~2
+  R1
+  r2 r4 r8 des % 8a
+  d8 f, f f f f f f
+  bes4.(c8--~4. d8--~
+  d4. f8--~4) ees8--(d) % 8b
+  ees4( bes g8 ees4.)
+  r8 f g aes g g f g~
+  g1 % 8c
+  r8 f g aes g g4 f8
+  g4.(~g8~4 aes--~
+  aes2.) r4 % 9a
+  r8 ees\omit\p ees ees \tuplet 3/2 {ees4 ees ees}
+  ees4 r bes'8->\omit\mf( g bes c~
+  c4) r8 aes8\omit\f \tuplet 3/2 {4 4 4}
+  d1 % 9b
+  r2 des\omit\fp^\markup\bold\italic "slight rit."
+  c1\omit\fp~
+  c1
+  \bar "|."
+}
+
 wordsWomen = \lyricmode {
   Blue __ Moon, __
   You saw me stand -- ing a -- lone, __
@@ -316,7 +442,7 @@ wordsWomenMidi = \lyricmode {
   \markup\italic "\nOo " \markup\italic "Oo "
   \markup\italic "Ah " \markup\italic "Ah "
   "\nI " "heard " some bod "y " whis "per, "
-  "\n“Please " a "dore " "me.” "
+  "\n\"Please " a "dore " "me.\" "
   "\nAnd " "when " "I " "looked " "the " "moon " "had " "turned " "to " "gold! " 
   "\nBlue "  "Moon, "
   "\nNow " "I'm " "no " long "er " a "lone, " 
@@ -335,7 +461,7 @@ wordsWomenMidi = \lyricmode {
   "\nBlue " "Moon. " 
 }
 
-alto = \tripletFeel 8 \relative {
+alto = \relative {
   \global
   R1*3
   r2 r8 bes'8\omit\mf(g) bes~ % 2b
@@ -345,8 +471,8 @@ alto = \tripletFeel 8 \relative {
   r8 f g aes g g f g~
   g1
   r8 ees f g ees ees c ees~ % 3b
-  ees4 r8 ees~4. d8~
-  d4. c8~c d(bes) ees~
+  ees4 r8 ees(~4. d8~
+  d4. c8~c) d(bes) ees~
   ees1 % 3c
   r8 c d ees d d c ees~
   ees4. 8~2
@@ -425,7 +551,7 @@ dynamicsWomen = {
   s1
 }
 
-tenor = \tripletFeel 8 \relative {
+tenor = \relative {
   \global
 %  \voiceOne
   R1*3
@@ -540,7 +666,7 @@ wordsMenMidi = \lyricmode {
   "\nAnd " "then " "there " sud den "ly " ap "pear'd " be "fore "  "me "
   "\nthe " on "ly " "one " "my " "arms " "will " ev "er " "hold; " 
   "\nI " "heard " some bod "y " whis "per, "
-  "\n“Please " a "dore " "me.” "
+  "\n\"Please " a "dore " "me.\" "
   "\nAnd " "when " "I " "looked " "the " "moon " "had " "turned " "to " "gold! " 
   "\nBlue "  "Moon, "
   "\nNow " "I'm " "no " long "er " a "lone, " 
@@ -550,7 +676,7 @@ wordsMenMidi = \lyricmode {
   "\nSud" den "ly " ap "peared " be "fore " "me "
   "\nthe " on "ly " "one " "my " "arms " "will " ev "er " "hold. " 
   "\nI " "heard " some bod "y " whis "per, "
-  "\n“Please " a "dore " "me,” "
+  "\n\"Please " a "dore " "me,\" "
   "\nAnd " "when " "I " "looked " "the " "moon " "had " "turned " "to " "gold! " 
   "\nBlue "  "Moon, " 
   "\nNow " "I'm " "no " long "er " a "lone, " 
@@ -561,7 +687,49 @@ wordsMenMidi = \lyricmode {
   "\nBlue " "Moon. " 
 }
 
-bass= \tripletFeel 8 \relative {
+wordsAllMidi = \lyricmode {
+  "Blue "  "Moon, " 
+  "\nYou " "saw " "me " stand "ing " a "lone, " 
+  "\nwith" "out " "a " "dream " "in " "my " "heart, " 
+  "\nwith" "out " "a " "love " "of " "my " "own, " 
+  \set associatedVoice = alto
+  \markup \italic Oo __
+  "\nBlue " \set associatedVoice = tenor "Moon, "
+  "\nBlue " \set associatedVoice = alto "Moon, " 
+  "\n[W] You " "knew " "just " "what " "I " "was " \set associatedVoice = tenor "there "
+  "\n[M] You " "knew " "I " "was " "the " "one " "for " "you, "
+  "\n[A] You " "heard " "me " say "ing " "a " "pray'r "  "for " 
+  "\nSome" "one " "I " real "ly " "could " "care "  "for " 
+  \markup\italic Oo __
+
+  "\n[M] And " "then " "there " sud den "ly " ap "pear'd " be "fore "  "me "
+  "\nthe " on "ly " "one " "my " "arms " "will " ev "er " "hold; " 
+  "\n[A] I " "heard " some bod "y " whis "per, "
+  "\n\"Please " a "dore " "me.\" "
+  "\nAnd " "when " "I " "looked " "the " "moon " "had " "turned " "to " \set associatedVoice = alto "gold! " 
+  "\n[W] Blue " \set associatedVoice = tenor "Moon, "
+  "\n[M] Blue " \set associatedVoice = alto "Moon, "
+  "\n[W] Now " "I'm " "no " long "er " a \set associatedVoice = tenor "lone, " 
+  "\n[M] Now " "I'm " "no " long "er " a "lone, " 
+  "\n[A] With" "out " "a " "dream " "in " "my " "heart, " 
+  "\nWith" "out " "a " "love " "of " "my " \set associatedVoice = alto "own. "
+  "\n[W] And " "then " "there " sud den \set associatedVoice = tenor "ly "
+  "\nSud" den "ly " "[A] ap" "peared " be "fore " "me "
+  "\nthe " on "ly " "one " "my " "arms " "will " ev "er " "hold. " 
+  "\n[M] I " "heard " some bod "y " whis "per, "
+  "\n\"Please " a "dore " "me,\" "
+  "\n[A] And " "when " "I " "looked " "the " "moon " "had " "turned " "to " "gold! " 
+  "\nBlue " \set associatedVoice = alto "Moon, " 
+  "\n[W] Now " "I'm " "no " long "er " a \set associatedVoice = tenor "lone, " 
+  "\n[M] Now " "I'm " "no " long "er " a "lone, " 
+  "\n[A] With" "out " "a " "dream " "in " "my " "heart, " 
+  "\nWith" "out " "a " "love " "of " "my " "own, "
+  \markup\italic Oo __
+  "\na " "love " "of " "my " "own! "
+  "\nBlue " "Moon. " 
+}
+
+bass= \relative {
   \global
 %  \voiceTwo
   R1*3
@@ -655,7 +823,7 @@ dynamicsMen = {
   s1
 }
 
-pianoRH = \tripletFeel 8 \relative {
+pianoRH = \relative {
   \global
   R1*12
   r8 <ees' g bes d>8--\omit\mf~2 q4 % 3c
@@ -740,7 +908,7 @@ dynamicsPiano = {
   s1
 }
 
-pianoLH = \tripletFeel 8 \relative {
+pianoLH = \relative {
   \global
   \oneVoice
   ees,4\omit\mf f g aes8 bes~
@@ -1534,6 +1702,106 @@ pianoLH = \tripletFeel 8 \relative {
 }
 
 \book {
+  \bookOutputSuffix "midi-all"
+  \score {
+%   \articulate
+    <<
+      <<
+      \new DrumStaff \with {
+        instrumentName = #"finger snap"
+        shortInstrumentName = #"fs"
+        \override StaffSymbol.line-count = #1
+        drumStyleTable = #(alist->hash-table mystyle)
+        drumPitchTable = #(alist->hash-table midiDrumPitches)
+      } << \FingerSnapTrack >>
+        \new ChoirStaff <<
+                                % Soprano staves
+          \new Staff = sopranoOne
+          <<
+            \set Staff.midiInstrument = "choir aahs"
+            \new Voice \RehearsalTrack
+            \new Voice \TempoTrack
+            \new Dynamics \dynamicsWomen
+            \new Voice = "soprano1" \tripletFeel 8 \sopranoOne
+          >>
+          \new Staff = sopranoTwo
+          <<
+            \set Staff.midiInstrument = "choir aahs"
+            \new Voice \RehearsalTrack
+            \new Voice \TempoTrack
+            \new Dynamics \dynamicsWomen
+            \new Voice = "soprano2" \tripletFeel 8 \sopranoTwo
+          >>
+                                % Alto staff
+          \new Staff = alto
+          <<
+            \set Staff.midiInstrument = "choir aahs"
+            \new Dynamics \dynamicsWomen
+            \new Voice = "alto" \tripletFeel 8 \alto
+          >>
+                                % Tenor staff
+          \new Staff = tenor
+          <<
+            \set Staff.midiInstrument = "choir aahs"
+            \clef "bass"
+            \new Dynamics \dynamicsMen
+            \new Voice = tenor \tripletFeel 8 \tenor
+          >>
+                                % Bass staff
+          \new Staff = bass
+          <<
+            \set Staff.midiInstrument = "choir aahs"
+            \clef "bass"
+            \new Dynamics \dynamicsMen
+            \new Voice = bass \tripletFeel 8 \bass
+            \addlyrics \wordsAllMidi
+          >>
+        >>
+        <<
+%          \new ChordNames = guitar {
+%            \set chordChanges = ##t
+%            \tripletFeel 8 \ChordTrack
+%          }
+%          \new FretBoards {
+%            \set chordChanges = ##t
+%            \ChordTrack
+%          }
+        >>
+      >>
+      \new Staff = piano <<
+        \set Staff.midiInstrument = "acoustic grand piano"
+        \new Dynamics \dynamicsPiano
+        \new Voice = piano \tripletFeel 8 \pianoRH
+      >>
+      \new Staff = bassguitar <<
+        \set Staff.midiInstrument = "acoustic bass"
+        \clef "bass"
+        \new Voice = "bass guitar" \tripletFeel 8 \pianoLH
+      >>
+      \new DrumStaff \with {
+        \override StaffSymbol.line-count = #1
+        drumStyleTable = #(alist->hash-table mystyle)
+        drumPitchTable = #(alist->hash-table midiDrumPitches)
+      } <<
+        { \voiceOne \tripletFeel 8 \SDTrack }
+        { \voiceTwo \tripletFeel 8 \BSTrack }
+      >>
+    >>
+    \layout { }
+    \midi {
+      \context {
+        \Staff
+        \consists "Dynamic_performer"
+      }
+      \context {
+        \Voice
+        \remove "Dynamic_performer"
+      }
+    }
+  }
+}
+
+\book {
   \bookOutputSuffix "midi-women"
   \score {
 %   \articulate
@@ -1587,19 +1855,17 @@ pianoLH = \tripletFeel 8 \relative {
 %            \ChordTrack
 %          }
         >>
-        \new PianoStaff <<
-          \new Staff = rh <<
-            \new Voice \tripletFeel 8 \pianoRH
-            \new Voice = "emptybass" { s1*59 }
-          >>
-          \new Dynamics \dynamicsPiano
-          \new Staff = lh <<
-            \set Staff.midiInstrument = "acoustic bass"
-            \clef "bass"
-            \new Voice \tripletFeel 8 \pianoLH
-            \new Voice = "emptybass" { s1*59 }
-          >>
-        >>
+    >>
+      \new Staff = piano <<
+        \new Dynamics \dynamicsPiano
+        \new Voice \tripletFeel 8 \pianoRH
+        \new Voice = "emptybass" { s1*59 }
+      >>
+      \new Staff = bassguitar <<
+        \set Staff.midiInstrument = "acoustic bass"
+        \clef "bass"
+        \new Voice \tripletFeel 8 \pianoLH
+                                %        \new Voice = "emptybass" { s1*59 }
       >>
       \new DrumStaff \with {
         \override StaffSymbol.line-count = #1
@@ -1677,19 +1943,17 @@ pianoLH = \tripletFeel 8 \relative {
 %            \ChordTrack
 %          }
         >>
-        \new PianoStaff <<
-          \new Staff = rh <<
-            \new Voice \tripletFeel 8 \pianoRH
-            \new Voice = "emptybass" { s1*59 }
-          >>
-          \new Dynamics \dynamicsPiano
-          \new Staff = lh <<
-            \set Staff.midiInstrument = "acoustic bass"
-            \clef "bass"
-            \new Voice \tripletFeel 8 \pianoLH
-            \new Voice = "emptybass" { s1*59 }
-          >>
-        >>
+    >>
+      \new Staff = piano <<
+        \new Dynamics \dynamicsPiano
+        \new Voice \tripletFeel 8 \pianoRH
+        \new Voice = "emptybass" { s1*59 }
+      >>
+      \new Staff = bassguitar <<
+        \set Staff.midiInstrument = "acoustic bass"
+        \clef "bass"
+        \new Voice \tripletFeel 8 \pianoLH
+                                %        \new Voice = "emptybass" { s1*59 }
       >>
       \new DrumStaff \with {
         \override StaffSymbol.line-count = #1

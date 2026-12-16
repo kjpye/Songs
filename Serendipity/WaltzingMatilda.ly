@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 tempotrack = {
   \key f \major
@@ -335,7 +335,7 @@ SopranoLyrics = \lyricmode {
   You'll come a- waltz- ing Ma- til- da, with me;
   And he sang as he watched and wait- ed till his bil- ly boiled:
   'You'll come a- waltz- ing, Ma- til- da, with me!' % end chorus
-  \set stanza = "2." Down came a jol- ly jol- ly jum- buck
+  \stanza "2." Down came a jol- ly jol- ly jum- buck
   Up jumped the swag- man
   And he sang and stowed that jum- buck in his tuck- er- bag,
   'You'll come with me!'
@@ -343,14 +343,14 @@ SopranoLyrics = \lyricmode {
   You'll come a- waltz- ing Ma- til- da, with me;
   And he sang as he stowed that jum- buck in his tuck- er- bag:
   'You'll come a- waltz- ing, Ma- til- da, with me!' % end chorus
-  \set stanza = "3." Troop- ers! One, two, three,
+  \stanza "3." Troop- ers! One, two, three,
   'You'll come a- waltz- ing, Ma- til- da, with me!'
-  \set stanza = "4." Waltz- ing Ma- til- da,
+  \stanza "4." Waltz- ing Ma- til- da,
   Waltz- ing Ma- til- da,
   You'll come a- waltz- ing a- til- da with me;
   You'll come with me!'
   Ah
-  \set stanza = "7." Waltz- ing Ma- til- da, Waltz- ing Ma- til- da,
+  \stanza "7." Waltz- ing Ma- til- da, Waltz- ing Ma- til- da,
   You'll come a- waltz- ing, a- til- da, with me;
   And his ghost may be heard as you pass by that bil- la- bong:
   'You'll come a- waltz- ing, Ma- til- da, with me!'
@@ -365,7 +365,7 @@ SopranoLyricsMidi = \lyricmode {
   "\nYou'll " "come " a waltz "ing " Ma til "da, " "with " "me; "
   "\nAnd " "he " "sang " "as " "he " "watched " "and " wait "ed " "till " "his " bil "ly " "boiled: "
   "\n'You'll " "come " a waltz "ing, " Ma til "da, " "with " "me!' " % end chorus
-  \set stanza = "2."
+  \stanza "2."
   "\nDown " "came " "a " jol "ly " jol "ly " jum "buck "
   "\nUp " "jumped " "the " swag "man "
   "\nAnd " "he " "sang " "and " "stowed " "that " jum "buck " "in " "his " tuck er "bag, "
@@ -374,16 +374,16 @@ SopranoLyricsMidi = \lyricmode {
   "\nYou'll " "come " a waltz "ing " Ma til "da, " "with " "me; "
   "\nAnd " "he " "sang " "as " "he " "stowed " "that " jum "buck " "in " "his " tuck er "bag: "
   "\n'You'll " "come " a waltz "ing, " Ma til "da, " "with " "me!' " % end chorus
-  \set stanza = "3."
+  \stanza "3."
   "\nTroop" "ers! " "One, " "two, " "three, "
   "\n'You'll " "come " a waltz "ing, " Ma til "da, " "with " "me!' "
-  \set stanza = "4."
+  \stanza "4."
   "\nWaltz" "ing " Ma til "da, "
   "\nWaltz" "ing " Ma til "da, "
   "\nYou'll " "come " a waltz "ing " a til "da " "with " "me; "
   "\nYou'll " "come " "with " "me!' "
   "\nAh "
-  \set stanza = "7."
+  \stanza "7."
   "\nWaltz" "ing " Ma til "da, " Waltz "ing " Ma til "da, "
   "\nYou'll " "come " a waltz "ing, " a til "da, " "with " "me; "
   "\nAnd " "his " "ghost " "may " "be " "heard " "as " "you " "pass " "by " "that " bil la "bong: "
@@ -637,7 +637,7 @@ AltoLyrics = \lyricmode {
   You'll come a- waltz- ing Ma- til- da, with me;
   And he sang as he watched and wait- ed till his bil- ly boiled:
   'You'll come. with me! % end chorus
-  \set stanza = "2." Down came a jum- buck to drink at the bil- la- bong,
+  \stanza "2." Down came a jum- buck to drink at the bil- la- bong,
   Up jumped the swag- man and grabbed him with glee,
   And he sang as he stowed that jum- buck in his tuck- er- bag,
   'You'll come a- waltz- ing, Ma- til- da with me!'
@@ -645,16 +645,16 @@ AltoLyrics = \lyricmode {
   You'll come a- waltz- ing Ma- til- da, with me;
   And he sang as he stowed that jum- buck in his tuck- er- bag:
   'You'll come. with me! % end chorus
-  \set stanza = "3." Troop- ers! One, two, three:
+  \stanza "3." Troop- ers! One, two, three:
   You'll come a- waltz- ing, Ma- til- da, with me!'
-  \set stanza = "4." Waltz- ing Ma- til- da,
+  \stanza "4." Waltz- ing Ma- til- da,
   Waltz- ing Ma- til- da,
   You'll come a- waltz- ing Ma- til- da, with me;
   You'll come Ma- til- da, with me!'
-  \set stanza = "6."And his
+  \stanza "6."And his
   ghost may be heard as you pass by that bil- la- bong:
   Ah
-  \set stanza = "7." Waltz- ing Ma- til- da,
+  \stanza "7." Waltz- ing Ma- til- da,
   Waltz- ing Ma- til- da,
   You'll come a- waltz- ing, Ma- til- da, with me;
   with me!'
@@ -669,7 +669,7 @@ AltoLyricsMidi = \lyricmode {
   "\nYou'll " "come " a waltz "ing " Ma til "da, " "with " "me; "
   "\nAnd " "he " "sang " "as " "he " "watched " "and " wait "ed " "till " "his " bil "ly " "boiled: "
   "\n'You'll " "come. " "with " "me! " % end chorus
-  \set stanza = "2."
+  \stanza "2."
   "\nDown " "came " "a " jum "buck " "to " "drink " "at " "the " bil la "bong, "
   "\nUp " "jumped " "the " swag "man " "and " "grabbed " "him " "with " "glee, "
   "\nAnd " "he " "sang " "as " "he " "stowed " "that " jum "buck " "in " "his " tuck er "bag, "
@@ -678,19 +678,19 @@ AltoLyricsMidi = \lyricmode {
   "\nYou'll " "come " a waltz "ing " Ma til "da, " "with " "me; "
   "\nAnd " "he " "sang " "as " "he " "stowed " "that " jum "buck " "in " "his " tuck er "bag: "
   "\n'You'll " "come. " "with " "me! " % end chorus
-  \set stanza = "3."
+  \stanza "3."
   "\nTroop" "ers! " "One, " "two, " "three: "
   "\nYou'll " "come " a waltz "ing, " Ma til "da, " "with " "me!' "
-  \set stanza = "4."
+  \stanza "4."
   "\nWaltz" "ing " Ma til "da, "
   "\nWaltz" "ing " Ma til "da, "
   "\nYou'll " "come " a waltz "ing " Ma til "da, " "with " "me; "
   "\nYou'll " "come " Ma til "da, " "with " "me!' "
-  \set stanza = "6."
+  \stanza "6."
   "\nAnd " "his "
   "\nghost " "may " "be " "heard " "as " "you " "pass " "by " "that " bil la "bong: "
   "\nAh "
-  \set stanza = "7."
+  \stanza "7."
   "\nWaltz" "ing " Ma til "da, "
   "\nWaltz" "ing " Ma til "da, "
   "\nYou'll " "come " a waltz "ing, " Ma til "da, " "with " "me; "
@@ -943,24 +943,24 @@ TenorLyrics = \lyricmode {
   You'll come, you'll come with me;
   and wait- ed till his bil- ly boiled;
   'You'll come, with me!' % end chorus
-  \set stanza = "2." Down came a jol- ly jol- ly jum- buck
+  \stanza "2." Down came a jol- ly jol- ly jum- buck
   Up with glee sang
   'You'll come with me!'
   Waltz- ing Ma- til- da, Waltz- ing a- til- da, % start chorus
   You'll come, you'll come with me;
   that jum- buck in his tuc- ker bag:
   'You'll come, with me!' % end chorus
-  \set stanza = "3." Up rode the squat- ter, mount- ed on his thor- ough- bred,
+  \stanza "3." Up rode the squat- ter, mount- ed on his thor- ough- bred,
   Up rode the troop- ers, One, two, three:
   'Whose is that jum- buck you've got in your tuck- er- bag?
   You'll come a- waltz- ing, Ma- til- da, with me!'
-  \set stanza = "4." Waltz- ing Ma- til- da,
+  \stanza "4." Waltz- ing Ma- til- da,
   Waltz- ing Ma- til- da,
   You'll come, you'll come with me;
   'Whose is that jum- buck you've got in your tuck- er- bag?
   You'll come a- waltz- ing, Ma- til- da, with me!'
   Ah
-  \set stanza = "7." Waltz- ing Ma- til- da, Waltz- ing Ma- til- da,
+  \stanza "7." Waltz- ing Ma- til- da, Waltz- ing Ma- til- da,
   You'll come, you'll come with me;
   with me!'
 }
@@ -974,7 +974,7 @@ TenorLyricsMidi = \lyricmode {
   "\nYou'll " "come, " "you'll " "come " "with " "me; "
   "\nand " wait "ed " "till " "his " bil "ly " "boiled; "
   "\n'You'll " "come, " "with " "me!' " % end chorus
-  \set stanza = "2."
+  \stanza "2."
   "\nDown " "came " "a " jol "ly " jol "ly " jum "buck "
   "\nUp " "with " "glee " "sang "
   "\n'You'll " "come " "with " "me!' "
@@ -982,19 +982,19 @@ TenorLyricsMidi = \lyricmode {
   "\nYou'll " "come, " "you'll " "come " "with " "me; "
   "\nthat " jum "buck " "in " "his " tuc "ker " "bag: "
   "\n'You'll " "come, " "with " "me!' " % end chorus
-  \set stanza = "3."
+  \stanza "3."
   "\nUp " "rode " "the " squat "ter, " mount "ed " "on " "his " thor ough "bred, "
   "\nUp " "rode " "the " troop "ers, " "One, " "two, " "three: "
   "\n'Whose " "is " "that " jum "buck " "you've " "got " "in " "your " tuck er "bag? "
   "\nYou'll " "come " a waltz "ing, " Ma til "da, " "with " "me!' "
-  \set stanza = "4."
+  \stanza "4."
   "\nWaltz" "ing " Ma til "da, "
   "\nWaltz" "ing " Ma til "da, "
   "\nYou'll " "come, " "you'll " "come " "with " "me; "
   "\n'Whose " "is " "that " jum "buck " "you've " "got " "in " "your " tuck er "bag? "
   "\nYou'll " "come " a waltz "ing, " Ma til "da, " "with " "me!' "
   "\nAh "
-  \set stanza = "7."
+  \stanza "7."
   "\nWaltz" "ing " Ma til "da, " Waltz "ing " Ma til "da, "
   "\nYou'll " "come, " "you'll " "come " "with " "me; "
   "\nwith " "me!' "
@@ -1244,24 +1244,24 @@ BassLyrics = \lyricmode {
   "'You'll" come with "me!'"
   come, come You'll come, you'll come with me; % start chorus
   'You'll come, with me!' % end chorus
-  \set stanza = "2." Down came a jum- buck
+  \stanza "2." Down came a jum- buck
   Up with glee
   'You'll come with me!'
   come, come You'll come, you'll come with me; % start chorus
   'You'll come, with me!' % end chorus
-  \set stanza = "3." Up rode the squat- ter, mount- ed on his thor- ough- bred,
+  \stanza "3." Up rode the squat- ter, mount- ed on his thor- ough- bred,
   Up rode the troop- ers, One, two, three:
   'Whose is that jum- buck
   you've got in your tuck- er- bag?
   You'll come a- waltz- ing, ma- til- da, with me!'
-  \set stanza = "4." Come,
+  \stanza "4." Come,
   come, You'll come, you'll come with me;
   'Whose is that jum- buck you've got in your tuck- er- bag?
   You'll come a- waltz- ing, Ma- til- da, with me!'
-  \set stanza = "5." Up jumped the swag- man and sprang in- to the bil- la- bong,
+  \stanza "5." Up jumped the swag- man and sprang in- to the bil- la- bong,
   'You'll ne- ver take me a- live.' said he.
   'Ne- ver take me a- live! He! He!'
-  \set stanza = "7." Come, come
+  \stanza "7." Come, come
   You'll come, you'll come with me;
   with me!
 }
@@ -1273,28 +1273,28 @@ BassLyricsMidi = \lyricmode {
   "\n'You'll " "come " "with " "me!' "
   "\ncome, " "come " "You'll " "come, " "you'll " "come " "with " "me; " % start chorus
   "\n'You'll " "come, " "with " "me!' " % end chorus
-  \set stanza = "2."
+  \stanza "2."
   "\nDown " "came " "a " jum "buck "
   "\nUp " "with " "glee "
   "\n'You'll " "come " "with " "me!' "
   "\ncome, " "come " "You'll " "come, " "you'll " "come " "with " "me; " % start chorus
   "\n'You'll " "come, " "with " "me!' " % end chorus
-  \set stanza = "3."
+  \stanza "3."
   "\nUp " "rode " "the " squat "ter, " mount "ed " "on " "his " thor ough "bred, "
   "\nUp " "rode " "the " troop "ers, " "One, " "two, " "three: "
   "\n'Whose " "is " "that " jum "buck "
   "\nyou've " "got " "in " "your " tuck er "bag? "
   "\nYou'll " "come " a waltz "ing, " ma til "da, " "with " "me!' "
-  \set stanza = "4."
+  \stanza "4."
   "\nCome, "
   "\ncome, " "You'll " "come, " "you'll " "come " "with " "me; "
   "\n'Whose " "is " "that " jum "buck " "you've " "got " "in " "your " tuck er "bag? "
   "\nYou'll " "come " a waltz "ing, " Ma til "da, " "with " "me!' "
-  \set stanza = "5."
+  \stanza "5."
   "\nUp " "jumped " "the " swag "man " "and " "sprang " in "to " "the " bil la "bong, "
   "\n'You'll " ne "ver " "take " "me " a "live.' " "said " "he. "
   "\n'Ne" "ver " "take " "me " a "live! " "He! " "He!' "
-  \set stanza = "7."
+  \stanza "7."
   "\nCome, " "come "
   "\nYou'll " "come, " "you'll " "come " "with " "me; "
   "\nwith " "me! "

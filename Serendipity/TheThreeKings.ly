@@ -1,4 +1,4 @@
-\version "2.25.31"
+\version "2.27.6"
 
 \include "../kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -94,14 +94,14 @@ solo = \relative {
 }
 
 wordsSolo = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Three kings from Per -- sian lands a -- far
   To Jor -- dan fol -- low the point -- ing star:
   And this the quest of the tra -- vel -- lers three,
   Where the new- born King of the Jews may __ be.
   Full roy -- al gifts they bear for the King;
   Gold, in -- cense, myrrh are their of -- fer -- ing. % 347a
-  \set stanza = "2."
+  \stanza "2."
   The star shines out __ with a stead -- fast ray;
   The kings to Beth -- le -- hem make their way,
   And there in wor -- ship they bend the __ knee,
@@ -118,14 +118,14 @@ wordsSolo = \lyricmode {
 }
 
 wordsSoloMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Three " "kings " "from " Per "sian " "lands " a "far "
   "\nTo " Jor "dan " fol "low " "the " point "ing " "star: "
   "\nAnd " "this " "the " "quest " "of " "the " tra vel "lers " "three, "
   "\nWhere " "the " new "born " "King " "of " "the " "Jews " "may "  "be. "
   "\nFull " roy "al " "gifts " "they " "bear " "for " "the " "King; "
   "\nGold, " in "cense, " "myrrh " "are " "their " of fer "ing. " % 347a
-  \set stanza = "2."
+  \stanza "2."
   "\nThe " "star " "shines " "out "  "with " "a " stead "fast " "ray; "
   "\nThe " "kings " "to " Beth le "hem " "make " "their " "way, "
   "\nAnd " "there " "in " wor "ship " "they " "bend " "the "  "knee, "

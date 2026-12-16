@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 \include "articulate.ly"
@@ -75,98 +75,98 @@ soprano = \relative {
   a2 r4 | b2 a4 | g2 fis4 | e2 g4 | a2 r4 \time 3/2 | b4 d c4. 8 b4 a \time 3/4 |
   g2.~ | g | b2 a4 | g2 fis4 | e2 g4 | a2 r4 | b2 d4 | c2 b4 | % 13a
   a2 b4 | a2 r4 | b2 a4 | g2 fis4 | e2 g4 | a2 r4 \time 3/2 | b4 d c4. 8 b4 a \time 3/4 |
-  g2.~ | g | c2 4 | c2 e4 | d2 e4 | c2 r4 \time 3/2 | c4. 8 b4 a c b \time 3/4 | % 14a
+  g2.~ | g | c2 4 | c2 e4 | d2 e4 | d2 r4 \time 3/2 | c4. 8 b4 a c b \time 3/4 | % 14a
   a2.~ | a | b2 a4 | g2 fis4 | e2 g4 | a2 r4 \time 3/2 | b4 d c4. 8 b4 a \time 3/4 | g2.~ | g |
 }
 
 wordsOne = \lyricmode {
-  \set stanza = \markup\dynamic mf
+  \stanza \markup\dynamic mf
   Now, o now, I needs must part
   Part -- ing though I ab -- sent mourn
-  \set stanza = \markup\dynamic p
+  \stanza \markup\dynamic p
   Ab -- sence can no joy im -- part
   Joy once fled can -- not re -- turn
 
-  \set stanza = \markup\dynamic mf
+  \stanza \markup\dynamic mf
   While I live I needs must love
   Love lives not
-  \set stanza = \markup\italic "dim."
+  \stanza \markup\italic "dim."
   when hope is gone
-  \set stanza = \markup\dynamic p
+  \stanza \markup\dynamic p
   Now at last des -- pair doth prove
   Love di -- vid -- ed lov -- eth none
 }
 
 chorus = \lyricmode {
-  \set stanza = \markup\dynamic f
+  \stanza \markup\dynamic f
   Sad des -- pair doth drive me hence
-  \set stanza = \markup\italic "dim."
+  \stanza \markup\italic "dim."
   This des -- pair un -- kind -- ness sends __
-  \set stanza = "cresc."
+  \stanza "cresc."
   If that part -- ing be of -- fence
-  \set stanza = \markup\dynamic f
+  \stanza \markup\dynamic f
   It is she which then of -- fends __
 }
 
 chorusTenor = \lyricmode {
-  \set stanza = \markup\dynamic f
+  \stanza \markup\dynamic f
   Sad des -- pair doth drive me hence
-  \set stanza = \markup\italic "dim."
+  \stanza \markup\italic "dim."
   This des -- pair, des -- pair un -- kind -- ness sends __
-  \set stanza = "cresc."
+  \stanza "cresc."
   If that part -- ing be of -- fence
-  \set stanza = \markup\dynamic f
+  \stanza \markup\dynamic f
   It is she which then of -- fends __
 }
 
 chorusBass = \lyricmode {
-  \set stanza = \markup\dynamic f
+  \stanza \markup\dynamic f
   Sad des -- pair doth drive me hence, me hence,
-  \set stanza = \markup\italic "dim."
+  \stanza \markup\italic "dim."
   This des -- pair un -- kind -- ness sends __
-  \set stanza = "cresc."
+  \stanza "cresc."
   If that part -- ing be of -- fence
-  \set stanza = \markup\dynamic f
+  \stanza \markup\dynamic f
   It is she which then of -- fends __
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = \markup\dynamic p
+  \stanza \markup\dynamic p
   Dear, when I from thee am gone
   Gone are all my joys at once
-  \set stanza = \markup\dynamic mf
+  \stanza \markup\dynamic mf
   I loved thee and thee a -- lone
   In whose love I joy -- ed once
 
-  \set stanza = \markup\dynamic p
+  \stanza \markup\dynamic p
   And al -- though your sight I leave
   Sight where -- in my joys do lie
-  \set stanza = \markup\italic "cresc."
+  \stanza \markup\italic "cresc."
   Till that death do sense be -- reave
-  \set stanza = \markup\italic mf
+  \stanza \markup\italic mf
   Nev -- er shall af -- fec -- tion die
 }
 
 wordsThree = \lyricmode {
-  \set stanza = \markup\dynamic p
+  \stanza \markup\dynamic p
   Dear, if I do not re -- turn
   Love and I shall die to -- gether;
-  \set stanza = \markup\italic "cresc."
+  \stanza \markup\italic "cresc."
   For my ab -- sence nev -- er mourn
-  \set stanza = \markup\dynamic mf
+  \stanza \markup\dynamic mf
   Whom you might have joy -- ed ever
 
-  \set stanza = \markup\dynamic mf
+  \stanza \markup\dynamic mf
   Part we must though now I die
   Die I do to part with you
-  \set stanza = \markup\italic "cresc."
+  \stanza \markup\italic "cresc."
   Him Des -- pair doth cause to lie
-  \set stanza = \markup\dynamic f
+  \stanza \markup\dynamic f
   Who both lived and di -- eth true
 }
 
 wordsSingleWomen = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Now, o now, I needs must part
   Part -- ing though I ab -- sent mourn
   Ab -- sence can no joy im -- part
@@ -183,7 +183,7 @@ wordsSingleWomen = \lyricmode {
   If that part -- ing be of -- fence
   It is she which then of -- fends __
 
-  \set stanza = "2."
+  \stanza "2."
   Dear, when I from thee am gone
   Gone are all my joys at once
   I loved thee and thee a -- lone
@@ -199,7 +199,7 @@ wordsSingleWomen = \lyricmode {
   If that part -- ing be of -- fence
   It is she which then of -- fends __
 
-  \set stanza = "3."
+  \stanza "3."
   Dear, if I do not re -- turn
   Love and I shall die to -- gether;
   For my ab -- sence nev -- er mourn
@@ -216,7 +216,7 @@ wordsSingleWomen = \lyricmode {
 }
 
 wordsSingleWomenMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Now, " "o " "now, " "I " "needs " "must " "part "
   "\nPart" "ing " "though " "I " ab "sent " "mourn "
   "\nAb" "sence " "can " "no " "joy " im "part "
@@ -233,7 +233,7 @@ wordsSingleWomenMidi = \lyricmode {
   "\nIf " "that " part "ing " "be " of "fence "
   "\nIt " "is " "she " "which " "then " of "fends\n" 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nDear, " "when " "I " "from " "thee " "am " "gone "
   "\nGone " "are " "all " "my " "joys " "at " "once "
   "\nI " "loved " "thee " "and " "thee " a "lone "
@@ -249,7 +249,7 @@ wordsSingleWomenMidi = \lyricmode {
   "\nIf " "that " part "ing " "be " of "fence "
   "\nIt " "is " "she " "which " "then " of "fends\n" 
 
-  \set stanza = "3."
+  \stanza "3."
   "\nDear, " "if " "I " "do " "not " re "turn "
   "\nLove " "and " "I " "shall " "die " to "gether; "
   "\nFor " "my " ab "sence " nev "er " "mourn "
@@ -266,7 +266,7 @@ wordsSingleWomenMidi = \lyricmode {
 }
 
 wordsSingleTenor = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Now, o now, I needs must part
   Part -- ing though I ab -- sent mourn
   Ab -- sence can no joy im -- part
@@ -283,7 +283,7 @@ wordsSingleTenor = \lyricmode {
   If that part -- ing be of -- fence
   It is she which then of -- fends __
 
-  \set stanza = "2."
+  \stanza "2."
   Dear, when I from thee am gone
   Gone are all my joys at once
   I loved thee and thee a -- lone
@@ -299,7 +299,7 @@ wordsSingleTenor = \lyricmode {
   If that part -- ing be of -- fence
   It is she which then of -- fends __
 
-  \set stanza = "3."
+  \stanza "3."
   Dear, if I do not re -- turn
   Love and I shall die to -- gether;
   For my ab -- sence nev -- er mourn
@@ -317,7 +317,7 @@ wordsSingleTenor = \lyricmode {
 }
 
 wordsSingleTenorMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Now, " "o " "now, " "I " "needs " "must " "part "
   "\nPart" "ing " "though " "I " ab "sent " "mourn "
   "\nAb" "sence " "can " "no " "joy " im "part "
@@ -334,7 +334,7 @@ wordsSingleTenorMidi = \lyricmode {
   "\nIf " "that " part "ing " "be " of "fence "
   "\nIt " "is " "she " "which " "then " of "fends\n" 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nDear, " "when " "I " "from " "thee " "am " "gone "
   "\nGone " "are " "all " "my " "joys " "at " "once "
   "\nI " "loved " "thee " "and " "thee " a "lone "
@@ -350,7 +350,7 @@ wordsSingleTenorMidi = \lyricmode {
   "\nIf " "that " part "ing " "be " of "fence "
   "\nIt " "is " "she " "which " "then " of "fends\n" 
 
-  \set stanza = "3."
+  \stanza "3."
   "\nDear, " "if " "I " "do " "not " re "turn "
   "\nLove " "and " "I " "shall " "die " to "gether; "
   "\nFor " "my " ab "sence " nev "er " "mourn "
@@ -368,7 +368,7 @@ wordsSingleTenorMidi = \lyricmode {
 }
 
 wordsSingleBass = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Now, o now, I needs must part
   Part -- ing though I ab -- sent mourn
   Ab -- sence can no joy im -- part
@@ -384,7 +384,7 @@ wordsSingleBass = \lyricmode {
   If that part -- ing be of -- fence
   It is she which then of -- fends __
 
-  \set stanza = "2."
+  \stanza "2."
   Dear, when I from thee am gone
   Gone are all my joys at once
   I loved thee and thee a -- lone
@@ -400,7 +400,7 @@ wordsSingleBass = \lyricmode {
   If that part -- ing be of -- fence
   It is she which then of -- fends __
 
-  \set stanza = "3."
+  \stanza "3."
   Dear, if I do not re -- turn
   Love and I shall die to -- gether;
   For my ab -- sence nev -- er mourn
@@ -418,7 +418,7 @@ wordsSingleBass = \lyricmode {
 }
 
 wordsSingleBassMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Now, " "o " "now, " "I " "needs " "must " "part "
   "\nPart" "ing " "though " "I " ab "sent " "mourn "
   "\nAb" "sence " "can " "no " "joy " im "part "
@@ -434,7 +434,7 @@ wordsSingleBassMidi = \lyricmode {
   "\nIf " "that " part "ing " "be " of "fence "
   "\nIt " "is " "she " "which " "then " of "fends\n" 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nDear, " "when " "I " "from " "thee " "am " "gone "
   "\nGone " "are " "all " "my " "joys " "at " "once "
   "\nI " "loved " "thee " "and " "thee " a "lone "
@@ -450,7 +450,7 @@ wordsSingleBassMidi = \lyricmode {
   "\nIf " "that " part "ing " "be " of "fence "
   "\nIt " "is " "she " "which " "then " of "fends\n" 
 
-  \set stanza = "3."
+  \stanza "3."
   "\nDear, " "if " "I " "do " "not " re "turn "
   "\nLove " "and " "I " "shall " "die " to "gether; "
   "\nFor " "my " ab "sence " nev "er " "mourn "

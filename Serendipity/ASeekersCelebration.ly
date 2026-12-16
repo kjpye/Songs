@@ -1,4 +1,4 @@
-\version "2.22.0"
+\version "2.27.6"
 
 % Update usetags below to indicate which songs you want in this version.
 % Choices are"
@@ -1186,7 +1186,7 @@ wordsBassMidiD = \lyricmode {
 }
 
 wordsEone = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   There's a new world some -- where
   they call the prom -- ised land __
   and I'll be there some -- day
@@ -1210,7 +1210,7 @@ wordsEone = \lyricmode {
 
 wordsEtwo = \lyricmode {
   _ _
-  \set stanza = "2."
+  \stanza "2."
   al -- ways some -- one
   for each of us they say __
   and you'll be my some -- one
@@ -1233,7 +1233,7 @@ wordsMelodySingleD = \lyricmode {
 }
 
 wordsMelodySingleE = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   There's a new world some -- where
   they call the prom -- ised land __
   and I'll be there some -- day
@@ -1242,7 +1242,7 @@ wordsMelodySingleE = \lyricmode {
   no mat -- ter what I do,
   for I know I'll nev -- er find __ an -- oth -- er you. __
 
-  \set stanza = "2."
+  \stanza "2."
   There is al -- ways some -- one
   for each of us they say __
   and you'll be my some -- one
@@ -1271,7 +1271,7 @@ wordsMelodySingle = {
 }
 
 wordsMidiE = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "There's " "a " "new " "world " some "where "
   "\nthey " "call " "the " prom "ised " "land " 
   "\nand " "I'll " "be " "there " some "day "
@@ -1280,7 +1280,7 @@ wordsMidiE = \lyricmode {
   "\nno " mat "ter " "what " "I " "do, "
   "\nfor " "I " "know " "I'll " nev "er " "find "  an oth "er " "you. " 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nThere " "is " al "ways " some "one "
   "\nfor " "each " "of " "us " "they " "say " 
   "\nand " "you'll " "be " "my " some "one "
@@ -1479,7 +1479,7 @@ wordsSopSepD = \lyricmode {
 }
 
 wordsSepE = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   There's a new world some -- where
   they call the prom -- ised land __
   and I'll be there some -- day
@@ -1488,7 +1488,7 @@ wordsSepE = \lyricmode {
   no mat -- ter what I do,
   for I know I'll nev -- er find __ an -- oth -- er you. __
 
-  \set stanza = "2."
+  \stanza "2."
   There is al -- ways some -- one
   for each of us they say __
   and you'll be my some -- one

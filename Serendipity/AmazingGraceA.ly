@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 \include "articulate.ly"
 
@@ -92,7 +92,7 @@ chorusMen = \lyricmode {
 verses = 5
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   A -- maz -- ing grace "(how" sweet the sound)
   that saved a wretch like me!
   I once was lost, but now am found,
@@ -100,7 +100,7 @@ wordsOne = \lyricmode {
 }
   
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   As grace first taught my heart to fear
   so grace my fears re -- lieved;
   how prec -- ious did that grace ap -- pear
@@ -108,7 +108,7 @@ wordsTwo = \lyricmode {
 }
   
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Through ma -- ny dan -- gers, toils and snares
   I have al -- rea -- dy come:
   God's grace has brought me safe thus far,
@@ -116,7 +116,7 @@ wordsThree = \lyricmode {
 }
   
 wordsFour = \lyricmode {
-  \set stanza = "4."
+  \stanza "4."
   The Lord has pro -- mised good to me,
   his word my hopre se -- cures;
   he will my shield and por -- tion be
@@ -124,7 +124,7 @@ wordsFour = \lyricmode {
 }
   
 wordsFive = \lyricmode {
-  \set stanza = "5."
+  \stanza "5."
   When we've been there ten thou -- sand years,
   Bright shin -- ing as the sun,
   We've no less days to sing God's praise,

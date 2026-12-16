@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -567,7 +567,7 @@ dynamicsBass = {
 }
 
 wordsSopA = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   My bon -- ny lass she smi -- leth when she my heart be -- guil -- eth
   fa la la la la la la la la la la la la,
   fa la la la la la la, la.
@@ -581,7 +581,7 @@ wordsSopA = \lyricmode {
 }
 
 wordsSopB = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   When she her sweet eye turn -- eth, O how my heart it burn -- eth
 %  fa la la la la la la la la la la la la,
 %  fa la la la la la la, la.
@@ -602,7 +602,7 @@ wordsSopB = \lyricmode {
 
 
 wordsSopSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   \repeat volta 2 {
     My bon -- ny lass she smi -- leth when she my heart be -- guil -- eth
     fa la la la la la la la la la la la la,
@@ -618,7 +618,7 @@ wordsSopSingle = \lyricmode {
     \alternative { { la. } { la. } }
   }
 
-  \set stanza = "2."
+  \stanza "2."
   \repeat volta 2 {
     When she her sweet eye turn -- eth, O how my heart it burn -- eth
     fa la la la la la la la la la la la la,
@@ -636,7 +636,7 @@ wordsSopSingle = \lyricmode {
 }
 
 wordsSopMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   \repeat volta 2 {
     "My " bon "ny " "lass " "she " smi "leth " "when " "she " "my " "heart " be guil "eth "
     "\nfa " "la " "la " "la " "la " "la " "la " "la " "la " "la " "la " "la " "la, "
@@ -652,7 +652,7 @@ wordsSopMidi = \lyricmode {
     \alternative { { "la.\n" } { "la.n" } }
   }
 
-  \set stanza = "2."
+  \stanza "2."
   \repeat volta 2 {
     "\nWhen " "she " "her " "sweet " "eye " turn "eth, " "O " "how " "my " "heart " "it " burn "eth "
     "\nfa " "la " "la " "la " "la " "la " "la " "la " "la " "la " "la " "la " "la, "
@@ -671,7 +671,7 @@ wordsSopMidi = \lyricmode {
 
 
 wordsAltoA = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   My bon -- ny lass she smi -- leth when she my heart be -- guil -- eth
   Fa la la la la la la la fa.
   fa la la la la la la la la.
@@ -684,7 +684,7 @@ wordsAltoA = \lyricmode {
 }
 
 wordsAltoB = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   When she her sweet eye turn -- eth, O how my heart it burn -- eth
 %  Fa la la la la la la la fa.
 %  fa la la la la la la la la.
@@ -702,7 +702,7 @@ wordsAltoB = \lyricmode {
 }
 
 wordsAltoSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   \repeat volta 2 {
     My bon -- ny lass she smi -- leth when she my heart be -- guil -- eth
     Fa la la la la la la la fa.
@@ -717,7 +717,7 @@ wordsAltoSingle = \lyricmode {
     \alternative { { la. } { la. } }
   }
   
-  \set stanza = "2."
+  \stanza "2."
   \repeat volta 2 {
     When she her sweet eye turn -- eth, O how my heart it burn -- eth
     Fa la la la la la la la fa.
@@ -734,7 +734,7 @@ wordsAltoSingle = \lyricmode {
 }
 
 wordsAltoMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   \repeat volta 2 {
     "My " bon "ny " "lass " "she " smi "leth " "when " "she " "my " "heart " be guil "eth "
     "\nFa " "la " "la " "la " "la " "la " "la " "la " "fa. "
@@ -749,7 +749,7 @@ wordsAltoMidi = \lyricmode {
     \alternative { { "la.\n" } { "la.n" } }
   }
   
-  \set stanza = "2."
+  \stanza "2."
   \repeat volta 2 {
     "\nWhen " "she " "her " "sweet " "eye " turn "eth, " "O " "how " "my " "heart " "it " burn "eth "
     "\nFa " "la " "la " "la " "la " "la " "la " "la " "fa. "
@@ -766,7 +766,7 @@ wordsAltoMidi = \lyricmode {
 }
 
 wordsTenorOneA = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   My bon -- ny lass she smi -- leth when she my heart be -- guil -- eth
   Fa la la la la la la la la la la,
   fa la la la la, fa la la la la la la.
@@ -779,7 +779,7 @@ wordsTenorOneA = \lyricmode {
 }
 
 wordsTenorOneB = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   When she her sweet eye turn -- eth, O how my heart it burn -- eth
 %  Fa la la la la la la la la la la,
 %  fa la la la la, fa la la la la la la.
@@ -797,7 +797,7 @@ wordsTenorOneB = \lyricmode {
 }
 
 wordsTenorOneSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   \repeat volta 2 {
     My bon -- ny lass she smi -- leth when she my heart be -- guil -- eth
     Fa la la la la la la la la la la,
@@ -812,7 +812,7 @@ wordsTenorOneSingle = \lyricmode {
     \alternative { { la, } { la. } }
   }
 
-  \set stanza = "2."
+  \stanza "2."
   \repeat volta 2 {
     When she her sweet eye turn -- eth, O how my heart it burn -- eth
     Fa la la la la la la la la la la,
@@ -829,7 +829,7 @@ wordsTenorOneSingle = \lyricmode {
 }
 
 wordsTenorOneMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   \repeat volta 2 {
     "My " bon "ny " "lass " "she " smi "leth " "when " "she " "my " "heart " be guil "eth "
     "\nFa " "la " "la " "la " "la " "la " "la " "la " "la " "la " "la, "
@@ -844,7 +844,7 @@ wordsTenorOneMidi = \lyricmode {
     \alternative { { "la,\n" } { "la.\n" } }
   }
 
-  \set stanza = "2."
+  \stanza "2."
   \repeat volta 2 {
     "\nWhen " "she " "her " "sweet " "eye " turn "eth, " "O " "how " "my " "heart " "it " burn "eth "
     "\nFa " "la " "la " "la " "la " "la " "la " "la " "la " "la " "la, "
@@ -861,7 +861,7 @@ wordsTenorOneMidi = \lyricmode {
 }
 
 wordsTenorTwoA = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   My bon -- ny lass she smi -- leth when she my heart be -- guil -- eth
   Fa la la la la la,
   fa la la la la la la la,
@@ -875,7 +875,7 @@ wordsTenorTwoA = \lyricmode {
 }
 
 wordsTenorTwoB = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   When she her sweet eye turn -- eth, O how my heart it burn -- eth
 %  Fa la la la la la,
 %  fa la la la la la la la,
@@ -895,7 +895,7 @@ wordsTenorTwoB = \lyricmode {
 }
 
 wordsTenorTwoSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   \repeat volta 2 {
     My bon -- ny lass she smi -- leth when she my heart be -- guil -- eth
     Fa la la la la la,
@@ -911,7 +911,7 @@ wordsTenorTwoSingle = \lyricmode {
     \alternative { { la. } { la. } }
   }
 
-  \set stanza = "2."
+  \stanza "2."
   \repeat volta 2 {
     When she her sweet eye turn -- eth, O how my heart it burn -- eth
     Fa la la la la la,
@@ -929,7 +929,7 @@ wordsTenorTwoSingle = \lyricmode {
 }
 
 wordsTenorTwoMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   \repeat volta 2 {
     "My " bon "ny " "lass " "she " smi "leth " "when " "she " "my " "heart " be guil "eth "
     "\nFa " "la " "la " "la " "la " "la, "
@@ -945,7 +945,7 @@ wordsTenorTwoMidi = \lyricmode {
     \alternative { { "la.\n" } { "la.\n" } }
   }
 
-  \set stanza = "2."
+  \stanza "2."
   \repeat volta 2 {
     "\nWhen " "she " "her " "sweet " "eye " turn "eth, " "O " "how " "my " "heart " "it " burn "eth "
     "\nFa " "la " "la " "la " "la " "la, "
@@ -963,7 +963,7 @@ wordsTenorTwoMidi = \lyricmode {
 }
 
 wordsBassA = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   My bon -- ny lass she smi -- leth when she my heart be -- guil -- eth
   Fa la la la la la la la la la la,
   fa la la la la,
@@ -975,7 +975,7 @@ wordsBassA = \lyricmode {
 }
 
 wordsBassB = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   When she her sweet eye turn -- eth, O how my heart it burn -- eth
 %  Fa la la la la la la la la la la,
 %  fa la la la la,
@@ -992,7 +992,7 @@ wordsBassB = \lyricmode {
 }
 
 wordsBassSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   \repeat volta 2 {
     My bon -- ny lass she smi -- leth when she my heart be -- guil -- eth
     Fa la la la la la la la la la la,
@@ -1008,7 +1008,7 @@ wordsBassSingle = \lyricmode {
     \alternative { { la. } { la. } }
   }
 
-  \set stanza = "2."
+  \stanza "2."
   \repeat volta 2 {
     When she her sweet eye turn -- eth, O how my heart it burn -- eth
     Fa la la la la la la la la la la,
@@ -1026,7 +1026,7 @@ wordsBassSingle = \lyricmode {
 }
 
 wordsBassMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   \repeat volta 2 {
     "My " bon "ny " "lass " "she " smi "leth " "when " "she " "my " "heart " be guil "eth "
     "\nFa " "la " "la " "la " "la " "la " "la " "la " "la " "la " "la, "
@@ -1042,7 +1042,7 @@ wordsBassMidi = \lyricmode {
     \alternative { { "la.\n" } { "la.\n" } }
   }
 
-  \set stanza = "2."
+  \stanza "2."
   \repeat volta 2 {
     "\nWhen " "she " "her " "sweet " "eye " turn "eth, " "O " "how " "my " "heart " "it " burn "eth "
     "\nFa " "la " "la " "la " "la " "la " "la " "la " "la " "la " "la, "

@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 \include "articulate.ly"
 
@@ -92,7 +92,7 @@ chorusMen = \lyricmode {
 verses = 5
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   The Lord's my shep -- herd, I'll not want.
   He makes me down to lie
   in pas -- tures green, he lead -- eth me
@@ -100,7 +100,7 @@ wordsOne = \lyricmode {
 }
   
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   My soul he doth re -- store a -- gain;
   And me to walk doth make
   with -- in the paths of right -- eous -- ness,
@@ -108,7 +108,7 @@ wordsTwo = \lyricmode {
 }
   
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Yea, though I walk in dath's dark vale,
   yet will I fear no ill:
   for thou art with me; and thy rod
@@ -116,7 +116,7 @@ wordsThree = \lyricmode {
 }
   
 wordsFour = \lyricmode {
-  \set stanza = "4."
+  \stanza "4."
   My ta -- ble though hast fur -- nish -- ed
   in pres -- ence of my foes;
   my head thou dost with oil a -- noint,
@@ -124,7 +124,7 @@ wordsFour = \lyricmode {
 }
   
 wordsFive = \lyricmode {
-  \set stanza = "5."
+  \stanza "5."
   Good -- nes and mer -- cy all my life
   shall sure -- ly fol -- low me:
   and in God's house for ev -- er -- more
@@ -132,31 +132,31 @@ wordsFive = \lyricmode {
 }
   
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "The " "Lord's " "my " shep "herd, " "I'll " "not " "want. "
   "\nHe " "makes " "me " "down " "to " "lie "
   "\nin " pas "tures " "green, " "he " lead "eth " "me "
   "\nthe " qui "et " wa "ters " "by.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\n[2] My " "soul " "he " "doth " re "store " a "gain; "
   "\nAnd " "me " "to " "walk " "doth " "make "
   "\nwith" "in " "the " "paths " "of " right eous "ness, "
   "\nev'n " "for " "his " "own " "name's " "sake.\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\n[3] Yea, " "though " "I " "walk " "in " "dath's " "dark " "vale, "
   "\nyet " "will " "I " "fear " "no " "ill: "
   "\nfor " "thou " "art " "with " "me; " "and " "thy " "rod "
   "\nand " "staff " "me " com "fort " "still.\n"
 
-  \set stanza = "4."
+  \stanza "4."
   "\n[4] My " ta "ble " "though " "hast " fur nish "ed "
   "\nin " pres "ence " "of " "my " "foes; "
   "\nmy " "head " "thou " "dost " "with " "oil " a "noint, "
   "\nand " "my " "cup " o ver "flows.\n"
 
-  \set stanza = "5."
+  \stanza "5."
   "\n[5] Good" "nes " "and " mer "cy " "all " "my " "life "
   "\nshall " sure "ly " fol "low " "me: "
   "\nand " "in " "God's " "house " "for " ev er "more "

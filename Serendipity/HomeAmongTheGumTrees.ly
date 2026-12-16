@@ -1,4 +1,4 @@
-\version "2.25.28"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -135,7 +135,7 @@ nom  = {   \set ignoreMelismata = ##t }
 yesm = { \unset ignoreMelismata       }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   I’ve been a -- round the world a doz -- en times, __ or may -- be more,
   I’ve seen the sights and had de -- lights on ev -- ’ry for -- eign shore, __
   But when my friends all ask of me the place that I a -- dore, __
@@ -147,7 +147,7 @@ wordsOne = \lyricmode {
   Ve -- ran -- dah out the front
   and an old rock -- ing chair. __
 
-  \set stanza = "2."
+  \stanza "2."
   I’ll be
 }
 
@@ -162,7 +162,7 @@ wordsTwo = \lyricmode {
   And watch the wom -- bats play.
   \repeat unfold 43 \skip 1
 
-  \set stanza = "3."
+  \stanza "3."
   Some _
 }
 
@@ -188,7 +188,7 @@ wordsFour = \lyricmode {
 }
 
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   I’ve been a -- round the world a doz -- en times, __ or may -- be more,
   I’ve seen the sights and had de -- lights on ev -- ’ry for -- eign shore, __
   But when my friends all ask of me the place that I a -- dore, __
@@ -200,7 +200,7 @@ wordsSingle = \lyricmode {
   Ve -- ran -- dah out the front
   and an old rock -- ing chair. __
 
-  \set stanza = "2."
+  \stanza "2."
   I’ll be stand -- ing in the kit -- chen _ _
   Cook -- ing up a roast,
   With Veg -- e -- mite on toast,
@@ -215,7 +215,7 @@ wordsSingle = \lyricmode {
   Ve -- ran -- dah out the front
   and an old rock -- ing chair. __
 
-  \set stanza = "3."
+  \stanza "3."
   Some peo -- ple like their hous -- es built
   With fen -- ces all a -- round,
   _ Oth -- ers live in man -- sions,
@@ -230,7 +230,7 @@ wordsSingle = \lyricmode {
   Ve -- ran -- dah out the front
   and an old rock -- ing chair. __
 
-  \set stanza = "4."
+  \stanza "4."
   There’s a Safe -- way on the cor -- ner,
   And a Wool -- worths down the street,
   And a New World’s just been o -- pened
@@ -247,7 +247,7 @@ wordsSingle = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "I’ve " "been " a "round " "the " "world " "a " doz "en " "times, "  "or " may "be " "more, "
   "\nI’ve " "seen " "the " "sights " "and " "had " de "lights " "on " ev "’ry " for "eign " "shore, " 
   "\nBut " "when " "my " "friends " "all " "ask " "of " "me " "the " "place " "that " "I " a "dore, " 
@@ -259,7 +259,7 @@ wordsMidi = \lyricmode {
   "\nVe" ran "dah " "out " "the " "front "
   "\nand " "an " "old " rock "ing " "chair.\n" 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nI’ll " "be " stand "ing " "in " "the " kit "chen " "" ""
   "\nCook" "ing " "up " "a " "roast, "
   "\nWith " Veg e "mite " "on " "toast, "
@@ -274,7 +274,7 @@ wordsMidi = \lyricmode {
   "\nVe" ran "dah " "out " "the " "front "
   "\nand " "an " "old " rock "ing " "chair.\n" 
 
-  \set stanza = "3."
+  \stanza "3."
   "\nSome " peo "ple " "like " "their " hous "es " "built "
   "\nWith " fen "ces " "all " a "round, "
   "" "\nOth" "ers " "live " "in " man "sions, "
@@ -289,7 +289,7 @@ wordsMidi = \lyricmode {
   "\nVe" ran "dah " "out " "the " "front "
   "\nand " "an " "old " rock "ing " "chair.\n" 
 
-  \set stanza = "4."
+  \stanza "4."
   "\nThere’s " "a " Safe "way " "on " "the " cor "ner, "
   "\nAnd " "a " Wool "worths " "down " "the " "street, "
   "\nAnd " "a " "New " "World’s " "just " "been " o "pened "

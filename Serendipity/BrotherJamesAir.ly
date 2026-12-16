@@ -1,4 +1,4 @@
-\version "2.25.13"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -131,7 +131,7 @@ soprano = \relative {
 }
 
 wordsSop = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   The Lord's my Shep -- herd,
   I'll not want,
   He makes me down to lie
@@ -142,7 +142,7 @@ wordsSop = \lyricmode {
   He lead -- eth me,
   The qui -- et wa -- ters by.
 
-  \set stanza = "2."
+  \stanza "2."
   My soul He doth re -- store a -- gain
   And me to walk doth make
   With -- in the paths of Bless -- ed -- ness,
@@ -150,7 +150,7 @@ wordsSop = \lyricmode {
   With -- in the paths of Bless -- ed -- ness,
   E'en for His own Name's sake.
 
-  \set stanza = "3."
+  \stanza "3."
   Yea, __ though I pass thro' shad -- owed vale, __
   Yet __ will I fear no ill;
   For Thou art with me,
@@ -158,7 +158,7 @@ wordsSop = \lyricmode {
   Thy rod and Staff me com -- fort __ still. __
   me com -- fort __ still. __
 
-  \set stanza = "4."
+  \stanza "4."
   My ta -- ble Thou has fur -- nish -- ed
   In pre -- sence of my foes;
   My head with oil Thou dost a -- noint,
@@ -166,7 +166,7 @@ wordsSop = \lyricmode {
   My head with oil Thou dost a -- noint,
   And my cup o -- ver -- flows.
 
-  \set stanza = "5."
+  \stanza "5."
   Good -- ness and mer -- cy all my days
   Will sure -- ly fol -- low me,
   And in my Fa -- ther's heart al -- way
@@ -176,7 +176,7 @@ wordsSop = \lyricmode {
 }
 
 wordsSopMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "The " "Lord's " "my " Shep "herd, "
   "\nI'll " "not " "want, "
   "\nHe " "makes " "me " "down " "to " "lie "
@@ -187,7 +187,7 @@ wordsSopMidi = \lyricmode {
   "\nHe " lead "eth " "me, "
   "\nThe " qui "et " wa "ters " "by. "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nMy " "soul " "He " "doth " re "store " a "gain "
   "\nAnd " "me " "to " "walk " "doth " "make "
   "\nWith" "in " "the " "paths " "of " Bless ed "ness, "
@@ -195,7 +195,7 @@ wordsSopMidi = \lyricmode {
   "\nWith" "in " "the " "paths " "of " Bless ed "ness, "
   "\nE'en " "for " "His " "own " "Name's " "sake. "
 
-  \set stanza = "3."
+  \stanza "3."
   "\nYea, "  "though " "I " "pass " "thro' " shad "owed " "vale, " 
   "\nYet "  "will " "I " "fear " "no " "ill; "
   "\nFor " "Thou " "art " "with " "me, "
@@ -203,7 +203,7 @@ wordsSopMidi = \lyricmode {
   "\nThy " "rod " "and " "Staff " "me " com "fort "  "still. " 
   "\nme " com "fort "  "still. " 
 
-  \set stanza = "4."
+  \stanza "4."
   "\nMy " ta "ble " "Thou " "has " fur nish "ed "
   "\nIn " pre "sence " "of " "my " "foes; "
   "\nMy " "head " "with " "oil " "Thou " "dost " a "noint, "
@@ -211,7 +211,7 @@ wordsSopMidi = \lyricmode {
   "\nMy " "head " "with " "oil " "Thou " "dost " a "noint, "
   "\nAnd " "my " "cup " o ver "flows. "
 
-  \set stanza = "5."
+  \stanza "5."
   "\nGood" "ness " "and " mer "cy " "all " "my " "days "
   "\nWill " sure "ly " fol "low " "me, "
   "\nAnd " "in " "my " Fa "ther's " "heart " al "way "
@@ -221,7 +221,7 @@ wordsSopMidi = \lyricmode {
 }
 
 wordsOneSop = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   The Lord's my Shep -- herd,
   I'll not want,
   He makes me down to lie
@@ -232,7 +232,7 @@ wordsOneSop = \lyricmode {
   He lead -- eth me,
   The qui -- et wa -- ters by.
 
-  \set stanza = "3."
+  \stanza "3."
   Yea, __ though I pass thro' shad -- owed vale, __
   Yet __ will I fear no ill;
   For Thou art with me,
@@ -240,7 +240,7 @@ wordsOneSop = \lyricmode {
   Thy rod and Staff me com -- fort __ still. __
   me com -- fort __ still. __
 
-  \set stanza = "4."
+  \stanza "4."
   My ta -- ble Thou has fur -- nish -- ed
   In pre -- sence of my foes;
   My head with oil Thou dost a -- noint,
@@ -248,7 +248,7 @@ wordsOneSop = \lyricmode {
   My head with oil Thou dost a -- noint,
   And my cup o -- ver -- flows.
 
-  \set stanza = "5."
+  \stanza "5."
   Good -- ness and mer -- cy all my days
   Will sure -- ly fol -- low me,
   And in my Fa -- ther's heart al -- way
@@ -258,7 +258,7 @@ wordsOneSop = \lyricmode {
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   My soul He doth re -- store a -- gain
   And me to walk doth make
   With -- in the paths of Bless -- ed -- ness,
@@ -326,7 +326,7 @@ alto = \relative {
 }
 
 wordsAlto = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   The Lord's my Shep -- herd,
   I'll not want,
   He makes me down to lie
@@ -337,7 +337,7 @@ wordsAlto = \lyricmode {
   He lead -- eth me,
   The qui -- et wa -- ters by.
 
-  \set stanza = "2."
+  \stanza "2."
   My soul He doth re -- store a -- gain
   And me to walk doth make
   With -- in the paths of Bless -- ed -- ness,
@@ -345,7 +345,7 @@ wordsAlto = \lyricmode {
   With -- in the paths of Bless -- ed -- ness,
   E'en for His own Name's sake.
 
-  \set stanza = "3."
+  \stanza "3."
   Yea, __ though I pass thro' shad -- owed vale, __
   Yet __ will I fear no ill;
   For Thou art with me,
@@ -353,12 +353,12 @@ wordsAlto = \lyricmode {
   Thy rod and Staff me com -- fort __ still. __
   me com -- fort __ still.
 
-  \set stanza = "4."
+  \stanza "4."
   Ah Ah
   My head with oil Thou dost a -- noint,
   And my cup o -- ver -- flows.
 
-  \set stanza = "5."
+  \stanza "5."
   Good -- ness and mer -- cy all my days
   Will sure -- ly fol -- low me,
   And in my Fa -- ther's heart al -- way
@@ -368,7 +368,7 @@ wordsAlto = \lyricmode {
 }
 
 wordsAltoMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "The " "Lord's " "my " Shep "herd, "
   "\nI'll " "not " "want, "
   "\nHe " "makes " "me " "down " "to " "lie "
@@ -379,7 +379,7 @@ wordsAltoMidi = \lyricmode {
   "\nHe " lead "eth " "me, "
   "\nThe " qui "et " wa "ters " "by. "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nMy " "soul " "He " "doth " re "store " a "gain "
   "\nAnd " "me " "to " "walk " "doth " "make "
   "\nWith" "in " "the " "paths " "of " Bless ed "ness, "
@@ -387,7 +387,7 @@ wordsAltoMidi = \lyricmode {
   "\nWith" "in " "the " "paths " "of " Bless ed "ness, "
   "\nE'en " "for " "His " "own " "Name's " "sake. "
 
-  \set stanza = "3."
+  \stanza "3."
   "\nYea, "  "though " "I " "pass " "thro' " shad "owed " "vale, " 
   "\nYet "  "will " "I " "fear " "no " "ill; "
   "\nFor " "Thou " "art " "with " "me, "
@@ -395,12 +395,12 @@ wordsAltoMidi = \lyricmode {
   "\nThy " "rod " "and " "Staff " "me " com "fort "  "still. " 
   "\nme " com "fort "  "still. "
 
-  \set stanza = "4."
+  \stanza "4."
   "\nAh " "Ah "
   "\nMy " "head " "with " "oil " "Thou " "dost " a "noint, "
   "\nAnd " "my " "cup " o ver "flows. "
 
-  \set stanza = "5."
+  \stanza "5."
   "\nGood" "ness " "and " mer "cy " "all " "my " "days "
   "\nWill " sure "ly " fol "low " "me, "
   "\nAnd " "in " "my " Fa "ther's " "heart " al "way "
@@ -410,7 +410,7 @@ wordsAltoMidi = \lyricmode {
 }
 
 wordsOneAlto = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   The Lord's my Shep -- herd,
   I'll not want,
   He makes me down to lie
@@ -421,7 +421,7 @@ wordsOneAlto = \lyricmode {
   He lead -- eth me,
   The qui -- et wa -- ters by.
 
-  \set stanza = "3."
+  \stanza "3."
   Yea, __ though I pass thro' shad -- owed vale, __
   Yet __ will I fear no ill;
   For Thou art with me,
@@ -429,12 +429,12 @@ wordsOneAlto = \lyricmode {
   Thy rod and Staff me com -- fort __ still. __
   me com -- fort __ still.
 
-  \set stanza = "4."
+  \stanza "4."
   Ah Ah
   My head with oil Thou dost a -- noint,
   And my cup o -- ver -- flows.
 
-  \set stanza = "5."
+  \stanza "5."
   Good -- ness and mer -- cy all my days
   Will sure -- ly fol -- low me,
   And in my Fa -- ther's heart al -- way
@@ -500,7 +500,7 @@ tenor = \relative {
 }
 
 wordsTenor = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   The Lord's my Shep -- herd,
   I'll not want,
   He makes me down to lie
@@ -511,7 +511,7 @@ wordsTenor = \lyricmode {
   He lead -- eth me,
   The qui -- et wa -- ters by.
 
-  \set stanza = "2."
+  \stanza "2."
   My soul He doth re -- store a -- gain
   And me to walk doth make
   With -- in the paths of Bless -- ed -- ness,
@@ -519,19 +519,19 @@ wordsTenor = \lyricmode {
   With -- in the paths of Bless -- ed -- ness,
   E'en for His own Name's sake.
 
-  \set stanza = "3."
+  \stanza "3."
   Yea, __ though I pass thro' shad -- owed vale, __
   Yet __ will I fear no ill;
   For Thou art with me,
   And Thy rod and Staff me com -- fort __ still. __
   Thy rod and Staff me com -- fort __ still.
 
-  \set stanza = "4."
+  \stanza "4."
   Ah Ah Ah Ah
   My head with oil Thou dost a -- noint,
   And my cup o -- ver -- flows.
 
-  \set stanza = "5."
+  \stanza "5."
   Good -- ness and mer -- cy all my days
   Will sure -- ly fol -- low me,
   And in my Fa -- ther's heart al -- way
@@ -541,7 +541,7 @@ wordsTenor = \lyricmode {
 }
 
 wordsTenorMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "The " "Lord's " "my " Shep "herd, "
   "\nI'll " "not " "want, "
   "\nHe " "makes " "me " "down " "to " "lie "
@@ -552,7 +552,7 @@ wordsTenorMidi = \lyricmode {
   "\nHe " lead "eth " "me, "
   "\nThe " qui "et " wa "ters " "by. "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nMy " "soul " "He " "doth " re "store " a "gain "
   "\nAnd " "me " "to " "walk " "doth " "make "
   "\nWith" "in " "the " "paths " "of " Bless ed "ness, "
@@ -560,19 +560,19 @@ wordsTenorMidi = \lyricmode {
   "\nWith" "in " "the " "paths " "of " Bless ed "ness, "
   "\nE'en " "for " "His " "own " "Name's " "sake. "
 
-  \set stanza = "3."
+  \stanza "3."
   "\nYea, "  "though " "I " "pass " "thro' " shad "owed " "vale, " 
   "\nYet "  "will " "I " "fear " "no " "ill; "
   "\nFor " "Thou " "art " "with " "me, "
   "\nAnd " "Thy " "rod " "and " "Staff " "me " com "fort "  "still. " 
   "\nThy " "rod " "and " "Staff " "me " com "fort "  "still. "
 
-  \set stanza = "4."
+  \stanza "4."
   "\nAh " "Ah " "Ah " "Ah "
   "\nMy " "head " "with " "oil " "Thou " "dost " a "noint, "
   "\nAnd " "my " "cup " o ver "flows. "
 
-  \set stanza = "5."
+  \stanza "5."
   "\nGood" "ness " "and " mer "cy " "all " "my " "days "
   "\nWill " sure "ly " fol "low " "me, "
   "\nAnd " "in " "my " Fa "ther's " "heart " al "way "
@@ -582,7 +582,7 @@ wordsTenorMidi = \lyricmode {
 }
 
 wordsOneTenor = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   The Lord's my Shep -- herd,
   I'll not want,
   He makes me down to lie
@@ -593,19 +593,19 @@ wordsOneTenor = \lyricmode {
   He lead -- eth me,
   The qui -- et wa -- ters by.
 
-  \set stanza = "3."
+  \stanza "3."
   Yea, __ though I pass thro' shad -- owed vale, __
   Yet __ will I fear no ill;
   For Thou art with me,
   And Thy rod and Staff me com -- fort __ still. __
   Thy rod and Staff me com -- fort __ still.
 
-  \set stanza = "4."
+  \stanza "4."
   Ah Ah Ah Ah
   My head with oil Thou dost a -- noint,
   And my cup o -- ver -- flows.
 
-  \set stanza = "5."
+  \stanza "5."
   Good -- ness and mer -- cy all my days
   Will sure -- ly fol -- low me,
   And in my Fa -- ther's heart al -- way
@@ -672,7 +672,7 @@ bass = \relative {
 }
 
 wordsBass = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   The Lord's my Shep -- herd,
   I'll not want,
   He makes me down to lie
@@ -683,7 +683,7 @@ wordsBass = \lyricmode {
   He lead -- eth me,
   The qui -- et wa -- ters by.
 
-  \set stanza = "2."
+  \stanza "2."
   My soul He doth re -- store a -- gain
   And me to walk doth make
   With -- in the paths of Bless -- ed -- ness,
@@ -691,19 +691,19 @@ wordsBass = \lyricmode {
   With -- in the paths of Bless -- ed -- ness,
   E'en for His own Name's sake.
 
-  \set stanza = "3."
+  \stanza "3."
   Yea, __ though I pass thro' shad -- owed vale, __
   Yet __ will I fear no ill;
   For Thou art with me,
   And Thy rod and Staff me com -- fort __ still.
   Thy rod and Staff me com -- fort __ still.
 
-  \set stanza = "4."
+  \stanza "4."
   Ah Ah
   My head with oil Thou dost a -- noint,
   And my cup o -- ver -- flows.
 
-  \set stanza = "5."
+  \stanza "5."
   Good -- ness and mer -- cy all my days
   Will sure -- ly fol -- low me,
   And in my Fa -- ther's heart al -- way
@@ -713,7 +713,7 @@ wordsBass = \lyricmode {
 }
 
 wordsBassMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "The " "Lord's " "my " Shep "herd, "
   "\nI'll " "not " "want, "
   "\nHe " "makes " "me " "down " "to " "lie "
@@ -724,7 +724,7 @@ wordsBassMidi = \lyricmode {
   "\nHe " lead "eth " "me, "
   "\nThe " qui "et " wa "ters " "by. "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nMy " "soul " "He " "doth " re "store " a "gain "
   "\nAnd " "me " "to " "walk " "doth " "make "
   "\nWith" "in " "the " "paths " "of " Bless ed "ness, "
@@ -732,19 +732,19 @@ wordsBassMidi = \lyricmode {
   "\nWith" "in " "the " "paths " "of " Bless ed "ness, "
   "\nE'en " "for " "His " "own " "Name's " "sake. "
 
-  \set stanza = "3."
+  \stanza "3."
   "\nYea, "  "though " "I " "pass " "thro' " shad "owed " "vale, " 
   "\nYet "  "will " "I " "fear " "no " "ill; "
   "\nFor " "Thou " "art " "with " "me, "
   "\nAnd " "Thy " "rod " "and " "Staff " "me " com "fort "  "still. "
   "\nThy " "rod " "and " "Staff " "me " com "fort "  "still. "
 
-  \set stanza = "4."
+  \stanza "4."
   "\nAh " "Ah "
   "\nMy " "head " "with " "oil " "Thou " "dost " a "noint, "
   "\nAnd " "my " "cup " o ver "flows. "
 
-  \set stanza = "5."
+  \stanza "5."
   "\nGood" "ness " "and " mer "cy " "all " "my " "days "
   "\nWill " sure "ly " fol "low " "me, "
   "\nAnd " "in " "my " Fa "ther's " "heart " al "way "
@@ -754,7 +754,7 @@ wordsBassMidi = \lyricmode {
 }
 
 wordsOneBass = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   The Lord's my Shep -- herd,
   I'll not want,
   He makes me down to lie
@@ -765,19 +765,19 @@ wordsOneBass = \lyricmode {
   He lead -- eth me,
   The qui -- et wa -- ters by.
 
-  \set stanza = "3."
+  \stanza "3."
   Yea, __ though I pass thro' shad -- owed vale, __
   Yet __ will I fear no ill;
   For Thou art with me,
   And Thy rod and Staff me com -- fort __ still.
   Thy rod and Staff me com -- fort __ still.
 
-  \set stanza = "4."
+  \stanza "4."
   Ah Ah
   My head with oil Thou dost a -- noint,
   And my cup o -- ver -- flows.
 
-  \set stanza = "5."
+  \stanza "5."
   Good -- ness and mer -- cy all my days
   Will sure -- ly fol -- low me,
   And in my Fa -- ther's heart al -- way

@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 
@@ -223,7 +223,7 @@ nom  = {   \set ignoreMelismata = ##t }
 yesm = { \unset ignoreMelismata       }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   The Lord gave each and ev -- 'ry -- one,
   the spunk to do what can't be done,
   the brawn, the brain, the cour -- age and the heart. __
@@ -242,7 +242,7 @@ wordsOne = \lyricmode {
   if you're wise e -- nough to climb __
   One Brick At A Time. __
 
-  \set stanza = "2."
+  \stanza "2."
   To
 
 }

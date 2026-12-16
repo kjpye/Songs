@@ -1,6 +1,6 @@
 % Original from John Lemcke
 
-\version "2.25.9"
+\version "2.27.6"
 \header{
   title = "Poverty"
   subtitle = "Nativity"
@@ -163,7 +163,7 @@ bass = \relative c {
 }
 
 verseOneA = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   All poor men and Hum -- ble, All lame men who stum -- ble.
   Come haste ye, nor feel ye a -- fraid;
 }
@@ -174,7 +174,7 @@ verseOneB = \lyricmode {
 }
 
 verseTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   Though wise men who found him laid rich gifts a -- round him,
   Yet ox -- en they gave him their hay;
   And Je -- sus in beau -- ty ac -- cept -- ed their dut -- y,
@@ -182,7 +182,7 @@ verseTwo = \lyricmode {
 }
 
 verseThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Then haste we to show him the prais -- es we owe Him;
   Our serv -- ice he ne'er can des -- pise,
   Whose love still is ab -- le to show us the stab -- le,
@@ -190,19 +190,19 @@ verseThree = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "All " "poor " "men " "and " Hum "ble, " "All " "lame " "men " "who " stum "ble. "
   "\nCome " "haste " "ye, " "nor " "feel " "ye " a "fraid; "
   "\nFor " Je "sus, " "our " treas "ure, " "With " "love " "past " "all " mea "sure, "
   "\nIn " lone "ly " "poor " man "ger " "was " "laid.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nThough " "wise " "men " "who " "found " "him " "laid " "rich " "gifts " a "round " "him, "
   "\nYet " ox "en " "they " "gave " "him " "their " "hay; "
   "\nAnd " Je "sus " "in " beau "ty " ac cept "ed " "their " dut "y, "
   "\nCon" tent "ed " "in " man "ger " "he " "lay.\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nThen " "haste " "we " "to " "show " "him " "the " prais "es " "we " "owe " "Him; "
   "\nOur " serv "ice " "he " "ne'er " "can " des "pise, "
   "\nWhose " "love " "still " "is " ab "le " "to " "show " "us " "the " stab "le, "

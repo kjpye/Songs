@@ -1,4 +1,4 @@
-\version "2.18.2"
+\version "2.27.6"
 
 SopranoLyrics = \lyricmode {
   Ma- ry hushed the lit- tle Je- sus,

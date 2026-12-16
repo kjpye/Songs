@@ -1,4 +1,4 @@
-\version "2.25.15"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -138,7 +138,7 @@ wordsSingle = \lyricmode {
   Let it be, let it be, __ let it be, __ let it be. __
   Whis -- per words of wis -- dom let it be. __
 
-  \set stanza = "1."
+  \stanza "1."
   When I find my -- self in times of trou -- ble
   Moth -- er Ma -- ry comes to me,
   speak -- ing words of wis -- dom, let it be. __
@@ -148,7 +148,7 @@ wordsSingle = \lyricmode {
   Let it be, let it be, __ let it be, __ let it be. __
   Speak -- ing words of wis -- dom, let it be, __ let it be.
 
-  \set stanza = "2."
+  \stanza "2."
   And when the bro -- ken heart -- ed peo -- ple
   liv -- ing in the world a -- gree,
   there will be an an -- swer, let it be. __
@@ -158,7 +158,7 @@ wordsSingle = \lyricmode {
   Let it be, let it be, __ let it be, __ let it be. __
   There will be an an -- swer, let it be, __ let it be.
 
-  \set stanza = "3."
+  \stanza "3."
   And when the night is cloud -- y
   there is still a light that shines on me,
   shine un -- til to -- mor -- row, let it be. __
@@ -173,7 +173,7 @@ wordsMidi = \lyricmode {
   "Let " "it " "be, " "let " "it " "be, "  "let " "it " "be, "  "let " "it " "be. " 
   "\nWhis" "per " "words " "of " wis "dom " "let " "it " "be. " 
 
-  \set stanza = "1."
+  \stanza "1."
   "\nWhen " "I " "find " my "self " "in " "times " "of " trou "ble "
   "\nMoth" "er " Ma "ry " "comes " "to " "me, "
   "\nspeak" "ing " "words " "of " wis "dom, " "let " "it " "be. " 
@@ -183,7 +183,7 @@ wordsMidi = \lyricmode {
   "\nLet " "it " "be, " "let " "it " "be, "  "let " "it " "be, "  "let " "it " "be. " 
   "\nSpeak" "ing " "words " "of " wis "dom, " "let " "it " "be, "  "let " "it " "be. "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nAnd " "when " "the " bro "ken " heart "ed " peo "ple "
   "\nliv" "ing " "in " "the " "world " a "gree, "
   "\nthere " "will " "be " "an " an "swer, " "let " "it " "be. " 
@@ -193,7 +193,7 @@ wordsMidi = \lyricmode {
   "\nLet " "it " "be, " "let " "it " "be, "  "let " "it " "be, "  "let " "it " "be. " 
   "\nThere <" "will " "be " "an " an "swer, " "let " "it " "be, "  "let " "it " "be. "
 
-  \set stanza = "3."
+  \stanza "3."
   "\nAnd " "when " "then " "night " "is " cloud "y "
   "\nthere " "is " "still " "a " "light " "that " "shines " "on " "me, "
   "\nshine " un "til " to mor "row, " "let " "it " "be. " 

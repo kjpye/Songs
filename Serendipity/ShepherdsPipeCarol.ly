@@ -1,4 +1,4 @@
-\version "2.25.16"
+\version "2.27.6"
 
 \include "kjp.ly"
 
@@ -2067,7 +2067,7 @@ pianoLHtwo = \relative c {
 %%% Lyrics for scores
 
 verseThree = \lyricmode {
-  \set stanza = "3. "
+  \stanza "3. "
   ‘None may hear my pipes on these hills so lone -- ly
   On the way to Beth -- le -- hem; __
   But a King will hear me __ play sweet lul -- la -- bies
@@ -2081,7 +2081,7 @@ verseThree = \lyricmode {
 }
 
 verseFourA = \lyricmode {
-  \set stanza = "4. "
+  \stanza "4. "
   ‘Where is this new King, shep -- herd boy pip -- ing mer -- ri -- ly,
   Is he here at Beth -- le -- hem?’
 }
@@ -2092,7 +2092,7 @@ verseFourB = \lyricmode {
 }
 
 verseFive = \lyricmode {
-  \set stanza = "5. "
+  \stanza "5. "
   ‘May I come with you, shep -- herd boy pi -- ping mer -- ri -- ly,
   Come with you to Beth -- le -- hem? __
   Pay my hom -- age too at the new King's cra -- dle,
@@ -2212,7 +2212,7 @@ chorus = \lyricmode {
 }
 
 verseOne = \lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   Go -- ing through the hills on a night all star -- ry
   On the way to Beth -- le -- hem, __
   Far a -- way I heard a __ \nom shep -- herd \yesm boy pi -- ping
@@ -2220,7 +2220,7 @@ verseOne = \lyricmode {
 }
 
 verseTwo = \lyricmode {
-  \set stanza = "2. "
+  \stanza "2. "
   ‘Tell me, shep -- herd boy pi -- ping tunes so \nom mer -- ri -- ly \yesm
   On the way to Beth -- le -- hem, __
   Who will hear your tunes \nom on these \yesm hills __ so lone -- ly
@@ -2228,7 +2228,7 @@ verseTwo = \lyricmode {
 }
 
 verseThree = \lyricmode {
-  \set stanza = "3. "
+  \stanza "3. "
   ‘None may hear my pipes on these hills so lone -- ly
   On the way to Beth -- le -- hem; __
   But a King will hear me __ play sweet lul -- la -- bies
@@ -2242,7 +2242,7 @@ verseThree = \lyricmode {
 }
 
 verseFourA = \lyricmode {
-  \set stanza = "4. "
+  \stanza "4. "
   ‘Where is this new King, shep -- herd boy pip -- ing mer -- ri -- ly,
   Is he here at Beth -- le -- hem?’
 }
@@ -2253,7 +2253,7 @@ verseFourB = \lyricmode {
 }
 
 verseFive = \lyricmode {
-  \set stanza = "5. "
+  \stanza "5. "
   ‘May I come with you, shep -- herd boy pi -- ping mer -- ri -- ly,
   Come with you to Beth -- le -- hem? __
   Pay my hom -- age too at the new King's cra -- dle,
@@ -2400,7 +2400,7 @@ LyricsBassSeparateBelowSingle = \lyricmode {
 %%% Lyrics for karaoke
 
 MverseThree = \lyricmode {
-  \set stanza = "3. "
+  \stanza "3. "
   "‘None " "may " "hear " "my " "pipes "
   "\non " "these " "hills " "so " lone "ly "
   "\nOn " "the " "way " "to " Beth le "hem; "
@@ -2416,7 +2416,7 @@ MverseThree = \lyricmode {
 }
 
 MverseFourA = \lyricmode {
-  \set stanza = "4. "
+  \stanza "4. "
   "‘Where " "is " "this " "new " "King, "
   "\nshep" "herd " "boy " pip "ing " mer ri "ly, "
   "\nIs " "he " "here " "at " Beth le "hem?’ "
@@ -2429,7 +2429,7 @@ MverseFourB = \lyricmode {
 }
 
 MverseFive = \lyricmode {
-  \set stanza = "5. "
+  \stanza "5. "
   "\n‘May " "I " "come " "with " "you, "
   "\nshep" "herd " "boy " pi "ping " mer ri "ly, "
   "\nCome " "with " "you " "to " Beth le "hem? "
@@ -2502,7 +2502,7 @@ Mchorus = \lyricmode {
 }
 
 MverseOne = \lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   "\nGo" "ing " "through " "the " "hills "
   "\non " "a " "night " "all " "star" "ry "
   "\nOn " "the " "way " "to " Beth le "hem, "
@@ -2512,7 +2512,7 @@ MverseOne = \lyricmode {
 }
 
 MverseTwo = \lyricmode {
-  \set stanza = "2. "
+  \stanza "2. "
   "\n‘Tell " "me, " shep "herd " "boy "
   "\npi" "ping " "tunes " "so " mer ri "ly "
   "\nOn " "the " "way " "to " Beth le "hem, "

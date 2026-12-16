@@ -1,4 +1,4 @@
-\version "2.25.16"
+\version "2.27.6"
 
 \include "kjp.ly"
 
@@ -89,7 +89,7 @@ pianoRH = \relative c' {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   This day God gives me strength of high heav- en,
   Sun and moon shin- ing, flame in my hearth.
   Flash- ing of light- ning, wind in its swift- ness,
@@ -97,7 +97,7 @@ wordsOne = \lyricmode {
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   This day God sends me strength to sus- tain me,
   Might to up- hold me, wis- dom to guide.
   Your eyes are watch- ful, your ears are lis- tening,
@@ -105,7 +105,7 @@ wordsTwo = \lyricmode {
 }
 
 wordsThree = \lyricmode {
-  \set stanza = "3." 
+  \stanza "3." 
   God’s way is my way, God’s shield is round me,
   God’s host def- end me, sav- ing from ill.
   An- gels of heav- en drive from me al- ways
@@ -113,7 +113,7 @@ wordsThree = \lyricmode {
 }
 
 wordsFour = \lyricmode {
-  \set stanza = "4."
+  \stanza "4."
   Ris- ing, I thank you, might- y and strong One,
   King of cre- a- tion, giv- er of rest.
   Firm- ly con- fess- ing three- ness of per- sons,
@@ -121,25 +121,25 @@ wordsFour = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "This " "day " "God " "gives " "me " "strength " "of " "high " heav "en, "
   "\nSun " "and " "moon " shin "ing, " "flame " "in " "my " "hearth. "
   "\nFlash" "ing " "of " light "ning, " "wind " "in " "its " swift "ness, "
   "\nDeeps " "of " "the " o "cean, " firm "ness " "of " "earth.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nThis " "day " "God " "sends " "me " "strength " "to " sus "tain " "me, "
   "\nMight " "to " up "hold " "me, " wis "dom " "to " "guide. "
   "\nYour " "eyes " "are " watch "ful, " "your " "ears " "are " lis "tening, "
   "\nYour " "lips " "are " speak "ing, " "friend " "at " "my " "side.\n"
 
-  \set stanza = "3." 
+  \stanza "3." 
  "\nGod’s " "way " "is " "my " "way, " "God’s " "shield " "is " "round " "me, "
   "\nGod’s " "host " def "end " "me, " sav "ing " "from " "ill. "
   "\nAn" "gels " "of " heav "en " "drive " "from " "me " al "ways "
   "\nAll " "that " "would " "harm " "me, " "stand " "by " "me " "still.\n"
 
-  \set stanza = "4."
+  \stanza "4."
   "\nRis" "ing, " "I " "thank " "you, " might "y " "and " "strong " "One, "
   "\nKing " "of " cre a "tion, " giv "er " "of " "rest. "
   "\nFirm" "ly " con fess "ing " three "ness " "of " per "sons, "

@@ -1,6 +1,6 @@
 % Original from John Lemcke
 
-\version "2.25.12"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "articulate.ly"
@@ -83,7 +83,7 @@ bass = \relative c {
 
 
 verseOneGerman = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Es ist ein' Ros' ent -- sprung -- en
   Aus ein -- er Wur -- zel zart,
   Als uns die Al -- ten sung -- en:
@@ -94,7 +94,7 @@ verseOneGerman = \lyricmode {
 }
 
 verseOneGermanMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Es " "ist " "ein' " "Ros' " ent sprung "en "
   "\nAus " ein "er " Wur "zel " "zart, "
   "\nAls " "uns " "die " Al "ten " sung "en: "
@@ -105,7 +105,7 @@ verseOneGermanMidi = \lyricmode {
 }
 
 verseTwoGerman = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   Das Rös -- lein das ich mei -- ne,
   Da -- von Es -- ai -- as sagt,
   Hat uns geb -- racht all -- ei -- ne
@@ -116,7 +116,7 @@ verseTwoGerman = \lyricmode {
 }
 
 verseTwoGermanMidi = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   "\nDas " Rös "lein " "das " "ich " mei "ne, "
   "\nDa" "von " Es ai "as " "sagt, "
   "\nHat " "uns " geb "racht " all ei "ne "
@@ -127,7 +127,7 @@ verseTwoGermanMidi = \lyricmode {
 }
 
 verseOneEnglish = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   There is a flow -- er spring -- ing
   From ten -- der roots it grows,
   From Ed -- en beau -- ty bring -- ing
@@ -138,7 +138,7 @@ verseOneEnglish = \lyricmode {
 }
 
 verseOneEnglishMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "There " "is " "a " flow "er " spring "ing "
   "\nFrom " ten "der " "roots " "it " "grows, "
   "\nFrom " Ed "en " beau "ty " bring "ing "
@@ -149,7 +149,7 @@ verseOneEnglishMidi = \lyricmode {
 }
 
 verseTwoEnglish = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   Pure Ma -- ry, maid -- en hol -- y,
   The Dream by proph -- ets seen,
   Who in a stab -- le low -- ly
@@ -160,7 +160,7 @@ verseTwoEnglish = \lyricmode {
 }
 
 verseTwoEnglishMidi = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   "\nPure " Ma "ry, " maid "en " hol "y, "
   "\nThe " "Dream " "by " proph "ets " "seen, "
   "\nWho " "in " "a " stab "le " low "ly "
@@ -171,7 +171,7 @@ verseTwoEnglishMidi = \lyricmode {
 }
 
 verseThreeEnglish = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   To Ma -- ry, rose of heav -- en,
   With lov -- ing hearts we say
   Let our sins be for -- giv -- en,
@@ -182,7 +182,7 @@ verseThreeEnglish = \lyricmode {
 }
 
 verseThreeEnglishMidi = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   "\nTo " Ma "ry, " "rose " "of " heav "en, "
   "\nWith " lov "ing " "hearts " "we " "say "
   "\nLet " "our " "sins " "be " for giv "en, "

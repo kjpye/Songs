@@ -1,4 +1,4 @@
-\version "2.25.19"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "articulate.ly"

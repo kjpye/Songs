@@ -1,4 +1,4 @@
-\version "2.27.0"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "articulate.ly"
@@ -3395,7 +3395,6 @@ pianoLHtwo = \relative {
           \clef "treble_8"
           \new Dynamics \dynamicsTenorTwo
           \new Voice \tenorTwo
-          \addlyrics \wordsTenorTwoMidi
         >>
                                 % Single bass staff
         \new Staff = bass \with {

@@ -1,4 +1,4 @@
-\version "2.25.13"
+\version "2.27.6"
 % Original from John Lemcke
 
 \include "kjp.ly"
@@ -158,7 +158,7 @@ sopranoF = \relative {
 soprano = {
   \global
   \sopranoA
-  \set Score.voltaSpannerDuration = \musicLength 4*4
+  \set Score.voltaSpannerDuration = #4/4
   \repeat volta 3 {
     \sopranoB
     \alternative {

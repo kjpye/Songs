@@ -1,4 +1,4 @@
-\version "2.25.12"
+\version "2.27.6"
 
 \include "../kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -122,13 +122,13 @@ soprano = \relative {
 }
 
 wordsSopOne = \lyricmode {
-  \set stanza = \markup {\dynamic p 1.}
+  \stanza \markup {\dynamic p 1.}
   See the child that Ma -- ry bore~
   On her lap so soft -- ly sleep -- ing:
   In a sta -- ble cold and poor,
   Ox and ass their vi -- gil keep -- ing,
   \override LyricText.font-shape = #'italic
-  \set stanza = "S. "
+  \stanza "S. "
   Sing lul -- la -- by, sing lul -- la -- by,
   my own dear son, my child;
   Lul -- la -- by, sing lul -- la -- by;
@@ -141,7 +141,7 @@ wordsSopOne = \lyricmode {
 }
 
 wordsSopTwo = \lyricmode {
-  \set stanza = \markup {\dynamic mf 2.}
+  \stanza \markup {\dynamic mf 2.}
   Flights of an -- gels round his head~
   Sing him joy -- ful hymns of greet -- ing:
   ‘Peace on earth, good -- will to men.’
@@ -149,7 +149,7 @@ wordsSopTwo = \lyricmode {
 }
 
 wordsSopAbove = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   See the child that Ma -- ry bore~
   On her lap so soft -- ly sleep -- ing:
   In a sta -- ble cold and poor,
@@ -161,7 +161,7 @@ wordsSopAbove = \lyricmode {
   Lul -- la -- by, my lit -- tle ba -- by.
   \revert LyricText.font-shape
 
-  \set stanza = "2."
+  \stanza "2."
   Flights of an -- gels round his head~
   Sing him joy -- ful hymns of greet -- ing:
   ‘Peace on earth, good -- will to men.’
@@ -179,7 +179,7 @@ wordsSopAbove = \lyricmode {
 }
 
 wordsSopSep = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   See the child that Ma -- ry bore~
   On her lap so soft -- ly sleep -- ing:
   In a sta -- ble cold and poor,
@@ -191,7 +191,7 @@ wordsSopSep = \lyricmode {
   Lul -- la -- by, my lit -- tle ba -- by.
   \revert LyricText.font-shape
 
-  \set stanza = "2."
+  \stanza "2."
   Flights of an -- gels round his head~
   Sing him joy -- ful hymns of greet -- ing:
   ‘Peace on earth, good -- will to men.’
@@ -209,7 +209,7 @@ wordsSopSep = \lyricmode {
 }
 
 wordsSopMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "See " "the " "child " "that " Ma "ry " "bore~ "
   "\nOn " "her " "lap " "so " soft "ly " sleep "ing: "
   "\nIn " "a " sta "ble " "cold " "and " "poor, "
@@ -219,7 +219,7 @@ wordsSopMidi = \lyricmode {
   "\nLul" la "by, " "sing " lul la "by; "
   "\nLul" la "by, " "my " lit "tle " ba "by.\n"
   
-  \set stanza = "2."
+  \stanza "2."
   "\nFlights " "of " an "gels " "round " "his " "head~ "
   "\nSing " "him " joy "ful " "hymns " "of " greet "ing: "
   "\n‘Peace " "on " "earth, " good "will " "to " "men.’ "
@@ -352,51 +352,51 @@ humAlignerTenor = {
 }
 
 wordsAltoOne = \lyricmode {
-  \set stanza = \markup {"A.T.B." \dynamic pp "1."}
+  \stanza \markup {"A.T.B." \dynamic pp "1."}
   \override LyricText.font-shape = #'italic
   Hum __ Hum __
-  \set stanza = "A. "
+  \stanza "A. "
   Sing lul -- la -- by, __ lul -- la -- by,
   my own son, my child; __
   Lul -- la -- by, lul -- la -- by;
-  \set stanza = "A.T.B."
+  \stanza "A.T.B."
   Hum __
   Sing lul -- la -- by, __ lul -- la -- by,
   my own son, my child; __
   Lul -- la -- by, lul -- la -- by;
-  \set stanza = "A.T.B."
+  \stanza "A.T.B."
   Hum __
 }
 
 wordsAltoTwo = \lyricmode {
-  \set stanza = \markup {\dynamic mp "2."}
+  \stanza \markup {\dynamic mp "2."}
   \override LyricText.font-shape = #'italic
   Aw __ Aw __
-  \set stanza = "T. "
+  \stanza "T. "
   Sing lul -- la -- by, lul -- la,
   my own, my child;
   Lul -- la -- by; __
 }
 
 wordsAlto = \lyricmode {
-  \set stanza = \markup {"A.T.B." \dynamic pp "1."}
+  \stanza \markup {"A.T.B." \dynamic pp "1."}
   \override LyricText.font-shape = #'italic
   Hum __ Hum __
-  \set stanza = "A. "
+  \stanza "A. "
   Sing lul -- la -- by, __ lul -- la -- by,
   my own son, my child; __
   Lul -- la -- by, lul -- la -- by;
-  \set stanza = "A.T.B."
+  \stanza "A.T.B."
   Hum __
 
-  \set stanza = \markup {\dynamic mp "2."}
+  \stanza \markup {\dynamic mp "2."}
   \override LyricText.font-shape = #'italic
   Aw __ Aw __
-  \set stanza = "A. "
+  \stanza "A. "
   Sing lul -- la -- by, __ lul -- la -- by,
   my own son, my child; __
   Lul -- la -- by, lul -- la -- by;
-  \set stanza = "A.T.B."
+  \stanza "A.T.B."
   Hum __
 
   Sing lul -- la -- by, __ lul -- la‑- by,
@@ -451,7 +451,7 @@ wordsTenorHum = \lyricmode {
   \repeat volta 2 {
     "" ""
     \override LyricText.font-shape = #'italic
-    \set stanza = "T. "
+    \stanza "T. "
     Sing lul -- la -- by, lul -- la,
     my own, my child;
     Lul -- la -- by; __
@@ -475,7 +475,7 @@ wordsTenorSep = \lyricmode {
   Hum __ _ _
 
   \revert LyricText.font-shape
-  \set stanza = "3."
+  \stanza "3."
   Shep -- herds kneel -- ing by his bed~
   Of -- fer hom -- age with -- out mea -- sure;
   Wise men, by a bright star led,
@@ -503,7 +503,7 @@ wordsTenorMidi = \lyricmode {
   "\nLul" la "by; " 
   "\nHum "  "" ""
 
-  \set stanza = "3."
+  \stanza "3."
   "\nShep" "herds " kneel "ing " "by " "his " "bed~ "
   "\nOf" "fer " hom "age " with "out " mea "sure; "
   "\nWise " "men, " "by " "a " "bright " "star " "led, "
@@ -563,13 +563,13 @@ wordsTenorAbove = \lyricmode {
   Sing lul -- la -- by, lul -- la,
   my own, my child;
   Lul -- la -- by; __
-  \set stanza = "A.T.B. "
+  \stanza "A.T.B. "
   Hum __ _ _
 }
 
 wordsTenor = \lyricmode {
   \repeat unfold 29 \skip 1
-  \set stanza = "3."
+  \stanza "3."
   Shep -- herds kneel -- ing by his bed~
   Of -- fer hom -- age with -- out mea -- sure;
   Wise men, by a bright star led,
@@ -620,13 +620,13 @@ wordsBassOne = \lyricmode {
   \repeat volta 2 {
     \override LyricText.font-shape = #'italic
     \repeat unfold 13 \skip 1
-    \set stanza = "B. "
+    \stanza "B. "
     Sing lul -- la -- by, my own, my child;
-    \set stanza = "B. 1"
+    \stanza "B. 1"
     Lul -- la, lul -- la -- by; __
     "" ""
     Sing lul -- la -- by, my own, my child;
-    \set stanza = "B. 1"
+    \stanza "B. 1"
     Lul -- la, lul -- la -- by; __
     "" _
   }
@@ -636,12 +636,12 @@ wordsBassTwo = \lyricmode {
   \override LyricText.font-shape = #'italic
   \repeat volta 2 {
     \repeat unfold 21 \skip 1
-    \set stanza = "B. 2"
+    \stanza "B. 2"
     Lul -- la -- by; __ _ _
     "" ""
   }
   \repeat unfold 8 \skip 1
-  \set stanza = "B. 2"
+  \stanza "B. 2"
   Lul -- la -- by; __ _ _
 }
 
@@ -672,19 +672,19 @@ wordsBassSepTwo = \lyricmode {
   _ _ _ _ 
   _ _ _ _ _ _ _ _ _
   _ _ _ _ _ _ _ _
-  \set stanza = "B.2"
+  \stanza "B.2"
   Lul -- la -- by; __ _ _
   "" _
   
   _ _ _ _ 
   _ _ _ _ _ _ _ _ _
   _ _ _ _ _ _ _ _
-  \set stanza = "B.2"
+  \stanza "B.2"
   Lul -- la -- by; __ _ _
   "" _
   
   _ _ _ _ _ _ _ _
-  \set stanza = "B.2"
+  \stanza "B.2"
   Lul -- la -- by; __ _ _
   "" _ _
 }

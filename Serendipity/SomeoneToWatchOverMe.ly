@@ -1,4 +1,4 @@
-\version "2.25.13"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 \include "articulate.ly"
@@ -738,7 +738,7 @@ pianoLHtwo = \relative {
   }
 }
 
-\version "2.25.13"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 \include "articulate.ly"
@@ -1156,7 +1156,7 @@ pianoLHtwo = \relative {
   }
 }
 
-\version "2.25.13"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 \include "articulate.ly"
@@ -1574,7 +1574,7 @@ pianoLHtwo = \relative {
   }
 }
 
-\version "2.25.13"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 \include "articulate.ly"

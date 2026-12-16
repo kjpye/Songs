@@ -1,4 +1,4 @@
-\version "2.25.19"
+\version "2.27.6"
 
 \include "../kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -101,7 +101,7 @@ wordsTenorOne = \lyricmode {
   And of our -- selves we take good care!
   When dan -- ger looms, we’re nev -- er there!
   Or lit -- tle boys that do no harm,
-  \set stanza = "1-3."
+  \stanza "1-3."
   We run them in,
   we run them in,
   We show them we’re the bold Gen -- darmes!
@@ -125,7 +125,7 @@ wordsTenorFour = \lyricmode {
   To sing- a- long with ev -- ’ry -- one.
   To play some mu -- sic and have fun.
   With bis -- cuits, cakes and cup of tea.
-  \set stanza = "4."
+  \stanza "4."
   yes, we’ll join in
   with a big grin
   Be -- cause we’re friend -- ly bold gen -- darmes
@@ -135,7 +135,7 @@ wordsTenorFour = \lyricmode {
 }
 
 wordsTenorSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   And of our -- selves we take good care!
   When dan -- ger looms, we’re nev -- er there!
   Or lit -- tle boys that do no harm,
@@ -145,7 +145,7 @@ wordsTenorSingle = \lyricmode {
   We run them in, we run them in,
   We show them we’re the bold Gen -- darmes!
 
-  \set stanza = "2."
+  \stanza "2."
   Then lit -- tle but -- ter -- flies we chase!
   Com -- mune with Na -- ture, face to face!
   Re -- fresh’d by Na -- ture’s ho -- ly charm,
@@ -155,7 +155,7 @@ wordsTenorSingle = \lyricmode {
   We run them in, we run them in,
   We show them we’re the bold Gen -- darmes!
 
-  \set stanza = "3."
+  \stanza "3."
   And punch each o -- ther’s heads at night,
   Pro -- vid -- ed that they make it right!
   Or give to us our pro -- per terms.
@@ -168,7 +168,7 @@ wordsTenorSingle = \lyricmode {
   To sing- a- long with ev -- ’ry -- one.
   To play some mu -- sic and have fun.
   With bis -- cuits, cakes and cup of tea.
-  \set stanza = "4."
+  \stanza "4."
   yes, we’ll join in
   with a big grin
   Be -- cause we’re friend -- ly bold gen -- darmes
@@ -178,7 +178,7 @@ wordsTenorSingle = \lyricmode {
 }
 
 wordsTenorMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "\n[1]And " "of " our "selves " "we " "take " "good " "care! "
   "\n[1]When " dan "ger " "looms, " "we’re " nev "er " "there! "
   "\n[1]Or " lit "tle " "boys " "that " "do " "no " "harm, "
@@ -188,7 +188,7 @@ wordsTenorMidi = \lyricmode {
   "\n[1]We " "run " "them " "in, " "[A]we " "run " "them " "in, "
   "\nWe " "show " "them " "we’re " "the " "bold " Gen "darmes!\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\n[1]Then " lit "tle " but ter "flies " "we " "chase! "
   "\n[1]Com" "mune " "with " Na "ture, " "face " "to " "face! "
   "\n[1]Re" "fresh’d " "by " Na "ture’s " ho "ly " "charm, "
@@ -198,7 +198,7 @@ wordsTenorMidi = \lyricmode {
   "\n[1]We " "run " "them " "in, " "[A]we " "run " "them " "in, "
   "\nWe " "show " "them " "we’re " "the " "bold " Gen "darmes!\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\n[1]And " "punch " "each " o "ther’s " "heads " "at " "night, "
   "\n[1]Pro" vid "ed " "that " "they " "make " "it " "right! "
   "\n[1]Or " "give " "to " "us " "our " pro "per " "terms. "
@@ -208,7 +208,7 @@ wordsTenorMidi = \lyricmode {
   "\n[1]We " "run " "them " "in, " "[A]we " "run " "them " "in, "
   "\nWe " "show " "them " "we’re " "the " "bold " Gen "darmes!\n"
 
-  \set stanza = "4."
+  \stanza "4."
   "\nTo " sing a "long " "with " ev ’ry "one. "
   "\nTo " "play " "some " mu "sic " "and " "have " "fun. "
   "\nWith " bis "cuits, " "cakes " "and " "cup " "of " "tea. "
@@ -268,46 +268,46 @@ bassSingle = {
 }
 
 wordsBassOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   We’re pub -- lic guard -- ians, bold, yet wa -- ry,
   To risk our pre -- cious lives we’re cha -- ry,
   But when we meet a help -- less wo -- man,
-  \set stanza = "1-3."
+  \stanza "1-3."
   We run them in,
   we run them in,
   We run them in,
   we run them in, we run them in,
   We show them we’re the bold Gen -- darmes!
-  \set stanza = "2."
+  \stanza "2."
   Some -- times our
 }
 
 wordsBassTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   Some -- times our du -- ty’s ex -- tra mu -- ral,
   We like to gam -- bol in things ru -- ral,
   Un -- to our beat then back re -- turn -- ing,
   \repeat unfold 28 \skip 1
-  \set stanza = "3."
+  \stanza "3."
   If gen -- tle % -- ""
 }
 
 wordsBassThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   If gen -- tle -- men will make a ri -- ot,
   We’re quite dis -- posed to keep it qui -- et,
   But if they do not seem to see it,
   \repeat unfold 28 \skip 1
-  \set stanza = "4."
+  \stanza "4."
   To -- day we’ve
 }
 
 wordsBassFour = \lyricmode {
-  \set stanza = "4."
+  \stanza "4."
   To -- day we've come out here to \nom Es -- tia \yesm Lodge
   And we have gath -- ered in the \nom din -- ing \yesm lounge
   But if the kit -- chen staff come \nom through the \yesm door
-  \set stanza = "4."
+  \stanza "4."
   We’ll all join in,
   We’ll join right in,
   Such tempt -- ing mor
@@ -316,7 +316,7 @@ wordsBassFour = \lyricmode {
 }
 
   wordsBassSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   We’re pub -- lic guard -- ians, bold, yet wa -- ry,
   To risk our pre -- cious lives we’re cha -- ry,
   But when we meet a help -- less wo -- man,
@@ -326,7 +326,7 @@ wordsBassFour = \lyricmode {
   we run them in, we run them in,
   We show them we’re the bold Gen -- darmes!
 
-  \set stanza = "2."
+  \stanza "2."
   Some -- times our du -- ty’s ex -- tra mu -- ral,
   We like to gam -- bol in things ru -- ral,
   Un -- to our beat then back re -- turn -- ing,
@@ -336,7 +336,7 @@ wordsBassFour = \lyricmode {
   we run them in, we run them in,
   We show them we’re the bold Gen -- darmes!
 
-  \set stanza = "3."
+  \stanza "3."
   If gen -- tle -- men will make a ri -- ot,
   We’re quite dis -- posed to keep it qui -- et,
   But if they do not seem to see it,
@@ -346,11 +346,11 @@ wordsBassFour = \lyricmode {
   we run them in, we run them in,
   We show them we’re the bold Gen -- darmes!
 
-  \set stanza = "4."
+  \stanza "4."
   To -- day we've come out here to Es -- tia Lodge
   And we have gath -- ered in the din -- ing lounge
   But if the kit -- chen staff come through the door
-  \set stanza = "4."
+  \stanza "4."
   We’ll all join in,
   We’ll join right in,
   Such tempt -- ing mor
@@ -359,7 +359,7 @@ wordsBassFour = \lyricmode {
 }
 
 wordsBassMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "[2]We’re " pub "lic " guard "ians, " "bold, " "yet " wa "ry, "
   "\n[2]To " "risk " "our " pre "cious " "lives " "we’re " cha "ry, "
   "\n[2]But " "when " "we " "meet " "a " help "less " wo "man, "
@@ -369,7 +369,7 @@ wordsBassMidi = \lyricmode {
   "\n[2]we " "run " "them " "in, " 
   \repeat unfold 12 \skip 1
 
-  \set stanza = "2."
+  \stanza "2."
   "\n[2]Some" "times " "our " du "ty’s " ex "tra " mu "ral, "
   "\n[2]We " "like " "to " gam "bol " "in " "things " ru "ral, "
   "\n[2]Un" "to " "our " "beat " "then " "back " re turn "ing, "
@@ -379,7 +379,7 @@ wordsBassMidi = \lyricmode {
   "\n[2]we " "run " "them " "in, "
   \repeat unfold 12 \skip 1
 
-  \set stanza = "3."
+  \stanza "3."
   "\n[2]If " gen tle "men " "will " "make " "a " ri "ot, "
   "\n[2]We’re " "quite " dis "posed " "to " "keep " "it " qui "et, "
   "\n[2]But " "if " "they " "do " "not " "seem " "to " "see " "it, "
@@ -389,7 +389,7 @@ wordsBassMidi = \lyricmode {
   "\n[2]we " "run " "them " "in, "
   \repeat unfold 12 \skip 1
 
-  \set stanza = "4."
+  \stanza "4."
   "\n[2]To" "day " "we've " "come " "out " "here " "to " Es "tia " "Lodge "
   "\n[2]And " "we " "have " gath "ered " "in " "the " din "ing " "lounge "
   "\n[2]But " "if " "the " kit "chen " "staff " "come " "through " "the " "door "

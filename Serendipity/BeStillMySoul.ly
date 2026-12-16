@@ -1,4 +1,4 @@
-\version "2.25.24"
+\version "2.27.6"
 
 \include "../kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -107,7 +107,7 @@ soprano = \relative {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Be still, my soul: The Lord is al -- ways near thee; __
   Bear pa -- tient -- ly the cross of grief or pain. __
   Leave to thy God to com -- fort and to cheer thee, __
@@ -117,7 +117,7 @@ wordsOne = \lyricmode {
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   Be still, my soul: thy God has un -- der -- tak -- en __
   To be thy guide, as al -- ways in the past. __
   Thy hope, thy love, let no -- thing ev -- er shak -- en: __
@@ -128,7 +128,7 @@ wordsTwo = \lyricmode {
 }
 
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Be still my soul: when dear -- est friends are tak -- en, __
   And all is dark with -- in the vale of tears; __
   Than shalt thou know He has not thee for -- sak -- en, __
@@ -138,7 +138,7 @@ wordsThree = \lyricmode {
 }
 
 wordsFour = \lyricmode {
-  \set stanza = "4."
+  \stanza "4."
   Be still, my soul: the hour is fast ap -- proach -- ing __
   When we shall be for -- ev -- er with the Lord. __
   Then will our fears no long -- er be en -- croach -- ing, __
@@ -148,7 +148,7 @@ wordsFour = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Be " "still, " "my " "soul: " "The " "Lord " "is " al "ways " "near " "thee; " 
   "\nBear " pa tient "ly " "the " "cross " "of " "grief " "or " "pain. " 
   "\nLeave " "to " "thy " "God " "to " com "fort " "and " "to " "cheer " "thee, " 
@@ -156,7 +156,7 @@ wordsMidi = \lyricmode {
   "\nBe " "still, " "my " "soul: " "thy " heav’n "ly " "Friend " "will " "steer " "thee " 
   "\nThrough " thorn "y " "ways " "to " "His " "own " do "main.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nBe " "still, " "my " "soul: " "thy " "God " "has " un der tak "en " 
   "\nTo " "be " "thy " "guide, " "as " al "ways " "in " "the " "past. " 
   "\nThy " "hope, " "thy " "love, " "let " no "thing " ev "er " shak "en: " 
@@ -165,7 +165,7 @@ wordsMidi = \lyricmode {
   "\nHe " "who " "ruled " "them " "while " "He " "dwelt " be "low.\n"
   
 
-  \set stanza = "3."
+  \stanza "3."
   "\nBe " "still " "my " "soul: " "when " dear "est " "friends " "are " tak "en, " 
   "\nAnd " "all " "is " "dark " with "in " "the " "vale " "of " "tears; " 
   "\nThan " "shalt " "thou " "know " "He " "has " "not " "thee " for sak "en, " 
@@ -173,7 +173,7 @@ wordsMidi = \lyricmode {
   "\nBe " "still, " "my " "soul: " "thy " "God " "will " al "ways " re "pay " 
   "\nIn " "His " "own " "time, " "all " "He " "takes " a "way.\n"
 
-  \set stanza = "4."
+  \stanza "4."
   "\nBe " "still, " "my " "soul: " "the " "hour " "is " "fast " ap proach "ing " 
   "\nWhen " "we " "shall " "be " for ev "er " "with " "the " "Lord. " 
   "\nThen " "will " "our " "fears " "no " long "er " "be " en croach "ing, " 
@@ -183,7 +183,7 @@ wordsMidi = \lyricmode {
 }
 
 wordsMidiOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Be " "still, " "my " "soul: " "The " "Lord " "is " al "ways " "near " "thee; " 
   "\nBear " pa tient "ly " "the " "cross " "of " "grief " "or " "pain. " 
   "\nLeave " "to " "thy " "God " "to " com "fort " "and " "to " "cheer " "thee, " 
@@ -193,7 +193,7 @@ wordsMidiOne = \lyricmode {
 }
 
 wordsMidiTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   "\nBe " "still, " "my " "soul: " "thy " "God " "has " un der tak "en " 
   "\nTo " "be " "thy " "guide, " "as " al "ways " "in " "the " "past. " 
   "\nThy " "hope, " "thy " "love, " "let " no "thing " ev "er " shak "en: " 
@@ -203,7 +203,7 @@ wordsMidiTwo = \lyricmode {
 }
 
 wordsMidiThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   "\nBe " "still " "my " "soul: " "when " dear "est " "friends " "are " tak "en, " 
   "\nAnd " "all " "is " "dark " with "in " "the " "vale " "of " "tears; " 
   "\nThan " "shalt " "thou " "know " "He " "has " "not " "thee " for sak "en, " 
@@ -213,7 +213,7 @@ wordsMidiThree = \lyricmode {
 }
 
 wordsMidiFour = \lyricmode {
-  \set stanza = "4."
+  \stanza "4."
   "\nBe " "still, " "my " "soul: " "the " "hour " "is " "fast " ap proach "ing " 
   "\nWhen " "we " "shall " "be " for ev "er " "with " "the " "Lord. " 
   "\nThen " "will " "our " "fears " "no " long "er " "be " en croach "ing, " 
@@ -552,7 +552,7 @@ pianoLH = \relative {
 
 \book {
   \paper {
-    output-suffix = "single134"
+    output-suffix = "134-single"
   }
   \score {
     <<
@@ -1273,7 +1273,7 @@ pianoLH = \relative {
 
 \book {
   \paper {
-    output-suffix = "singlepage134"
+    output-suffix = "134-singlepage"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -1391,7 +1391,7 @@ pianoLH = \relative {
 
 \book {
   \paper {
-    output-suffix = "singlepage134-sop"
+    output-suffix = "134-singlepage-sop"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -1514,7 +1514,7 @@ pianoLH = \relative {
 
 \book {
   \paper {
-    output-suffix = "singlepage134-alto"
+    output-suffix = "134-singlepage-alto"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -1637,7 +1637,7 @@ pianoLH = \relative {
 
 \book {
   \paper {
-    output-suffix = "singlepage134-tenor"
+    output-suffix = "134-singlepage-tenor"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -1760,7 +1760,7 @@ pianoLH = \relative {
 
 \book {
   \paper {
-    output-suffix = "singlepage134-bass"
+    output-suffix = "134-singlepage-bass"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -1974,7 +1974,7 @@ pianoLH = \relative {
 
 \book {
   \paper {
-    output-suffix = "midi134"
+    output-suffix = "134-midi"
     top-margin = 0
     left-margin = 7
     right-margin = 1

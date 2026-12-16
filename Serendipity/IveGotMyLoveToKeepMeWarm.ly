@@ -1,4 +1,4 @@
-\version "2.25.13"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -182,13 +182,13 @@ r
 wordsOne = \lyricmode {
   Doo doo doo doo,
   doo doo doo doo doo doo doot.
-  \set stanza = "1."
+  \stanza "1."
   The snow is snow -- ing,
   the wind is blow -- ing,
   but I will weath -- er the storm. __
   What do I care how much it may storm? __
   I've got my love to keep me warm. __
-  \set stanza = "2."
+  \stanza "2."
   I
 
   Off with my o -- ver -- coat. __
@@ -212,7 +212,7 @@ wordsOne = \lyricmode {
 
 wordsTwo = \lyricmode {
   _ _ _ _ _ _ _ _ _ _ _
-  \set stanza = "2."
+  \stanza "2."
   "(I)" can't re -- mem -- ber a worse De -- cem -- ber;
   just watch those i -- ci -- cles form. __
   What do I care how i -- ci -- cles form? __
@@ -221,14 +221,14 @@ wordsTwo = \lyricmode {
 wordsSingle = \lyricmode {
   Doo doo doo doo,
   doo doo doo doo doo doo doot.
-  \set stanza = "1."
+  \stanza "1."
   The snow is snow -- ing,
   the wind is blow -- ing,
   but I will weath -- er the storm. __
   What do I care how much it may storm? __
   I've got my love to keep me warm. __
 
-  \set stanza = "2."
+  \stanza "2."
   I can't re -- mem -- ber a worse De -- cem -- ber;
   just watch those i -- ci -- cles form. __
   What do I care how i -- ci -- cles form? __
@@ -265,14 +265,14 @@ wordsSingle = \lyricmode {
 wordsMidi = \lyricmode {
   "Doo " "doo " "doo " "doo, "
   "\ndoo " "doo " "doo " "doo " "doo " "doo " "doot. "
-  \set stanza = "1."
+  \stanza "1."
   "\nThe " "snow " "is " snow "ing, "
   "\nthe " "wind " "is " blow "ing, "
   "\nbut " "I " "will " weath "er " "the " "storm. " 
   "\nWhat " "do " "I " "care " "how " "much " "it " "may " "storm? " 
   "\nI've " "got " "my " "love " "to " "keep " "me " "warm.\n" 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nI " "can't " re mem "ber " "a " "worse " De cem "ber; "
   "\njust " "watch " "those " i ci "cles " "form. " 
   "\nWhat " "do " "I " "care " "how " i ci "cles " "form? " 

@@ -1,4 +1,4 @@
-\version "2.25.9"
+\version "2.27.6"
 %\include "../include/merge-rests.ly"
 
 #(set-global-staff-size 19)
@@ -88,7 +88,7 @@ bas = \relative c {
 }
 
 textOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   What a friend we have in Je -- sus,
   all our sins and griefs to bear!
   What a priv -- i -- lege to car -- ry
@@ -100,7 +100,7 @@ textOne = \lyricmode {
 }
 
 textTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   Have we tri -- als and temp -- tat -- ions?
   Is there troub -- le an -- y -- where?
   We should nev -- er be dis -- cour -- aged;
@@ -112,7 +112,7 @@ textTwo = \lyricmode {
 }
 
 textThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Are we weak and heav -- y lad -- en,
   cum -- bered with a load of care?
   Prec -- ious Sav -- iour, still our ref -- uge;
@@ -125,7 +125,7 @@ textThree = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "What " "a " "friend " "we " "have " "in " Je "sus, "
   "\nall " "our " "sins " "and " "griefs " "to " "bear! "
   "\nWhat " "a " priv i "lege " "to " car "ry "
@@ -135,7 +135,7 @@ wordsMidi = \lyricmode {
   "\nAll " be "cause " "we " "do " "not " car "ry "
   "\ne" "very " "thing " "to " "God " "in " "prayer.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nHave " "we " tri "als " "and " temp tat "ions? "
   "\nIs " "there " troub "le " an y "where? "
   "\nWe " "should " nev "er " "be " dis cour "aged; "
@@ -145,7 +145,7 @@ wordsMidi = \lyricmode {
   "\nJe" "sus " "knows " "our " e "very " weak "ness; "
   "\ntake " "it " "to " "the " "Lord " "in " "prayer!\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nAre " "we " "weak " "and " heav "y " lad "en, "
   "\ncum" "bered " "with " "a " "load " "of " "care? "
   "\nPrec" "ious " Sav "iour, " "still " "our " ref "uge; "

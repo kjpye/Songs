@@ -1,4 +1,4 @@
-\version "2.25.18"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "articulate.ly"
@@ -370,7 +370,7 @@ wordsTenorSingle = \lyricmode {
   It’s me, it’s me, O Lord,
   Stand -- in’ in the need of prayer.
 
-  \set stanza = "2."
+  \stanza "2."
   Tain’t my
   mot -- her, or my fa -- ther,
   But it’s me, O Lord,

@@ -1,4 +1,4 @@
-\version "2.25.13"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "articulate.ly"
@@ -137,7 +137,7 @@ chorusMen = \lyricmode {
 verses = 3
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Max -- well -- ton's braes are bon -- nie,
   Where ear -- ly fa's the dew,
   \nom And 'twas \yesm there that An -- nie Lau -- rie
@@ -149,7 +149,7 @@ wordsOne = \lyricmode {
 }
   
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   Her brow is like the snow -- drift,
   Her throat is like the swan;
   Her face it is the fair -- est
@@ -161,7 +161,7 @@ wordsTwo = \lyricmode {
 }
   
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Like dew on "th' gow" -- an ly -- ing
   \nom Is th' \yesm fa' "o' her" fair -- y feet,
   \nom And like \yesm winds in sum -- mer sigh -- ing,
@@ -173,7 +173,7 @@ wordsThree = \lyricmode {
 }
   
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Max" well "ton's " "braes " "are " bon "nie, "
   "\nWhere " ear "ly " "fa's " "the " "dew, "
   "\nAnd " "'twas " "there " "that " An "nie " Lau "rie "
@@ -183,7 +183,7 @@ wordsMidi = \lyricmode {
   "\nAnd " "for " bon "nie " An "nie " Lau "rie "
   "\nI'd " "lay " "me " "doon " "and " "dee.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nHer " "brow " "is " "like " "the " snow "drift, "
   "\nHer " "throat " "is " "like " "the " "swan; "
   "\nHer " "face " "it " "is " "the " fair "est "
@@ -193,7 +193,7 @@ wordsMidi = \lyricmode {
   "\nAnd " "for " bon "nie " An "nie " Lau "rie "
   "\nI'd " "lay " "me " "doon " "and " "dee.\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nLike " "dew " "on " "th' gow" "an " ly "ing "
   "\nIs " "th' " "fa' " "o' her " fair "y " "feet, "
   "\nAnd " "like " "winds " "in " sum "mer " sigh "ing, "
