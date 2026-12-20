@@ -722,7 +722,9 @@ pianoLHtwo = \relative {
 }
 
 \book {
-  #(define output-suffix "repeat")
+  \paper {
+    output-suffix = "repeat"
+  }
   \score {
     <<
       <<
@@ -779,16 +781,9 @@ pianoLHtwo = \relative {
 }
 
 \book {
-  #(define output-suffix "single")
-%  \paper {
-%    top-margin = 0
-%    left-margin = 7
-%    right-margin = 1
-%    paper-width = 190\mm
-%    page-breaking = #ly:one-page-breaking
-%    system-system-spacing.basic-distance = #15
-%    system-separator-markup = \slashSeparator
-%  }
+  \paper {
+    output-suffix = "single"
+  }
   \score {
     \unfoldRepeats
     <<
@@ -841,8 +836,8 @@ pianoLHtwo = \relative {
 }
 
 \book {
-  #(define output-suffix "singlepage")
   \paper {
+    output-suffix = "singlepage"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -903,7 +898,9 @@ pianoLHtwo = \relative {
 }
 
 \book {
-  #(define output-suffix "midi-1")
+  \paper {
+    output-suffix = "midi-1"
+  }
   \score {
     \unfoldRepeats
 %   \articulate
@@ -945,7 +942,9 @@ pianoLHtwo = \relative {
 }
 
 \book {
-  #(define output-suffix "midi-2")
+  \paper {
+    output-suffix = "midi-2"
+  }
   \score {
     \unfoldRepeats
 %   \articulate

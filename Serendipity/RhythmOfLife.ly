@@ -3365,7 +3365,9 @@ wordsThreeSingle = \lyricmode {
 #(set-global-staff-size 18)
 
 \book {
-  #(define output-suffix "repeat")
+  \paper {
+    output-suffix = "repeat"
+  }
   \score {
     <<
       \new ChoirStaff <<
@@ -3434,7 +3436,9 @@ wordsThreeSingle = \lyricmode {
 #(set-global-staff-size 19)
 
 \book {
-  #(define output-suffix "repeat-sep")
+  \paper {
+    output-suffix = "repeat-sep"
+  }
   \score {
     <<
       \new ChoirStaff <<
@@ -3535,7 +3539,9 @@ wordsThreeSingle = \lyricmode {
 }
 
 \book {
-  #(define output-suffix "repeat-sep-sop")
+  \paper {
+    output-suffix = "repeat-sep-sop"
+  }
   \score {
     <<
       \new ChoirStaff <<
@@ -3639,7 +3645,9 @@ wordsThreeSingle = \lyricmode {
 }
 
 \book {
-  #(define output-suffix "repeat-sep-alto")
+  \paper {
+    output-suffix = "repeat-sep-alto"
+  }
   \score {
     <<
       \new ChoirStaff <<
@@ -3743,7 +3751,9 @@ wordsThreeSingle = \lyricmode {
 }
 
 \book {
-  #(define output-suffix "repeat-sep-tenor")
+  \paper {
+    output-suffix = "repeat-sep-tenor"
+  }
   \score {
     <<
       \new ChoirStaff <<
@@ -3847,7 +3857,9 @@ wordsThreeSingle = \lyricmode {
 }
 
 \book {
-  #(define output-suffix "repeat-sep-bass")
+  \paper {
+    output-suffix = "repeat-sep-bass"
+  }
   \score {
     <<
       \new ChoirStaff <<
@@ -3951,7 +3963,9 @@ wordsThreeSingle = \lyricmode {
 }
 
 \book {
-  #(define output-suffix "acc")
+  \paper {
+    output-suffix = "acc"
+  }
   \score {
     <<
       \new PianoStaff \with {
@@ -3995,7 +4009,9 @@ wordsThreeSingle = \lyricmode {
 #(set-global-staff-size 20)
 
 \book {
-  #(define output-suffix "single")
+  \paper {
+    output-suffix = "single"
+  }
   \score {
     \unfoldRepeats
     <<
@@ -4065,8 +4081,8 @@ wordsThreeSingle = \lyricmode {
 #(set-global-staff-size 20)
 
 \book {
-  #(define output-suffix "singlepage")
   \paper {
+    output-suffix = "singlepage"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -4144,7 +4160,9 @@ wordsThreeSingle = \lyricmode {
 #(set-global-staff-size 19)
 
 \book {
-  #(define output-suffix "single-sep")
+  \paper {
+    output-suffix = "single-sep"
+  }
   \score {
     \unfoldRepeats
     <<
@@ -4244,8 +4262,8 @@ wordsThreeSingle = \lyricmode {
 }
 
 \book {
-  #(define output-suffix "singlepage-sep")
   \paper {
+    output-suffix = "singlepage-sep"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -4353,8 +4371,8 @@ wordsThreeSingle = \lyricmode {
 }
 
 \book {
-  #(define output-suffix "singlepage-sep-sop")
   \paper {
+    output-suffix = "singlepage-sep-sop"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -4465,8 +4483,8 @@ wordsThreeSingle = \lyricmode {
 }
 
 \book {
-  #(define output-suffix "singlepage-sep-bass")
   \paper {
+    output-suffix = "singlepage-sep-bass"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -4577,7 +4595,9 @@ wordsThreeSingle = \lyricmode {
 }
 
 \book {
-  #(define output-suffix "midi-sop")
+  \paper {
+    output-suffix = "midi-sop"
+  }
   \score {
     \unfoldRepeats
     <<
@@ -4658,7 +4678,9 @@ wordsThreeSingle = \lyricmode {
 }
 
 \book {
-  #(define output-suffix "midi-alto")
+  \paper {
+    output-suffix = "midi-alto"
+  }
   \score {
     \unfoldRepeats
     <<
@@ -4740,7 +4762,9 @@ wordsThreeSingle = \lyricmode {
 }
 
 \book {
-  #(define output-suffix "midi-tenor")
+  \paper {
+    output-suffix = "midi-tenor"
+  }
   \score {
     \unfoldRepeats
     <<
@@ -4822,7 +4846,9 @@ wordsThreeSingle = \lyricmode {
 }
 
 \book {
-  #(define output-suffix "midi-bass")
+  \paper {
+    output-suffix = "midi-bass"
+  }
   \score {
     \unfoldRepeats
     <<

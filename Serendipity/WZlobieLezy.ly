@@ -608,7 +608,9 @@ wordsBassMidi  = \wordsBassPlMidi
 #(set-global-staff-size 20)
 
 \book {
-  \bookOutputSuffix "single-pl"
+  \paper {
+    output-suffix = "pl-single"
+  }
   \score {
     <<
       <<
@@ -721,7 +723,9 @@ wordsBassMidi  = \wordsBassPlMidi
 #(set-global-staff-size 18)
 
 \book {
-  \bookOutputSuffix "single-noacc-pl"
+  \paper {
+    output-suffix = "pl-single-noacc"
+  }
   \score {
     <<
       <<
@@ -834,8 +838,8 @@ wordsBassMidi  = \wordsBassPlMidi
 #(set-global-staff-size 20)
 
 \book {
-  \bookOutputSuffix "singlepage-noacc-pl"
   \paper {
+    output-suffix = "pl-singlepage-noacc"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -957,8 +961,8 @@ wordsBassMidi  = \wordsBassPlMidi
 #(set-global-staff-size 20)
 
 \book {
-  \bookOutputSuffix "singlepage-noacc-sop-pl"
   \paper {
+    output-suffix = "pl-singlepage-noacc-sop"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -1062,8 +1066,8 @@ wordsBassMidi  = \wordsBassPlMidi
 #(set-global-staff-size 20)
 
 \book {
-  \bookOutputSuffix "singlepage-noacc-bass-pl"
   \paper {
+    output-suffix = "pl-singlepage-noacc-bass"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -1167,8 +1171,8 @@ wordsBassMidi  = \wordsBassPlMidi
 #(set-global-staff-size 20)
 
 \book {
-  \bookOutputSuffix "singlepage-noacc-alto-pl"
   \paper {
+    output-suffix = "pl-singlepage-noacc-alto"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -1272,8 +1276,8 @@ wordsBassMidi  = \wordsBassPlMidi
 #(set-global-staff-size 20)
 
 \book {
-  \bookOutputSuffix "singlepage-noacc-tenor-pl"
   \paper {
+    output-suffix = "pl-singlepage-noacc-tenor"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -1375,7 +1379,9 @@ wordsBassMidi  = \wordsBassPlMidi
 }
 
 \book {
-  \bookOutputSuffix "midi-sop-pl"
+  \paper {
+    output-suffix = "pl-midi-sop"
+  }
   \score {
 %   \articulate
     <<
@@ -1462,7 +1468,9 @@ wordsBassMidi  = \wordsBassPlMidi
 }
 
 \book {
-  \bookOutputSuffix "midi-alto-pl"
+  \paper {
+    output-suffix = "pl-midi-alto"
+  }
   \score {
 %   \articulate
     <<
@@ -1549,7 +1557,9 @@ wordsBassMidi  = \wordsBassPlMidi
 }
 
 \book {
-  \bookOutputSuffix "midi--tenor-pl"
+  \paper {
+    output-suffix = "pl-midi--tenor"
+  }
   \score {
 %   \articulate
     <<
@@ -1636,7 +1646,9 @@ wordsBassMidi  = \wordsBassPlMidi
 }
 
 \book {
-  \bookOutputSuffix "midi-bass-pl"
+  \paper {
+    output-suffix = "pl-midi-bass"
+  }
   \score {
 %   \articulate
     <<
@@ -1740,7 +1752,9 @@ wordsBassMidi  = \wordsBassEnMidi
 #(set-global-staff-size 20)
 
 \book {
-  \bookOutputSuffix "single-en"
+  \paper {
+    output-suffix = "en-single"
+  }
   \score {
     <<
       <<
@@ -1853,7 +1867,9 @@ wordsBassMidi  = \wordsBassEnMidi
 #(set-global-staff-size 18)
 
 \book {
-  \bookOutputSuffix "single-noacc-en"
+  \paper {
+    output-suffix = "en-single-noacc"
+  }
   \score {
     <<
       <<
@@ -1966,8 +1982,8 @@ wordsBassMidi  = \wordsBassEnMidi
 #(set-global-staff-size 20)
 
 \book {
-  \bookOutputSuffix "singlepage-noacc-en"
   \paper {
+    output-suffix = "en-singlepage-noacc"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -2089,8 +2105,8 @@ wordsBassMidi  = \wordsBassEnMidi
 #(set-global-staff-size 20)
 
 \book {
-  \bookOutputSuffix "singlepage-noacc-sop-en"
   \paper {
+    output-suffix = "en-singlepage-noacc-sop"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -2194,8 +2210,8 @@ wordsBassMidi  = \wordsBassEnMidi
 #(set-global-staff-size 20)
 
 \book {
-  \bookOutputSuffix "singlepage-noacc-bass-en"
   \paper {
+    output-suffix = "en-singlepage-noacc-bass"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -2299,8 +2315,8 @@ wordsBassMidi  = \wordsBassEnMidi
 #(set-global-staff-size 20)
 
 \book {
-  \bookOutputSuffix "singlepage-noacc-alto-en"
   \paper {
+    output-suffix = "en-singlepage-noacc-alto"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -2404,8 +2420,8 @@ wordsBassMidi  = \wordsBassEnMidi
 #(set-global-staff-size 20)
 
 \book {
-  \bookOutputSuffix "singlepage-noacc-tenor-en"
   \paper {
+    output-suffix = "en-singlepage-noacc-tenor"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -2507,7 +2523,9 @@ wordsBassMidi  = \wordsBassEnMidi
 }
 
 \book {
-  \bookOutputSuffix "midi-sop-en"
+  \paper {
+    output-suffix = "en-midi-sop"
+  }
   \score {
 %   \articulate
     <<
@@ -2594,7 +2612,9 @@ wordsBassMidi  = \wordsBassEnMidi
 }
 
 \book {
-  \bookOutputSuffix "midi-alto-en"
+  \paper {
+    output-suffix = "en-midi-alto"
+  }
   \score {
 %   \articulate
     <<
@@ -2681,7 +2701,9 @@ wordsBassMidi  = \wordsBassEnMidi
 }
 
 \book {
-  \bookOutputSuffix "midi--tenor-en"
+  \paper {
+    output-suffix = "en-midi--tenor"
+  }
   \score {
 %   \articulate
     <<
@@ -2768,7 +2790,9 @@ wordsBassMidi  = \wordsBassEnMidi
 }
 
 \book {
-  \bookOutputSuffix "midi-bass-en"
+  \paper {
+    output-suffix = "en-midi-bass"
+  }
   \score {
 %   \articulate
     <<

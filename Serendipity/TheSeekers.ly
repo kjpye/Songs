@@ -351,7 +351,9 @@ pianoLHtwo = \relative {
 }
 
 \book {
-  #(define output-suffix "repeat")
+  \paper {
+    output-suffix = "repeat"
+  }
   \score {
     <<
       <<
@@ -399,7 +401,9 @@ pianoLHtwo = \relative {
 }
 
 \book {
-  #(define output-suffix "single")
+  \paper {
+    output-suffix = "single"
+  }
   \score {
     \unfoldRepeats
     <<
@@ -444,8 +448,8 @@ pianoLHtwo = \relative {
 
 
 \book {
-  #(define output-suffix "singlepage")
   \paper {
+    output-suffix = "singlepage"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -497,7 +501,9 @@ pianoLHtwo = \relative {
 }
 
 \book {
-  #(define output-suffix "midi")
+  \paper {
+    output-suffix = "midi"
+  }
   \score {
     \unfoldRepeats
 %   \articulate

@@ -195,7 +195,9 @@ wordsMidi = \wordsMidiDe
 #(set-global-staff-size 18)
 
 \book {
-  \bookOutputSuffix "repeat-de"
+  \paper {
+    output-suffix = "de-repeat"
+  }
 %  \paper {
 %    top-margin = 0
 %    left-margin = 7
@@ -321,7 +323,9 @@ wordsMidi = \wordsMidiDe
 #(set-global-staff-size 18)
 
 \book {
-  \bookOutputSuffix "single-de"
+  \paper {
+    output-suffix = "de-single"
+  }
 %  \paper {
 %    top-margin = 0
 %    left-margin = 7
@@ -443,7 +447,9 @@ wordsMidi = \wordsMidiDe
 #(set-global-staff-size 18)
 
 \book {
-  \bookOutputSuffix "singlepage-de"
+  \paper {
+    output-suffix = "de-singlepage"
+  }
   \paper {
     top-margin = 0
     left-margin = 7
@@ -565,7 +571,9 @@ wordsMidi = \wordsMidiDe
 #(set-global-staff-size 18)
 
 \book {
-  \bookOutputSuffix "singlepage-sop-de"
+  \paper {
+    output-suffix = "de-singlepage-sop"
+  }
   \paper {
     top-margin = 0
     left-margin = 7
@@ -692,7 +700,9 @@ wordsMidi = \wordsMidiDe
 #(set-global-staff-size 18)
 
 \book {
-  \bookOutputSuffix "singlepage-alto-de"
+  \paper {
+    output-suffix = "de-singlepage-alto"
+  }
   \paper {
     top-margin = 0
     left-margin = 7
@@ -819,7 +829,9 @@ wordsMidi = \wordsMidiDe
 #(set-global-staff-size 18)
 
 \book {
-  \bookOutputSuffix "singlepage-tenor-de"
+  \paper {
+    output-suffix = "de-singlepage-tenor"
+  }
   \paper {
     top-margin = 0
     left-margin = 7
@@ -946,8 +958,8 @@ wordsMidi = \wordsMidiDe
 #(set-global-staff-size 18)
 
 \book {
-  \bookOutputSuffix "singlepage-bass-de"
   \paper {
+    output-suffix = "de-singlepage-bass"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -1071,7 +1083,9 @@ wordsMidi = \wordsMidiDe
 }
 
 \book {
-  \bookOutputSuffix "midi-de"
+  \paper {
+    output-suffix = "de-midi"
+  }
   \score {
    \unfoldRepeats
 %   \articulate
@@ -1167,7 +1181,9 @@ wordsMidi = \wordsMidiEn
 #(set-global-staff-size 18)
 
 \book {
-  \bookOutputSuffix "repeat-en"
+  \paper {
+    output-suffix = "en-repeat"
+  }
 %  \paper {
 %    top-margin = 0
 %    left-margin = 7
@@ -1293,16 +1309,9 @@ wordsMidi = \wordsMidiEn
 #(set-global-staff-size 18)
 
 \book {
-  \bookOutputSuffix "single-en"
-%  \paper {
-%    top-margin = 0
-%    left-margin = 7
-%    right-margin = 1
-%    paper-width = 190\mm
-%    page-breaking = #ly:one-page-breaking
-%    system-system-spacing.basic-distance = #15
-%    system-separator-markup = \slashSeparator
-%  }
+  \paper {
+    output-suffix = "en-single"
+  }
   \score {
    \unfoldRepeats
 %   \articulate
@@ -1415,8 +1424,8 @@ wordsMidi = \wordsMidiEn
 #(set-global-staff-size 18)
 
 \book {
-  \bookOutputSuffix "singlepage-en"
   \paper {
+    output-suffix = "en-singlepage"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -1537,8 +1546,8 @@ wordsMidi = \wordsMidiEn
 #(set-global-staff-size 18)
 
 \book {
-  \bookOutputSuffix "singlepage-sop-en"
   \paper {
+    output-suffix = "en-singlepage-sop"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -1664,8 +1673,8 @@ wordsMidi = \wordsMidiEn
 #(set-global-staff-size 18)
 
 \book {
-  \bookOutputSuffix "singlepage-alto-en"
   \paper {
+    output-suffix = "en-singlepage-alto"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -1791,8 +1800,8 @@ wordsMidi = \wordsMidiEn
 #(set-global-staff-size 18)
 
 \book {
-  \bookOutputSuffix "singlepage-tenor-en"
   \paper {
+    output-suffix = "en-singlepage-tenor"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -1918,8 +1927,8 @@ wordsMidi = \wordsMidiEn
 #(set-global-staff-size 18)
 
 \book {
-  \bookOutputSuffix "singlepage-bass-en"
   \paper {
+    output-suffix = "en-singlepage-bass"
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -2043,7 +2052,9 @@ wordsMidi = \wordsMidiEn
 }
 
 \book {
-  \bookOutputSuffix "midi-en"
+  \paper {
+    output-suffix = "en-midi"
+  }
   \score {
    \unfoldRepeats
 %   \articulate
