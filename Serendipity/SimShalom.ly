@@ -322,7 +322,9 @@ pianoLHtwo = \relative {
 }
 
 \book {
-  \bookOutputSuffix "single"
+  \paper {
+    output-suffix = "single"
+  }
   \score {
     <<
       <<
@@ -379,7 +381,9 @@ pianoLHtwo = \relative {
 }
 
 \book {
-  \bookOutputSuffix "singlepage"
+  \paper {
+    output-suffix = "singlepage"
+  }
   \paper {
     top-margin = 0
     left-margin = 7
@@ -445,7 +449,9 @@ pianoLHtwo = \relative {
 }
 
 \book {
-  \bookOutputSuffix "midi-1"
+  \paper {
+    output-suffix = "midi-1"
+  }
   \score {
 %   \articulate
     <<
@@ -491,7 +497,9 @@ pianoLHtwo = \relative {
 }
 
 \book {
-  \bookOutputSuffix "midi-2"
+  \paper {
+    output-suffix = "midi-2"
+  }
   \score {
 %   \articulate
     <<
