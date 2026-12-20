@@ -1,4 +1,4 @@
-\version "2.14.2"
+\version "2.27.6"
 
 \header {
   title = "Rolling Home"
@@ -36,7 +36,7 @@ soprano = \relative c' {
   b4 r b8 cis
   d4. fis,8 g a
   cis8 b r4 cis8. b16
-  a4 ~ \times 2/3 {a8 e(fis)} \times 2/3 {g8(fis) e}
+  a4 ~ \tuplet 3/2 {a8 e(fis)} \tuplet 3/2 {g8(fis) e}
   d2.
 }
 
@@ -59,7 +59,7 @@ bass = \relative c {
 }
 
 verseOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Call all hands to man the caps- tan,
   See the ca- ble run down clear,
   heave a- way, and with a will, boys,
@@ -75,7 +75,7 @@ verseOne = \lyricmode {
 }
 
 verseTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   Up a- loft a- mid the rigg- ing,
 Blows the loud ex- ult- ing gale,
 Like a bird's wide out- stretched pin- ions
@@ -87,7 +87,7 @@ In the land to which you go,
 }
 
 verseThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Man- y thou- sand miles be- hind us,
   man- y thou- sand miles be- fore,
   Anc- ient o- cena heaves to waft us
@@ -108,13 +108,13 @@ verseThree = \lyricmode {
 %      \new Voice = "alto" { \voiceTwo \alto }
     >>
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "soprano" \verseOne
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "soprano" \verseTwo
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "soprano" \verseThree
 %    \new Staff \with {
 %      midiInstrument = "choir aahs"

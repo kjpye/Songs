@@ -1,4 +1,4 @@
-\version "2.13.53"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -101,7 +101,7 @@ bassmusic = \relative c {
 }
 
 verseone = \lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   O lit -- tle town of Beth -- le -- hem,
   How still we see thee lie!
   A -- bove thy deep and dream -- less sleep
@@ -113,7 +113,7 @@ verseone = \lyricmode {
 }
 
 versetwo = \lyricmode {
-  \set stanza = "2. "
+  \stanza "2. "
   O morn -- ing stars, to -- geth -- _ er
   Pro -- claim the ho -- ly birth,
   And prais -- es sing to God the King,
@@ -125,7 +125,7 @@ versetwo = \lyricmode {
 }
 
 versethree = \lyricmode {
-  \set stanza = "3. "
+  \stanza "3. "
   How si -- lent -- ly, how si -- lent -- ly,
   The won -- drous gift is giv'n!
   So God im -- parts to hu -- man hearts
@@ -137,7 +137,7 @@ versethree = \lyricmode {
 }
 
 versefour = \lyricmode {
-  \set stanza = "4. "
+  \stanza "4. "
   O ho -- ly Child of Beth -- le -- hem,
   Des -- cend to us, we pray;
   Cast out our sin, and en -- ter in,
@@ -181,7 +181,7 @@ versefour = \lyricmode {
       \context {
                                 % a little smaller so lyrics
                                 % can be closer to the staff
-        \Staff \override VerticalAxisGroup #'minimum-Y-extent = #'(-3 . 3)
+        \Staff \override VerticalAxisGroup.minimum-Y-extent = #'(-3 . 3)
       }
     }
 
@@ -194,10 +194,7 @@ versefour = \lyricmode {
         \Voice
         \consists "Staff_performer"
       }
-      \context {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 80 4)
-      }
+      \tempo 4 = 80
     }
   }
 }

@@ -1,4 +1,4 @@
-\version "2.18.2"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -144,7 +144,7 @@ bassMusic = \relative c {
 }
 
 firstverse = \lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   The cam- els that bore the Wise Men Three
   That star ry win- ter night
   _ Fol- lowed, sway- ing si- lent- ly
@@ -171,7 +171,7 @@ Mfirstverse =\lyricmode {
 }
 
 secondverse = \lyricmode {
-  \set stanza = "2. "
+  \stanza "2. "
   They car- ried the Kings through field and wood
   Of ced- ar, pine and fir,
   _ Bring- ing gifts to One so good
@@ -186,7 +186,7 @@ Msecondverse = \lyricmode {
 }
 
 thirdverse = \lyricmode {
-  \set stanza = "3. "
+  \stanza "3. "
   They knelt, _ be- side the new born Child
   While an- ges sang a- bove,
   And saw with- in the man- ger mild
@@ -242,7 +242,7 @@ Mthirdverse = \lyricmode {
       \context {
 				% a little smaller so lyrics
 				% can be closer to the staff
-	\Staff \override VerticalAxisGroup #'minimum-Y-extent = #'(-3 . 3)
+	\Staff \override VerticalAxisGroup.minimum-Y-extent = #'(-3 . 3)
       }
     }
   }

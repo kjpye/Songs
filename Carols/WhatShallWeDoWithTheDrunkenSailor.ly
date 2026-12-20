@@ -1,4 +1,4 @@
-\version "2.14.2"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -36,7 +36,7 @@ soprano = \relative c'' {
 }
 
 verseOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   What _ shall we do _ with the drun- _ ken sai- lor,
   What _ shall we do _ with the drun- _ ken sai- lor,
   What _ shall we do _ with the drun- _ ken sai- lor
@@ -50,7 +50,7 @@ verseOne = \lyricmode {
 }
 
 verseTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   Give him five _ su- gars in a cap- _ pu- cin- o
   Give him five _ su- gars in a cap- _ pu- cin- o
   Give him five _ su- gars in a cap- _ pu- cin- o
@@ -58,7 +58,7 @@ verseTwo = \lyricmode {
 }
 
 verseThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Bring _ him _ round _ with a Blood- _ y Mar- y
   Bring _ him _ round _ with a Blood- _ y Mar- y
   Bring _ him _ round _ with a Blood- _ y Mar- y
@@ -66,7 +66,7 @@ verseThree = \lyricmode {
 }
 
 verseFour = \lyricmode {
-  \set stanza = "4."
+  \stanza "4."
   Put him in a long _ boat _ 'til he gets sob- er
   Put him in a long _ boat _ 'til he gets sob- er
   Put him in a long _ boat _ 'til he gets sob- er
@@ -124,16 +124,16 @@ allwords = \lyricmode {
       \new Voice = "soprano" { \voiceOne \soprano }
     >>
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "soprano" \verseOne
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "soprano" \verseTwo
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "soprano" \verseThree
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "soprano" \verseFour
   >>
   \layout { }
@@ -148,7 +148,7 @@ allwords = \lyricmode {
       \new Voice = "soprano" { \voiceOne \unfoldRepeats \soprano }
     >>
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "soprano" \allwords
   >>
   \midi { }

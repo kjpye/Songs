@@ -1,4 +1,4 @@
-\version "2.13.53"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -25,7 +25,7 @@ melodyA = \relative c'' {
 }
 
 melodyB = \relative c'' {
-  gis2^\markup{\musicglyph #"scripts.segno"} gis8 fis e cis
+  gis2^\markup{\musicglyph "scripts.segno"} gis8 fis e cis
   e4.(cis8) e2
   fis8 fis4 e8 fis4. e8
   gis4 b cis8(b ~ b4)
@@ -44,7 +44,7 @@ melodyC = \relative c' {
   fis'4. e8 fis4 g8(fis)
   e4.(cis8) e4 a
   gis4. e8 gis8(fis4) e8
-  e1-\markup{D.S. \musicglyph #"scripts.segno" last time}
+  e1-\markup{D.S. \musicglyph "scripts.segno" last time}
 }
 
 accTrebleA = \relative c' {
@@ -205,7 +205,7 @@ refrain =\lyricmode {
 }
 
 firstverse = \lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   Down in a lone- ly man- ger,
   The hum- ble Christ was born,
   And God sent out sal- va- tion
@@ -213,7 +213,7 @@ firstverse = \lyricmode {
 }
 
 secondverse = \lyricmode {
-  \set stanza = "2. "
+  \stanza "2. "
   While shep- herds kept their watch, ""
   O'er si- lent flocks by night,
   Be hold! through- out the heav- ens

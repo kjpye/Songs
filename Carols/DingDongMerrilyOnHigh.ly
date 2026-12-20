@@ -1,4 +1,4 @@
-\version "2.19.82"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -127,7 +127,7 @@ bass= \relative c {
 }
 
 wordsOneA = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Ding dong! mer- ri- ly on high
   in heav'n the bells are ring- ing:
   Glo- __ ri- a, Ho- san- na in ex- cel- sis!
@@ -139,7 +139,7 @@ wordsOneB = \lyricmode {
 }
 
 wordsTwoA = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   E'en so here be- low, be- low,
   let stee- ple bells be swung- en,
 }
@@ -150,7 +150,7 @@ wordsTwoB = \lyricmode {
 }
 
 wordsThreeA = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Pray you, du- ti- ful- ly prime
   you mat- in chime, ye ring- ers;
 }

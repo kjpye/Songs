@@ -1,4 +1,4 @@
-\version "2.14.2"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -162,13 +162,13 @@ bass = \relative c {
 }
 
 verseOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Look a- head, look a- stern, _ Look the wea- ther in the lee.
   Blow high, Blow low, And so sailed we
   {
-    \override LyricText #'color = #(x11-color 'blue)
+    \override LyricText.color = #(x11-color 'blue)
     I see a wreck to wind- ward and a lof- ty ship to lee
-    \override LyricText #'color = #(x11-color 'black)
+    \override LyricText.color = #(x11-color 'black)
   }
   A sail- ing down a- long the coasts of High Bar- bar- y.
   O _
@@ -182,17 +182,17 @@ MverseOne = \lyricmode {
 }
 
 verseTwo = \lyricmode {
-    \set stanza = "2."
+    \stanza "2."
   {
-    \override LyricText #'color = #(x11-color 'blue)
+    \override LyricText.color = #(x11-color 'blue)
     O _ are you a pi- rate or a man- o- war cried we.
-    \override LyricText #'color = #(x11-color 'black)
+    \override LyricText.color = #(x11-color 'black)
   }
   Blow high, Blow low, And so sailed we
   {
-    \override LyricText #'color = #(x11-color 'red)
+    \override LyricText.color = #(x11-color 'red)
     O no! I'm not a pi- rate but a man- o- war, cried he.
-    \override LyricText #'color = #(x11-color 'black)
+    \override LyricText.color = #(x11-color 'black)
   }
   A sail- ing down a- long the coasts of High Bar- bar- y.
   We'll _ 
@@ -206,17 +206,17 @@ MverseTwo = \lyricmode {
 }
 
 verseThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   {
-    \override LyricText #'color = #(x11-color 'blue)
+    \override LyricText.color = #(x11-color 'blue)
     We'll _ back up our top- _ sails and heave our ves- sel to;
-    \override LyricText #'color = #(x11-color 'black)
+    \override LyricText.color = #(x11-color 'black)
   }
   Blow high, Blow low, And so sailed we
   {
-    \override LyricText #'color = #(x11-color 'blue)
+    \override LyricText.color = #(x11-color 'blue)
     For we have got some let- ters to be car- ried home by you,
-    \override LyricText #'color = #(x11-color 'black)
+    \override LyricText.color = #(x11-color 'black)
   }
   A sail- ing down a- long the coasts of High Bar- bar- y.
   For _
@@ -230,14 +230,14 @@ MverseThree = \lyricmode {
 }
 
 verseFour = \lyricmode {
-  \set stanza = "4."
-  \override LyricText #'color = #(x11-color 'red)
+  \stanza "4."
+  \override LyricText.color = #(x11-color 'red)
   For _ broad- side to broad- side they _ fought all on the main
-  \override LyricText #'color = #(x11-color 'black)
+  \override LyricText.color = #(x11-color 'black)
   Blow high, Blow low, And so sailed we
-  \override LyricText #'color = #(x11-color 'red)
+  \override LyricText.color = #(x11-color 'red)
   Un- til at last the fri- gate shot the pi- rate's mast a- way
-  \override LyricText #'color = #(x11-color 'black)
+  \override LyricText.color = #(x11-color 'black)
   A sail- ing down a- long the coasts of High Bar- bar- y.
   For _
 }
@@ -250,14 +250,14 @@ MverseFour = \lyricmode {
 }
 
 verseFive = \lyricmode {
-  \set stanza = "5."
-  \override LyricText #'color = #(x11-color 'red)
+  \stanza "5."
+  \override LyricText.color = #(x11-color 'red)
   For _ quart- ters! For Quart- _ ers! the sau- cy pi- rates cried,
-  \override LyricText #'color = #(x11-color 'black)
+  \override LyricText.color = #(x11-color 'black)
   Blow high, Blow low, And so sailed we
-  \override LyricText #'color = #(x11-color 'blue)
+  \override LyricText.color = #(x11-color 'blue)
   The quart- ers that we showed them was to sink them in the tide.
-  \override LyricText #'color = #(x11-color 'black)
+  \override LyricText.color = #(x11-color 'black)
   A sail- ing down a- long the coasts of High Bar- bar- y.
   With _
 }
@@ -270,24 +270,24 @@ MverseFive = \lyricmode {
 }
 
 verseSix = \lyricmode {
-  \set stanza = "6."
+  \stanza "6."
   "(Instrumental)" _ _ _ _ _
 }
 
 verseSeven = \lyricmode {
-  \set stanza = "7."
-  \override LyricText #'color = #(x11-color 'blue)
+  \stanza "7."
+  \override LyricText.color = #(x11-color 'blue)
   With _ cut- lass and gun, _ O we fought for ho- urs three.
-  \override LyricText #'color = #(x11-color 'black)
+  \override LyricText.color = #(x11-color 'black)
   Blow high, Blow low, And so sailed we
-  \override LyricText #'color = #(x11-color 'red)
+  \override LyricText.color = #(x11-color 'red)
   The ship it was our cof- fin and our grave it was the sea.
-  \override LyricText #'color = #(x11-color 'black)
+  \override LyricText.color = #(x11-color 'black)
   A sail- ing down a- long the coasts of High Bar- bar- y.
 }
 
 verseEight = \lyricmode {
-  \set stanza = "8."
+  \stanza "8."
   With _ cut- lass and gun, _ O we fought for ho- urs three.
   Blow high, Blow low, And so sailed we
   The ship it was their/our cof- fin and their/our grave it was the sea.
@@ -318,7 +318,7 @@ MverseSeven = \lyricmode {
       \new Voice = "alto" { \unfoldRepeats\alto }
     >>
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "soprano" { \MverseOne \MverseTwo \MverseThree \MverseFour \MverseFive \MverseFive \MverseSix \MverseSeven \MverseSeven }
     \new Staff \with {
       midiInstrument = "oboe"
@@ -345,28 +345,28 @@ MverseSeven = \lyricmode {
       \new Voice = "alto" { \voiceTwo \alto }
     >>
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "soprano" \verseOne
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "soprano" \verseTwo
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "soprano" \verseThree
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "soprano" \verseFour
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "soprano" \verseFive
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "soprano" \verseSix
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "soprano" \verseSeven
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "soprano" \verseEight
     \new Staff \with {
       midiInstrument = "choir aahs"

@@ -1,5 +1,5 @@
 \include "english.ly"
-\version "2.13.53"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -15,50 +15,50 @@ global= {
 cantusMusicChorus = \relative a' {
   \time 5/4
   a4^\markup{\bold Chorus} a g a8 b c4 
-  \override Staff.TimeSignature #'style = #'()
+  \override Staff.TimeSignature.style = #'numbered
   \time 4/4
   c8 b4 a8 g4 g | 
   g a b4. a8 
   \time 5/4
   g4 a8 b4 a8 g4 a
-  \bar ":|"
+  \bar ":|."
 }
 
 altusMusicChorus = \relative c' {
   \time 5/4
   e4 e e f8 g g4 
-  \override Staff.TimeSignature #'style = #'()
+  \override Staff.TimeSignature.style = #'numbered
   \time 4/4
   g8 g4 a8 e4 e | e e g4. a8 
   \time 5/4
   e4 d8 d4 g8 d4 e 
-  \bar ":|"
+  \bar ":|."
 }
 
 tenorMusicChorus = \relative c' {
   \time 5/4
   c4 c b c8 d e4 
-  \override Staff.TimeSignature #'style = #'()
+  \override Staff.TimeSignature.style = #'numbered
   \time 4/4
   e8 d4 c8 b4 b | b c d4. c8 
   \time 5/4
   b4 c8 d4 c8 b4 c 
-  \bar ":|"
+  \bar ":|."
 }
 
 bassusMusicChorus = \relative c {
   \time 5/4
   a4 a e' e8 d c4
-  \override Staff.TimeSignature #'style = #'()
+  \override Staff.TimeSignature.style = #'numbered
   \time 4/4
   a8 d4 d8 e4 e | e c g4. g8
   \time 5/4
   e4 g8 g4 g8 e4 a
-  \bar ":|"
+  \bar ":|."
 }
 
 altusMusicVerse = \relative a' {
-  \override Staff.TimeSignature #'style = #'()
+  \override Staff.TimeSignature.style = #'numbered
   \time 4/4
   a8^\markup{Solo} a g a c b a4 | a8 f e f d4 d |
   d8 d f d f g a4 | c8 a b c a4 a
@@ -66,7 +66,7 @@ altusMusicVerse = \relative a' {
 }
 
 bassusMusicVerse = \relative c {
-  \override Staff.TimeSignature #'style = #'()
+  \override Staff.TimeSignature.style = #'numbered
   \time 4/4
   a8^\markup{Solo} e' e d c b a4 | b8 c b a g4 e |
   a8 c b c d b g4 | c8 a g b a4 a
@@ -86,25 +86,25 @@ wordsChorus = \lyricmode {
 }
 
 wordsVerseA = \lyricmode {
-  \set stanza = "Female Solo 1."
+  \stanza "Female Solo 1."
   Tem- pus ad- est gra- ti- ae, Hoc quod op- ta- ba- mus
   Car- mi- na lae- ti- ti- ae De- vo- te red- da- mus.
 }
 
 wordsVerseB = \lyricmode {
-  \set stanza = "Male Solo 2."
+  \stanza "Male Solo 2."
   De- us ho- mo fac- tus est, na- tu- ra mi- ran- te
   Mun- dus re- no- va- tus est a Chri- sto reg- nan- te.
 }
 
 wordsVerseC = \lyricmode {
-  \set stanza = "Female Solo 3."
+  \stanza "Female Solo 3."
   Eze- chi- e- lis por- \skip 8 ta clau- sa per- tran- si- tur
   Un- de lux est or- \skip 8 ta Sa- lus in- ve- ni- tur.
 }
 
 wordsVerseD = \lyricmode {
-  \set stanza = "Male Solo 4."
+  \stanza "Male Solo 4."
   Er- go nos- tra con- ci- o Psal- lat iam in lus- tro
   Be- ne- di- cat Do- mi- no Sa- lus Re- gi nos- tro.
 }
@@ -161,10 +161,10 @@ MwordsVerseD = \lyricmode {
 
       >>
 
-      \lyricsto "cantus" \context Lyrics = chorusLyricsA { \wordsChorus \wordsVerseA }
-      \lyricsto "cantus" \context Lyrics = chorusLyricsB { _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \wordsVerseB }
-      \lyricsto "cantus" \context Lyrics = chorusLyricsC { _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \wordsVerseC }
-      \lyricsto "cantus" \context Lyrics = chorusLyricsD { _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \wordsVerseD }
+      \context Lyrics = chorusLyricsA \lyricsto "cantus" { \wordsChorus \wordsVerseA }
+      \context Lyrics = chorusLyricsB \lyricsto "cantus" { _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \wordsVerseB }
+      \context Lyrics = chorusLyricsC \lyricsto "cantus" { _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \wordsVerseC }
+      \context Lyrics = chorusLyricsD \lyricsto "cantus" { _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \wordsVerseD }
 
     >>
 
@@ -288,10 +288,7 @@ MwordsVerseD = \lyricmode {
     >>
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 90 4)
-      }
+    \tempo 4 = 90
     }
   }
   }

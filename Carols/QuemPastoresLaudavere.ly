@@ -1,4 +1,4 @@
-\version "2.13.53"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -41,7 +41,7 @@ bassMusic = \relative c {
 }
 
 firstverse =\lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   Shep- herds came, their prai- ses bring- ing,
   Who had heard the an- gels sing- ing,
   'Far from you be fear un- ru- ly,
@@ -49,7 +49,7 @@ firstverse =\lyricmode {
 }
 
 secondverse = \lyricmode {
-  \set stanza = "2. "
+  \stanza "2. "
   Sa- ges, whom a star had gui- ded,
   In- cense, gold and myrrh pro- vid- ed,
   Made their sac- ri- fi- ces du- ly
@@ -57,7 +57,7 @@ secondverse = \lyricmode {
 }
 
 thirdverse = \lyricmode {
-  \set stanza = "3. "
+  \stanza "3. "
   Je- sus, born the King of hea- ven,
   Un- to us in mer- cy gi- ven,
   Be un- to Thy me- rit tru- ly
@@ -70,7 +70,7 @@ thirdverse = \lyricmode {
     <<
       \context ChoirStaff <<
 	\context Staff = women <<
-	  #(set-accidental-style 'modern)
+	  \accidentalStyle modern
 	  \context Voice =
 	  sopranos { \set midiInstrument = #"clarinet"
 		     \voiceOne << \global \sopMusic >> }
@@ -102,10 +102,10 @@ thirdverse = \lyricmode {
       \context {
 				% a little smaller so lyrics
 				% can be closer to the staff
-	\Staff \override VerticalAxisGroup #'minimum-Y-extent = #'(-3 . 3)
+	\Staff \override VerticalAxisGroup.minimum-Y-extent = #'(-3 . 3)
       }
-      \context {\RemoveEmptyStaffContext
-		\override VerticalAxisGroup #'remove-first = ##t }
+      \context {\Staff \RemoveEmptyStaves
+		\override VerticalAxisGroup.remove-first = ##t }
     }
   }
   \score { % manually unfold everything for the midi file
@@ -143,10 +143,7 @@ thirdverse = \lyricmode {
 	\Voice
 	\consists "Staff_performer"
       }
-      \context {
-	\Score
-	tempoWholesPerMinute = #(ly:make-moment 144 4)
-      }
+      \tempo 4 = 144
     }
   }
 }

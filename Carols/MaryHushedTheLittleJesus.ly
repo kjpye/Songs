@@ -1,4 +1,4 @@
-\version "2.22.1"
+\version "2.27.6"
 
 \include "articulate.ly"
 
@@ -144,7 +144,7 @@ chorus = \lyricmode {
 verses = 3
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Ma -- ry hushed the lit -- tle Je -- sus,
   Cra -- dled sweet -- ly on her breast;
   Soft -- ly, gent -- ly, 'till His spi -- rit
@@ -152,7 +152,7 @@ wordsOne = \lyricmode {
 }
   
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   Mo -- thers since have rocked their ba -- bies,
   Croon -- ing low, sweet mel -- o -- dies;
   In -- fants fair, and warm, and love -- ly,
@@ -160,7 +160,7 @@ wordsTwo = \lyricmode {
 }
   
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   None who grew to no -- bler man -- hood,
   None who so showed God's own face,
   Je -- sus, lit -- tle hu -- man ba -- by,
@@ -168,19 +168,19 @@ wordsThree = \lyricmode {
 }
   
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Ma" "ry " "hushed " "the " lit "tle " Je "sus, "
   "\nCra" "dled " sweet "ly " "on " "her " "breast; "
   "\nSoft" "ly, " gent "ly, " "'till " "His " spi "rit "
   "\nSank " "at " "last " "to " peace "ful " "rest. "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nMo" "thers " "since " "have " "rocked " "their " ba "bies, "
   "\nCroon" "ing " "low, " "sweet " mel o "dies; "
   "\nIn" "fants " "fair, " "and " "warm, " "and " love "ly, "
   "\nLured " "to " "sleep " "by " lull a "bies. "
 
-  \set stanza = "3."
+  \stanza "3."
   "\nNone " "who " "grew " "to " no "bler " man "hood, "
   "\nNone " "who " "so " "showed " "God's " "own " "face, "
   "\nJe" "sus, " lit "tle " hu "man " ba "by, "

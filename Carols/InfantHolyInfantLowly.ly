@@ -1,4 +1,4 @@
-\version "2.13.53"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -320,7 +320,7 @@ bassmelody = \relative c {
     			% a little smaller so lyrics
        			% can be closer to the staff
       \Staff
-      \override VerticalAxisGroup #'minimum-Y-extent = #'(-3 . 3)
+      \override VerticalAxisGroup.minimum-Y-extent = #'(-3 . 3)
     }
   }
 }

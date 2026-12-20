@@ -1,4 +1,4 @@
-\version "2.14.2"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -68,7 +68,7 @@ all = \relative c'' {
 verseOneSolo = \lyricmode {
   _ _ _ _ _ _ _
   _ _ _ _ _ _ _
-  \set stanza = "1."
+  \stanza "1."
   In South Aus- tra- lia I was born
   heave a- way! Haul a- way!
   In South Aus- tra- lia 'round Cape Horn,
@@ -83,8 +83,8 @@ verseOneSolo = \lyricmode {
 verseTwoSolo = \lyricmode {
   _ _ _ _ _ _ _
   _ _ _ _ _ _ _
-  \set stanza = "2."
-  \override LyricText #'color = #(x11-color 'blue)
+  \stanza "2."
+  \override LyricText.color = #(x11-color 'blue)
   _ When I sailed a- cross the sea
   _ _ _ _ _ _
   My girl said she'd be true to me
@@ -93,8 +93,8 @@ verseTwoSolo = \lyricmode {
 verseThreeSolo = \lyricmode {
   _ _ _ _ _ _ _
   _ _ _ _ _ _ _
-  \set stanza = "3."
-  \override LyricText #'color = #(x11-color 'green)
+  \stanza "3."
+  \override LyricText.color = #(x11-color 'green)
   _ When we lol- loped 'round Cape Horn
   _ _ _ _ _ _
   You'd wish to God you'd never been born
@@ -103,8 +103,8 @@ verseThreeSolo = \lyricmode {
 verseFourSolo = \lyricmode {
   _ _ _ _ _ _ _
   _ _ _ _ _ _ _
-  \set stanza = "4."
-  \override LyricText #'color = #(x11-color 'red)
+  \stanza "4."
+  \override LyricText.color = #(x11-color 'red)
   Wish I was on Aus- tra- lia's Strand
   _ _ _ _ _ _
   With_a glass of whis- ky in my hand
@@ -113,7 +113,7 @@ verseFourSolo = \lyricmode {
 verseFiveSolo = \lyricmode {
   _ _ _ _ _ _ _
   _ _ _ _ _ _ _
-  \set stanza = "5."
+  \stanza "5."
   In South Aus- tra- lia I was born
   _ _ _ _ _ _
   In South Aus- tra- lia round Cape Horn
@@ -190,7 +190,7 @@ allwords = \lyricmode {
       \new Voice = "solo" { \solo }
     >>
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "solo" \verseOneSolo
     \new Lyrics \lyricsto "solo" \verseTwoSolo
     \new Lyrics \lyricsto "solo" \verseThreeSolo
@@ -203,7 +203,7 @@ allwords = \lyricmode {
       \new Voice = "all" { \all }
     >>
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "all" \verseOneAll
   >>
   \layout { }
@@ -218,7 +218,7 @@ allwords = \lyricmode {
       \new Voice = "solo" { \unfoldRepeats \solo }
     >>
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "solo" { \allwords }
     \new Staff \with {
       midiInstrument = "oboe"

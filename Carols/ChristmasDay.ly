@@ -1,4 +1,4 @@
-\version "2.19.80"
+\version "2.27.6"
 
 \header {
   title = "Christmas Day"
@@ -7,7 +7,7 @@
 }
 
 VerseOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   The north wind is tos- sing the leaves,
   the red dust is o- ver the town,
   the spar- rows are un- der the eaves
@@ -15,7 +15,7 @@ VerseOne = \lyricmode {
   as we lift up our voi- ces and sing
   to the Christ child the hea- ven- ly King.
 
-  \set stanza = "2."
+  \stanza "2."
   The tree- ferns in green gul- lies sway,
   the cool streams flow sil- ent- ly by,
   the joy- bells are greet- ing the day,

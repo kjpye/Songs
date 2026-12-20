@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 \include "articulate.ly"
 
@@ -95,7 +95,7 @@ chorusMen = \lyricmode {
 verses = 3
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Deck the halls with boughs of hol -- ly,
   Fa la la la la, la la la la.
   'Tis the sea -- son to be jol -- ly,
@@ -107,7 +107,7 @@ wordsOne = \lyricmode {
 }
   
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   See the blaz -- ing Yule be -- fore us,
   Fa la la la la, la la la la.
   Strike the harp and join the cho -- rus,
@@ -119,7 +119,7 @@ wordsTwo = \lyricmode {
 }
   
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Fast a -- way the old year pass -- es,
   Fa la la la la, la la la la.
   Hail the new, ye lads and lass -- es,
@@ -131,7 +131,7 @@ wordsThree = \lyricmode {
 }
   
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Deck " "the " "halls " "with " "boughs " "of " hol "ly, "
   "\nFa " "la " "la " "la " "la, " "la " "la " "la " "la. "
   "\n'Tis " "the " sea "son " "to " "be " jol "ly, "
@@ -141,7 +141,7 @@ wordsMidi = \lyricmode {
   "\nTroll " "the " an "cient " Yule "tide " car "ol, "
   "\nFa " "la " "la " "la " "la, " "la " "la " "la " "la.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nSee " "the " blaz "ing " "Yule " be "fore " "us, "
   "\nFa " "la " "la " "la " "la, " "la " "la " "la " "la. "
   "\nStrike " "the " "harp " "and " "join " "the " cho "rus, "
@@ -151,7 +151,7 @@ wordsMidi = \lyricmode {
   "\nWhile " "I " "tell " "of " Yule "tide " treas "ure, "
   "\nFa " "la " "la " "la " "la, " "la " "la " "la " "la.\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nFast " a "way " "the " "old " "year " pass "es, "
   "\nFa " "la " "la " "la " "la, " "la " "la " "la " "la. "
   "\nHail " "the " "new, " "ye " "lads " "and " lass "es, "

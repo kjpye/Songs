@@ -1,4 +1,4 @@
-\version "2.13.53"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -172,7 +172,7 @@ bassmusic = \relative c {
 }
 
 verseone = \lyricmode {
-  \set stanza = "Men:"
+  \stanza "Men:"
   We three kings of o- ri- ent are
   bear- ing gifts we tra- verse a- far,
   Field _ and foun- tain, moor and moun- tain,
@@ -180,7 +180,7 @@ verseone = \lyricmode {
 }
 
 versetwo = \lyricmode {
-  \set stanza = "Kevin:"
+  \stanza "Kevin:"
   Born a king on Beth- le- "hem's" plain,
   gold I bring to crown him a- gain,
   king _ for- ev- er, ceas- ing ne- ver,
@@ -188,7 +188,7 @@ versetwo = \lyricmode {
 }
 
 versethree = \lyricmode {
-  \set stanza = "Carlos:"
+  \stanza "Carlos:"
   Frank- in- cense to of- fer have I,
   in- cense owns a de- i- ty nigh,
   prayer _ and prais- ing, all men rais- ing,
@@ -196,7 +196,7 @@ versethree = \lyricmode {
 }
 
 versefour = \lyricmode {
-  \set stanza = "Malcolm:"
+  \stanza "Malcolm:"
   Myrrh have I, its bit- ter per- fume
   breathes a life of gath- er- ing gloom,
   sor- row- ing, sigh- ing, bleed- ing, dy- ing,
@@ -204,7 +204,7 @@ versefour = \lyricmode {
 }
 
 versefive = \lyricmode {
-  \set stanza = "All:"
+  \stanza "All:"
   Glo- rious now be- hold him a- rise,
   king and God of sac- _ ri- fice.
   Al- _ le- lu- ia, al- le- lu- ia!
@@ -265,7 +265,7 @@ Mchorus = \lyricmode {
   \score {
     \new ChoirStaff <<
       \new Staff = "women" <<
-        \override Staff.VerticalAxisGroup #'remove-first = ##t
+        \override Staff.VerticalAxisGroup.remove-first = ##t
 	\new Voice = "sopranos" { \voiceOne \global \repeat volta 5 {\melody \sopranomusic}}
 	\new Voice = "altos" { \voiceTwo \global \repeat volta 5 {\skip 4.*15 \altomusic}}
       >>
@@ -275,14 +275,14 @@ Mchorus = \lyricmode {
       \new Lyrics \lyricsto "sopranos" { \versefour }
       \new Lyrics \lyricsto "sopranos" { \versefive }
       \new Staff = "men" <<
-        \override Staff.VerticalAxisGroup #'remove-first = ##t
+        \override Staff.VerticalAxisGroup.remove-first = ##t
 	\new Voice = "tenors" { \clef "bass" \voiceOne \global \repeat volta 5 {\skip 4.*15 \tenormusic}}
 	\new Voice = "basses" { \voiceTwo \global \repeat volta 5 {\skip 4.*15 \bassmusic}}
       >>
     >>
     \layout {
       \context {
-        \RemoveEmptyStaffContext
+        \Staff \RemoveEmptyStaves
       }
     }
   }
@@ -304,15 +304,15 @@ Mchorus = \lyricmode {
       >>
       \context Lyrics = firstverse { s1 }
       \context Staff = men <<
-        \override Staff.VerticalAxisGroup #'remove-first = ##t
+        \override Staff.VerticalAxisGroup.remove-first = ##t
 	\clef bass
         \set Staff.midiInstrument = #"oboe"
 	\context Voice =
-	tenors {        \override Staff.VerticalAxisGroup #'remove-first = ##t
+	tenors {        \override Staff.VerticalAxisGroup.remove-first = ##t
 			\voiceOne \global r4. \unfoldRepeats {\repeat volta 5 {\melody \tenormusic}}}
         \set Staff.midiInstrument = #"bassoon"
 	\context Voice =
-	basses {        \override Staff.VerticalAxisGroup #'remove-first = ##t
+	basses {        \override Staff.VerticalAxisGroup.remove-first = ##t
 			\voiceTwo \global r4. \unfoldRepeats {\repeat volta 5 {\melody \bassmusic}}}
       >>
       \context Lyrics = firstverse \lyricsto sopranos { \Mverseone \Mchorus \Mversetwo \Mchorus \Mversethree \Mchorus \Mversefour \Mchorus \Mversefive \Mchorus}
@@ -327,10 +327,7 @@ Mchorus = \lyricmode {
 	\Voice
 	\consists "Staff_performer"
       }
-      \context {
-	\Score
-	tempoWholesPerMinute = #(ly:make-moment 100 4)
-      }
+      \tempo 4 = 100
     }
   }
 }

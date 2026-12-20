@@ -1,4 +1,4 @@
-\version "2.13.53"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -81,28 +81,28 @@ bassMusic = \relative c' {
 }
 
 words = \lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   Once in Roy- al Dav- id's ci- ty
   Stood a low- ly cat- tle shed,
   Where a mo- ther laid her ba- by
   In a man- ger for his bed:
   Ma- ry was that mo- ther mild,
   Je- sus Christ her lit- tle child.
-  \set stanza = "2. "
+  \stanza "2. "
   He came down to earth from hea- ven
   Who is God and Lord of all,
   And his shel- ter was a sta- ble,
   And his cra- dle was a stall:
   With the poor and mean and low-ly,
   Lived on earth our Sa- viour ho-ly.
-  \set stanza = "5. "
+  \stanza "5. "
   And our eyes at last shall see him,
   Through his own re- deem- ing love,
   For that child so dear and gen- tle
   Is our Lord in heaven a- bove:
   And he leads his chil- dren on
   To the place where he is gone.
-  \set stanza = "6. "
+  \stanza "6. "
   Not in that poor low- ly sta- ble,
   With the ox- en stand- ing by,
   We shall see him: but in hea- ven
@@ -121,7 +121,7 @@ words = \lyricmode {
     <<
       \context ChoirStaff <<
 	\context Staff = women <<
-	  #(set-accidental-style 'modern)
+	  \accidentalStyle modern
 	  \context Voice =
 	  sopranos { \set midiInstrument = #"clarinet"
 		     \voiceOne << {\global \partial 2 \sopMusic \sopMusic \sopMusic \sopMusic r2} >> }
@@ -144,22 +144,39 @@ words = \lyricmode {
 	\context Lyrics = words \lyricsto altos { \words }
       >>
     >>
-    
     \layout {
-      \context {
-				% a little smaller so lyrics
-				% can be closer to the staff
-	\Staff \override VerticalAxisGroup #'minimum-Y-extent = #'(-3 . 3)
+      indent = 1.5\cm
+      \pointAndClickOff
+      \context { \Score
+                 \accidentalStyle Score.modern
+                 \remove Metronome_mark_engraver
+                                %        \remove Staff_collecting_engraver
+               }
+      \context { \Staff
+        \RemoveAllEmptyStaves
+        barNumberVisibility = #first-bar-number-invisible-save-broken-bars
+        \override BarNumber.break-visibility = ##(#f #t #t)
+        \consists Merge_rests_engraver
       }
-      \context {\RemoveEmptyStaffContext
-		\override VerticalAxisGroup #'remove-first = ##t }
+      \context { \ChoirStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \PianoStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \Voice
+%        \consists Ambitus_engraver
+      }
     }
+
   }
   \score {
     <<
       \context ChoirStaff <<
 	\context Staff = women <<
-	  #(set-accidental-style 'modern)
+	  \accidentalStyle modern
 	  \context Voice =
 	  sopranos { \set midiInstrument = #"clarinet"
 		     \voiceOne << {\global \partial 2 \sopMusic \sopMusic \sopMusic \sopMusic r2} >> }
@@ -192,10 +209,7 @@ words = \lyricmode {
 	\Voice
 	\consists "Staff_performer"
       }
-      \context {
-	\Score
-	tempoWholesPerMinute = #(ly:make-moment 100 4)
-      }
+      \tempo 4 = 100
     }
   }
 }

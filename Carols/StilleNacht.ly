@@ -1,4 +1,4 @@
-\version "2.13.53"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -63,7 +63,7 @@ bassMusic = \relative c' {
 }
 
 firstverse =\lyricmode {
-  \set stanza = "pp 1. "
+  \stanza "pp 1. "
   Stil- le Nacht! Heil'- ge Nacht! 
   Al- les schläft; ein- sam wacht 
   Nur das traut- e hoch heil- ige Paar. 
@@ -82,7 +82,7 @@ Mfirstverse =\lyricmode {
 }
 
 secondverse = \lyricmode {
-  \set stanza = "mp 2. "
+  \stanza "mp 2. "
   Stil- le Nacht! Heil'- ge Nacht! 
   Got- tes Sohn, o wie lacht 
   Lieb' aus dein- _ em gött- lich- en Mund, 
@@ -101,7 +101,7 @@ Msecondverse = \lyricmode {
 }
 
 thirdverse = \lyricmode {
-  \set stanza = "p 3. "
+  \stanza "p 3. "
   Stil- le Nacht! Heil'- ge Nacht! 
   Die der Welt Heil geb- racht, 
   Aus des Him- mels gold- en- en Höhn, 
@@ -111,7 +111,7 @@ thirdverse = \lyricmode {
 }
 
 fourthverse = \lyricmode {
-  \set stanza = "4. "
+  \stanza "4. "
   Stil- le Nacht! Heil'- ge Nacht! 
   Wo sich heut al- le Macht 
   Vät- er- lich- er Liebe erg- oß, 
@@ -121,7 +121,7 @@ fourthverse = \lyricmode {
 }
 
 fifthverse = \lyricmode {
-  \set stanza = "5. "
+  \stanza "5. "
   Stil- le Nacht! Heil'- ge Nacht! 
   Lang- e schon uns bed- acht, 
   Als der Herr vom Grim- me bef- reit 
@@ -131,7 +131,7 @@ fifthverse = \lyricmode {
 }
 
 sixthverse = \lyricmode {
-  \set stanza = "6. "
+  \stanza "6. "
   Stil- le Nacht! Heil'- ge Nacht! 
   Hir- ten erst kund- ge- macht 
   Durch der Eng- el Al- le- lu- ja, 
@@ -187,7 +187,7 @@ Mthirdverse = \lyricmode {
       \context {
 				% a little smaller so lyrics
 				% can be closer to the staff
-	\Staff \override VerticalAxisGroup #'minimum-Y-extent = #'(-3 . 3)
+	\Staff \override VerticalAxisGroup.minimum-Y-extent = #'(-3 . 3)
       }
     }
   }
@@ -231,10 +231,7 @@ Mthirdverse = \lyricmode {
 	\Voice
 	\consists "Staff_performer"
       }
-      \context {
-	\Score
-	tempoWholesPerMinute = #(ly:make-moment 80 4)
-      }
+      \tempo 4 = 80
     }
   }
 }

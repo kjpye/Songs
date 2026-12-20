@@ -1,4 +1,4 @@
-\version "2.19.49"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -81,7 +81,7 @@ bassMusic = \relative c' {
 }
 
 firstverse =\lyricmode {
-  \set stanza = "pp 1. "
+  \stanza "pp 1. "
   Si- lent night, ho- ly night,
   all is calm, all is bright
   round yon vir- gin moth- er and child.
@@ -100,7 +100,7 @@ Mfirstverse =\lyricmode {
 }
 
 secondverse = \lyricmode {
-  \set stanza = "mp 2. "
+  \stanza "mp 2. "
   Si- lent night, ho- ly night,
   shep- herds quake at the sight,
   glo- ries stream from heav- en a- far,
@@ -119,7 +119,7 @@ Msecondverse = \lyricmode {
 }
 
 thirdverse = \lyricmode {
-  \set stanza = "p 3. "
+  \stanza "p 3. "
   Si- lent night, ho- ly night,
   Son of God, love's pure light
   ra- diant beams from thy ho- ly face

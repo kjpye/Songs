@@ -1,4 +1,4 @@
-\version "2.14.0"
+\version "2.27.6"
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
 timekey = { \tempo 4 = 108 \time 3/4 \key d \major }
@@ -169,7 +169,7 @@ TopWords = \lyricmode {
   _ _ _ _ _ _ _ _ _ _ _ _ _
   _ _ _ _ _ _ _ _ _ _ _
   _ _ _ _ _ _
-\override Lyrics . LyricText #'font-shape = #'italic
+\override Lyrics.LyricText.font-shape = #'italic
   De- o gra- ci- as,
   De- o gra- ci- as!
 }
@@ -186,7 +186,7 @@ CentreWords = \lyricmode {
   Ne had nev- er our la- dy ~ A- been hea- ven- é queen
   Bless- ed be the time ~ That ap- ple tak- en was,
   There- fore we moun sing- en
-\override Lyrics . LyricText #'font-shape = #'italic
+\override Lyrics.LyricText.font-shape = #'italic
   De- o gra- ci- as,
   De- o gra- ci- as,
   De- o gra- ci- as!
@@ -286,7 +286,7 @@ AltoWords = \lyricmode {
   _ _ _ _ _ _ _ _ _ _ _ _ _
   _ _ _ _ _ _ _ _ _ _ _
   _ _ _ _ _ _
-\override Lyrics . LyricText #'font-shape = #'italic
+\override Lyrics.LyricText.font-shape = #'italic
   De- o gra- ci- as,
   De- o gra- ci- as,
   De- o gra- ci- as!
@@ -302,7 +302,7 @@ BottomWords = \lyricmode {
   _ _ _ _ _ _ _ _ _ _ _ _ _
   _ _ _ _
 _ _ _ _ _ _ _ _ _ _ _ _ _
-\override Lyrics . LyricText #'font-shape = #'italic
+\override Lyrics.LyricText.font-shape = #'italic
   De- o gra- ci- as,
   De- o gra- ci- as!
 }
@@ -310,7 +310,7 @@ _ _ _ _ _ _ _ _ _ _ _ _ _
 \book
 {
   \paper {
-    system-system-spacing #'basic-distance = #25
+    system-system-spacing.basic-distance = #25
   }
 
   \header {
@@ -322,7 +322,7 @@ _ _ _ _ _ _ _ _ _ _ _ _ _
 
   \score {
     \new ChoirStaff <<
-	\new Lyrics = TopLyrics \with { \override VerticalAxisGroup #'staff-affinity = #DOWN }
+	\new Lyrics = TopLyrics \with { \override VerticalAxisGroup.staff-affinity = #DOWN }
 	\new Staff = "women" <<
 	\new Voice = "sopranos" { \voiceOne \timekey \sopranomusic \bar "||" }
 	\new Voice = "altos" { \voiceTwo \timekey \altomusic }
@@ -341,7 +341,7 @@ _ _ _ _ _ _ _ _ _ _ _ _ _
     >>
     \layout {
       \context {
-        \RemoveEmptyStaffContext
+        \Staff \RemoveEmptyStaves
       }
     }
   }
@@ -370,10 +370,7 @@ _ _ _ _ _ _ _ _ _ _ _ _ _
         \Voice
         \consists "Staff_performer"
       }
-      \context {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 120 2)
-      }
+      \tempo 2 = 120
     }
   }
   \score { % manually unfold everything for the midi file
@@ -400,10 +397,7 @@ _ _ _ _ _ _ _ _ _ _ _ _ _
         \Voice
         \consists "Staff_performer"
       }
-      \context {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 120 2)
-      }
+      \tempo 2 = 120
     }
   }
   \score { % manually unfold everything for the midi file
@@ -430,10 +424,7 @@ _ _ _ _ _ _ _ _ _ _ _ _ _
         \Voice
         \consists "Staff_performer"
       }
-      \context {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 120 2)
-      }
+      \tempo 2 = 120
     }
   }
   \score { % manually unfold everything for the midi file
@@ -460,10 +451,7 @@ _ _ _ _ _ _ _ _ _ _ _ _ _
         \Voice
         \consists "Staff_performer"
       }
-      \context {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 120 2)
-      }
+      \tempo 2 = 120
     }
   }
 }

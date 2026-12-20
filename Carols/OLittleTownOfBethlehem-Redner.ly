@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 \include "articulate.ly"
 
@@ -112,7 +112,7 @@ chorusMen = \lyricmode {
 verses = 4
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   O lit -- tle town of \nom Beth -- le -- hem! \yesm
   How still we see thee lie;
   A -- bove thy deep and dream -- less sleep
@@ -124,7 +124,7 @@ wordsOne = \lyricmode {
 }
   
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   For Christ is born of Ma -- ry;
   And gath -- er'd all a -- bove,
   While mor -- tals sleep, the an -- gels keep
@@ -136,7 +136,7 @@ wordsTwo = \lyricmode {
 }
   
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   How si -- lent -- ly, how \nom si -- lent -- ly, \yesm
   The won -- drous gift is giv'n!
   So God im -- parts to hu -- man hearts
@@ -148,7 +148,7 @@ wordsThree = \lyricmode {
 }
   
 wordsFour = \lyricmode {
-  \set stanza = "4."
+  \stanza "4."
   O Ho -- ly child of \nom Beth -- le -- hem! \yesm
   De -- scend to us, we pray;
   Castr out our sins, and en -- ter in,
@@ -160,7 +160,7 @@ wordsFour = \lyricmode {
 }
   
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "O " lit "tle " "town " "of " Beth le "hem! "
   "\nHow " "still " "we " "see " "thee " "lie; "
   "\nA" "bove " "thy " "deep " "and " dream "less " "sleep "
@@ -170,7 +170,7 @@ wordsMidi = \lyricmode {
   "\nThe " "hopes " "and " "fears " "of " "all " "the " "years "
   "\nAre " "met " "in " "thee " to "night.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nFor " "Christ " "is " "born " "of " Ma "ry; "
   "\nAnd " gath "er'd " "all " a "bove, "
   "\nWhile " mor "tals " "sleep, " "the " an "gels " "keep "
@@ -180,7 +180,7 @@ wordsMidi = \lyricmode {
   "\nAnd " prais "es " "sing " "to " "God " "the " "King, "
   "\nAnd " "peace " "to " "men " "on " "earth.\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nHow " si lent "ly, " "how " si lent "ly, "
   "\nThe " won "drous " "gift " "is " "giv'n! "
   "\nSo " "God " im "parts " "to " hu "man " "hearts "
@@ -190,7 +190,7 @@ wordsMidi = \lyricmode {
   "\nWhere " "meek " "souls " "will " re "ceive " "Him " "still "
   "\nThe " "dear " "Christ " en "ters " "in.\n"
 
-  \set stanza = "4."
+  \stanza "4."
   "\nO " Ho "ly " "child " "of " Beth le "hem! "
   "\nDe" "scend " "to " "us, " "we " "pray; "
   "\nCastr " "out " "our " "sins, " "and " en "ter " "in, "

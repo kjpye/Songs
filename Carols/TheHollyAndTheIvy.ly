@@ -1,4 +1,4 @@
-\version "2.14.2"
+\version "2.27.6"
 #(set-default-paper-size "a4")
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
@@ -68,7 +68,7 @@ guitarchords = \chordmode {
 }
 
 verseOne = \lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   The hol- ly and the i- vy,
   When they are both full grown,
   Of all the trees that are in the wood,
@@ -82,7 +82,7 @@ verseOne = \lyricmode {
 }
 
 verseTwo = \lyricmode {
-  \set stanza = "2. "
+  \stanza "2. "
   The hol- ly bears a blos- som,
   As white as lil- y flow'r,
   And Mar- y bore sweet _ Je- sus Christ,
@@ -90,7 +90,7 @@ verseTwo = \lyricmode {
 }
 
 verseThree = \lyricmode {
-  \set stanza = "3. "
+  \stanza "3. "
   The hol- ly bears a ber- ry,
   As red as an- y blood,
   And Mar- y bore sweet _ Je- sus Christ,
@@ -98,7 +98,7 @@ verseThree = \lyricmode {
 }
 
 verseFour = \lyricmode {
-  \set stanza = "4. "
+  \stanza "4. "
   The hol- ly bears a pri- ckle,
   As sharp as an- y thorn,
   And Mar- y bore sweet _ Je- sus Christ,
@@ -106,7 +106,7 @@ verseFour = \lyricmode {
 }
 
 verseFive = \lyricmode {
-  \set stanza = "5. "
+  \stanza "5. "
   The hol- ly bears a bark, _
   As bit- ter as the gall,
   And Mar- y bore sweet _ Je- sus Christ,
@@ -114,7 +114,7 @@ verseFive = \lyricmode {
 }
 
 verseSix = \lyricmode {
-  \set stanza = "6. "
+  \stanza "6. "
   The hol- ly and the i- vy,
   When they are both full grown,
   Of all the trees that are in the wood,
@@ -148,7 +148,7 @@ verseSix = \lyricmode {
       \context {
 				% a little smaller so lyrics
 				% can be closer to the staff
-	\Staff \override VerticalAxisGroup #'minimum-Y-extent = #'(-3 . 3)
+	\Staff \override VerticalAxisGroup.minimum-Y-extent = #'(-3 . 3)
       }
     }
   }

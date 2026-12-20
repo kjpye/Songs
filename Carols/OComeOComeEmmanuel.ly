@@ -1,4 +1,4 @@
-\version "2.14.0"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -20,7 +20,7 @@ today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
      global = {
         \key e \minor
         \time 4/4
-        \once \override Score.MetronomeMark #'transparent = ##t
+%        \once \override Score.MetronomeMark.transparent = ##t
         \tempo 4 = 105
      }
      
@@ -204,13 +204,13 @@ Mfourthverse = \lyricmode {
               \clef "treble"
               \new Voice =
                 "soprano" { \voiceOne << \global \sopranoMusic >> }
+           \addlyrics \firstverse
+           \addlyrics \secondverse
+           \addlyrics \thirdverse
+           \addlyrics \fourthverse
               \new Voice =
                 "alto" { \voiceTwo << \global \altoMusic >> }
            >>
-           
-           \lyricsto "soprano" \new Lyrics { \firstverse }
-           \lyricsto "soprano" \new Lyrics \thirdverse
-           \lyricsto "soprano" \new Lyrics \fourthverse
            
            \new Staff = men <<
               \clef bass
@@ -225,7 +225,7 @@ Mfourthverse = \lyricmode {
         \layout {
            \context {
               \Score
-              \override BarNumber #'padding = #2
+%              \override BarNumber.padding = #2
            }
         }
      }
@@ -242,12 +242,12 @@ Mfourthverse = \lyricmode {
                 "Malto" { \voiceTwo << \global \unfoldRepeats \altoMusic >> }
            >>
            
-           \lyricsto "Msoprano" \new Lyrics { \Mfirstverse
-%					      \Msecondverse
+           \lyricsto "Msoprano" { \Mfirstverse
+					      \Msecondverse
 					      \Mthirdverse
 					      \Mfourthverse
 					      }
-           % \lyricsto "soprano" \new Lyrics \secondverse
+           % \new Lyrics \lyricsto "soprano" \secondverse
            
            \new Staff = tenors <<
               \set Staff.midiInstrument = "oboe"

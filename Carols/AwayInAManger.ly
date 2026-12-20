@@ -1,4 +1,4 @@
-\version "2.25.9"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -52,7 +52,7 @@ bassMusic = \relative c' {
 }
 
 firstverse =\lyricmode {
-  \set stanza = "p 1. "
+  \stanza "p 1. "
   A- way in a man- ger, no crib for a bed,
   The lit- tle Lord Je- sus laid down his sweet head.
   The stars in the bright sky looked down where he lay,
@@ -67,7 +67,7 @@ Mfirstverse =\lyricmode {
 }
 
 secondverse = \lyricmode {
-  \set stanza = "mp 2. "
+  \stanza "mp 2. "
   The cat- tle are low- ing, the ba- by a- wakes,
   But lit- tle Lord Je- sus no cry- ing he makes.
   I love thee, Lord Je- sus! Look down from the sky,
@@ -82,7 +82,7 @@ Msecondverse = \lyricmode {
 }
 
 thirdverse = \lyricmode {
-  \set stanza = "mf 3. "
+  \stanza "mf 3. "
   Be near me, Lord Je- sus, I ask thee to stay
   Close by me for e- ver, and love me, I pray.
   Bless all the dear chil- dren in thy ten- der care,

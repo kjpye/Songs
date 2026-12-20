@@ -1,4 +1,4 @@
-\version "2.10.25"
+\version "2.27.6"
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 \header{
 	title = "Blow the Man Down"
@@ -169,7 +169,7 @@ Mversefour = \lyricmode {
   \score {
     \new ChoirStaff <<
       \new Staff = "women" <<
-        \override Staff.VerticalAxisGroup #'remove-first = ##t
+        \override Staff.VerticalAxisGroup.remove-first = ##t
 	\new Voice = "sopranos" \transpose f c { \global \sopranomusic}
 	\new Voice = "altos" \transpose f c { \global \altomusic}
       >>
@@ -178,14 +178,14 @@ Mversefour = \lyricmode {
       \new Lyrics \lyricsto "sopranos" { \versethree }
       \new Lyrics \lyricsto "sopranos" { \versefour }
       \new Staff = "men" <<
-        \override Staff.VerticalAxisGroup #'remove-first = ##t
+        \override Staff.VerticalAxisGroup.remove-first = ##t
 	\new Voice = "tenors" \transpose f c { \clef "bass" \global \tenormusic}
 	\new Voice = "basses" \transpose f c { \voiceTwo \global \bassmusic}
       >>
     >>
     \layout {
       \context {
-        \RemoveEmptyStaffContext
+        \Staff \RemoveEmptyStaves
       }
     }
   }
@@ -203,15 +203,15 @@ Mversefour = \lyricmode {
       >>
       \context Lyrics = firstverse { s1 }
       \context Staff = men <<
-        \override Staff.VerticalAxisGroup #'remove-first = ##t
+        \override Staff.VerticalAxisGroup.remove-first = ##t
 	\clef bass
         \set Staff.midiInstrument = #"oboe"
 	\context Voice =
-	tenors \transpose f c {        \override Staff.VerticalAxisGroup #'remove-first = ##t
+	tenors \transpose f c {        \override Staff.VerticalAxisGroup.remove-first = ##t
 			\voiceOne \global \unfoldRepeats \tenormusic}
         \set Staff.midiInstrument = #"bassoon"
 	\context Voice =
-	basses \transpose f c {        \override Staff.VerticalAxisGroup #'remove-first = ##t
+	basses \transpose f c {        \override Staff.VerticalAxisGroup.remove-first = ##t
 			\voiceTwo \global \unfoldRepeats \bassmusic}
       >>
       \context Lyrics = firstverse \lyricsto sopranos { \Mverseone \Mversetwo \Mversethree \Mversefour }
@@ -226,10 +226,7 @@ Mversefour = \lyricmode {
 	\Voice
 	\consists "Staff_performer"
       }
-      \context {
-	\Score
-	tempoWholesPerMinute = #(ly:make-moment 100 4)
-      }
+      \tempo 4 = 100
     }
   }
 }

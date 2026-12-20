@@ -1,4 +1,4 @@
-\version "2.14.2"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -56,7 +56,7 @@ MverseOneAll = \lyricmode {
       \new Voice = "all" { \all }
     >>
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "all" \verseOneAll
   >>
   \layout { }
@@ -71,7 +71,7 @@ MverseOneAll = \lyricmode {
       \new Voice = "all" { \unfoldRepeats \all }
     >>
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "all" \MverseOneAll
   >>
   \midi { }

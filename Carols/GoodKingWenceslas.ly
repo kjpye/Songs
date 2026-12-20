@@ -1,4 +1,4 @@
-\version "2.25.18"
+\version "2.27.6"
 
 \include "kjp.ly"
 
@@ -165,7 +165,7 @@ bassSingle = {
 }
 
 firstverse =\lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   "[A] Good" King Wen -- ces -- las look'd out
   On the feast of Steph -- en;
   When the snow lay round a -- bout…
@@ -177,7 +177,7 @@ firstverse =\lyricmode {
 }
 
 secondverse = \lyricmode {
-  \set stanza = "2. "
+  \stanza "2. "
   "[M] “Hith" -- er, page, and stand by me,
   If thou know'st it, tell -- ing,
   Yon -- der peas -- ant, who is he?
@@ -189,7 +189,7 @@ secondverse = \lyricmode {
 }
 
 thirdverse = \lyricmode {
-  \set stanza = "3. "
+  \stanza "3. "
   "[M] “Bring" me flesh and bring me wine,
   Bring me pine logs hith -- er;
   Thou and I will see him dine,
@@ -201,7 +201,7 @@ thirdverse = \lyricmode {
 }
 
 fourthverse = \lyricmode {
-  \set stanza = "4. "
+  \stanza "4. "
   "[W] “Sire," the night is dark -- er now,
   And the wind blows strong -- er,
   Fails my heart, I know not how;
@@ -213,7 +213,7 @@ fourthverse = \lyricmode {
 }
 
 fifthverse = \lyricmode {
-  \set stanza = "5. "
+  \stanza "5. "
   "[A] In" his mas -- ter's steps he trod,
   Where the snow lay dint -- ed;
   Heat was in the ve -- ry sod
@@ -225,7 +225,7 @@ fifthverse = \lyricmode {
 }
 
 wordsWomen =\lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   Good King Wen -- ces -- las look'd out
   On the feast of Steph -- en;
   When the snow lay round a -- bout…
@@ -245,13 +245,13 @@ wordsWomen =\lyricmode {
   Through the rude wind's wild la -- ment,
   And the bit- ter weath -- er.
 
-  \set stanza = "4. "
+  \stanza "4. "
   “Sire, the night is dark -- er now,
   And the wind blows strong -- er,
   Fails my heart, I know not how;
   I can go no long -- er.”
 
-  \set stanza = "5. "
+  \stanza "5. "
   In his mas -- ter's steps he trod,
   Where the snow lay dint -- ed;
   Heat was in the ve -- ry sod
@@ -263,7 +263,7 @@ wordsWomen =\lyricmode {
 }
 
 wordsWomenMidi = \lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   "Good " "King " Wen ces "las " "look'd " "out"
   "/On " "the " "feast " "of " Steph "en;"
   "/When " "the " "snow " "lay " "round " a "bout… "
@@ -299,7 +299,7 @@ wordsWomenMidi = \lyricmode {
 }
 
 wordsMen = \lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   Good King Wen -- ces -- las look'd out
   On the feast of Steph -- en;
   When the snow lay round a -- bout…
@@ -309,13 +309,13 @@ wordsMen = \lyricmode {
   When a poor man came in sight,
   Gath -- ’ring win- ter fu -- el.
 
-  \set stanza = "2. "
+  \stanza "2. "
   “Hith -- er, page, and stand by me,
   If thou know'st it, tell -- ing,
   Yon -- der peas -- ant, who is he?
   Where and what his dwell -- ing?”
 
-  \set stanza = "3. "
+  \stanza "3. "
   “Bring me flesh and bring me wine,
   Bring me pine logs hith -- er;
   Thou and I will see him dine,
@@ -330,7 +330,7 @@ wordsMen = \lyricmode {
   Thou shalt find the win -- ter's rage
   Freeze thy blood less cold -- ly.”
 
-  \set stanza = "5. "
+  \stanza "5. "
   In his mas -- ter's steps he trod,
   Where the snow lay dint -- ed;
   Heat was in the ve -- ry sod
@@ -342,7 +342,7 @@ wordsMen = \lyricmode {
 }
 
 wordsMenMidi = \lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   "Good " "King " Wen ces "las " "look'd " "out"
   "/On " "the " "feast " "of " Steph "en;"
   "/When " "the " "snow " "lay " "round " a "bout… "
@@ -352,13 +352,13 @@ wordsMenMidi = \lyricmode {
   "/When " "a " "poor " "man " "came " "in " "sight,"
   "/Gath" "'ring " win "ter " fu "el.\n"
 
-  \set stanza = "2. "
+  \stanza "2. "
   "\n“Hith" "er, " "page, " "and " "stand " "by " "me,"
   "/If " "thou " "know'st " "it, " "tell" "ing,"
   "/Yon" "der " "peas" "ant, " "who " "is " "he?"
   "/Where " "and " "what " "his " "dwell" "ing?”\n"
 
-  \set stanza = "3. "
+  \stanza "3. "
   "\n“Bring " "me " "flesh " "and " "bring " "me " "wine,"
   "/Bring " "me " "pine " "logs " "hith" "er;"
   "/Thou " "and " "I " "will " "see " "him " "dine,"
@@ -373,7 +373,7 @@ wordsMenMidi = \lyricmode {
   "/Thou " "shalt " "find " "the " win "ter’s " rage
   "/Freeze " "thy " "blood " "less " cold "ly,”\n"
 
-  \set stanza = "5. "
+  \stanza "5. "
   "\\In " "his " mas "ter's " "steps " "he " "trod,"
   "/Where " "the " "snow " "lay " dint "ed;"
   "/Heat " "was " "in " "the " ve "ry " "sod"
@@ -385,7 +385,7 @@ wordsMenMidi = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   "Good " "King " Wen ces "las " "look'd " "out"
   "/On " "the " "feast " "of " Steph "en;"
   "/When " "the " "snow " "lay " "round " a "bout… "
@@ -395,7 +395,7 @@ wordsMidi = \lyricmode {
   "/When " "a " "poor " "man " "came " "in " "sight,"
   "/Gath" "'ring " win "ter " fu "el.\n"
 
-  \set stanza = "2. "
+  \stanza "2. "
   "\n[MEN] “Hith" "er, " "page, " "and " "stand " "by " "me,"
   "/If " "thou " "know'st " "it, " "tell" "ing,"
   "/Yon" "der " "peas" "ant, " "who " "is " "he?"
@@ -405,7 +405,7 @@ wordsMidi = \lyricmode {
   "/Right " a "gainst " "the " for "est " "fence,"
   "/By " "Saint " Ag "nes’ " foun \set associatedVoice = tenor "tain.”\n"
 
-  \set stanza = "3. "
+  \stanza "3. "
   "\n[MEN] “Bring " "me " "flesh " "and " "bring " "me " "wine,"
   "/Bring " "me " "pine " "logs " "hith" "er;"
   "/Thou " "and " "I " "will " "see " "him " "dine,"
@@ -415,7 +415,7 @@ wordsMidi = \lyricmode {
   "/Through " "the " "rude " "wind's " "wild " la "ment,"
   "/And " "the " bit "ter " weath \set associatedVoice = soprano "er.\n"
 
-  \set stanza = "4. "
+  \stanza "4. "
   "\\[WOMEN] “Sire," "the " "night " "is " dark "er " "now,"
   "/And " "the " "wind " "blows " strong "er,"
   "/Fails " "my " "heart, " "I " "know " "not " "how;"
@@ -425,7 +425,7 @@ wordsMidi = \lyricmode {
   "/Thou " "shalt " "find " "the " win "ter’s " rage
   "/Freeze " "thy " "blood " "less " cold "ly,”\n"
 
-  \set stanza = "5. "
+  \stanza "5. "
   "\\[ALL] In " "his " mas "ter's " "steps " "he " "trod,"
   "/Where " "the " "snow " "lay " dint "ed;"
   "/Heat " "was " "in " "the " ve "ry " "sod"

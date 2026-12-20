@@ -1,4 +1,4 @@
-\version "2.13.53"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -11,12 +11,12 @@ womenMusic = \relative c'' {
   g1 g2 fis2 \bar "|" g1 bes2 \bar "|" a2. a4 g2 \bar "|"
   fis1. \bar "|" g2 a bes \bar "|" c a \bar "|"
   g1 d'2 \bar "|" c2. c4 bes2 \bar "|" a1. \bar "|"
-  g2 fis g \bar "|" c a \bar "|" bes1-\fermata \bar "|:"
+  g2 fis g \bar "|" c a \bar "|" bes1-\fermata \bar ".|:-|"
 % verse
   g1 g2 fis \bar "|" g1 bes2 \bar "|" a1 g2 \bar "|" fis1. \bar "|"
   g2 a bes \bar "|" c a \bar "|" g1 d'2 \bar "|"
   c1 bes2 \bar "|" a1 bes2 \bar "|" a2. a4 g2 \bar "|" f1. \bar "|"
-  g2 fis g \bar "|" c a \bar "|" bes1-\fermata \bar ":|"
+  g2 fis g \bar "|" c a \bar "|" bes1-\fermata \bar ":|."
 }
 
 tenorMusic = \relative c' {
@@ -34,7 +34,7 @@ bassMusic = \relative c' {
 }
 
 firstverse =\lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   O sis- ters too, How may we do
   For to pre- serve this day
   This poor young- ling,
@@ -53,7 +53,7 @@ nullrefrain = \lyricmode {
 }
 
 secondverse = \lyricmode {
-  \set stanza = "2. "
+  \stanza "2. "
   He- rod the king,
   In his rag- ing,
   Char- ged he hath this day
@@ -63,7 +63,7 @@ secondverse = \lyricmode {
 }
 
 thirdverse = \lyricmode {
-  \set stanza = "3. "
+  \stanza "3. "
   That woe is me,
   Poor child for thee!
   And ev- er morn and dat,
@@ -80,7 +80,7 @@ thirdverse = \lyricmode {
   }
   \score {
     <<
-      \override Score.VerticalAxisGroup #'remove-first = ##t
+      \override Score.VerticalAxisGroup.remove-first = ##t
       \context ChoirStaff <<
 	\context Staff = women {
 	  \context Voice = women { \global \womenMusic }
@@ -113,9 +113,9 @@ thirdverse = \lyricmode {
 	\Staff minimumVerticalExtent = #'(-3 . 3)
       }
       \context {
-	\RemoveEmptyStaffContext
-	\override RemoveEmptyVerticalGroup #'remove-first = ##t 
-	% \override Score.VerticalAxisGroup #'remove-first = ##t
+	\Staff \RemoveEmptyStaves
+	\override RemoveEmptyVerticalGroup.remove-first = ##t 
+	% \override Score.VerticalAxisGroup.remove-first = ##t
       }
     }
   }

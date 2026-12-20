@@ -1,4 +1,4 @@
-\version "2.14.2"
+\version "2.27.6"
 
 \header {
   title = "Santy Anna"
@@ -46,7 +46,7 @@ bass = \relative c {
 }
 
 verseOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Oh San- ty An- na won the _ day
   Way- Ah, me San- ty An- na.
   Oh San- ty An- na won the _ day.
@@ -56,7 +56,7 @@ verseOne = \lyricmode {
 }
 
 verseTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   He beat the Proo- shans fair- _ _ ly.
   Way- Ah, me San- ty An- na.
   And whacked the Bri- tish near- _ _ ly. 
@@ -65,7 +65,7 @@ verseTwo = \lyricmode {
 }
 
 verseThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   He was a ror- ty gin- er- _ al;
   Way- Ah, me San- ty An- na.
   A ror- ty snor- ty gin- er- _ al.
@@ -74,7 +74,7 @@ verseThree = \lyricmode {
 }
 
 verseFour = \lyricmode {
-  \set stanza = "4."
+  \stanza "4."
   They took him out and shöt _ _ him.
   Way- Ah, me San- ty An- na.
   Oh when shall we for- get _ _ him.
@@ -83,7 +83,7 @@ verseFour = \lyricmode {
 }
 
 verseFive = \lyricmode {
-  \set stanza = "5."
+  \stanza "5."
   Oh San- ty An- na won the _ day
   Way- Ah, me San- ty An- na.
   And Gin'- ral Tay- lor run a- _ way.
@@ -100,19 +100,19 @@ verseFive = \lyricmode {
 %      \new Voice = "alto" { \voiceTwo \alto }
     >>
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "soprano" \verseOne
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "soprano" \verseTwo
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "soprano" \verseThree
         \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "soprano" \verseFour
         \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "soprano" \verseFive
 %    \new Staff \with {
 %      midiInstrument = "choir aahs"

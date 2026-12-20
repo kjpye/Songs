@@ -1,4 +1,4 @@
-\version "2.24.2"
+\version "2.27.6"
 
 \include "articulate.ly"
 
@@ -208,7 +208,7 @@ verses = 3
 
 wordsOne = \lyricmode {
   \repeat unfold 14 _
-  \set stanza = "1."
+  \stanza "1."
   Once in ro -- yal Da -- vid's \nom ci -- ty \yesm
   stood a lone -- ly cat -- tle shed
   where a mo -- ther laid __ her __ ba -- by
@@ -219,7 +219,7 @@ wordsOne = \lyricmode {
   
 wordsTwo = \lyricmode {
   \repeat unfold 14 _
-  \set stanza = "2."
+  \stanza "2."
   He came down to __ earth __ from hea -- ven
   Who is God and Lord __ of __ all.
   And His shel -- ter was __ a __ sta -- ble
@@ -230,7 +230,7 @@ wordsTwo = \lyricmode {
   
 wordsThree = \lyricmode {
   \repeat unfold 14 _
-  \set stanza = "3."
+  \stanza "3."
   Not in that poor lone -- ly __ sta -- ble
   with the ox -- en stand -- ing __ by,
   we shall see Him but __ in __ hea -- ven
@@ -241,7 +241,7 @@ wordsThree = \lyricmode {
   
 wordsSingle = \lyricmode {
   \repeat unfold 14 _
-  \set stanza = "1."
+  \stanza "1."
   Once in ro -- yal Da -- vid's \nom ci -- ty \yesm
   stood a lone -- ly cat -- tle shed
   where a mo -- ther laid __ her __ ba -- by
@@ -249,7 +249,7 @@ wordsSingle = \lyricmode {
   Ma -- ry was that mo -- ther mild, __
   Je -- sus Christ her lit -- tle child.
 
-  \set stanza = "2."
+  \stanza "2."
   He came down to __ earth __ from hea -- ven
   Who is God and Lord __ of __ all.
   And His shel -- ter was __ a __ sta -- ble
@@ -257,7 +257,7 @@ wordsSingle = \lyricmode {
   With the poor and mean and \nom low -- ly, \yesm
   lived on earth our Sa -- viour __ \nom ho -- ly. \yesm
 
-  \set stanza = "3."
+  \stanza "3."
   Not in that poor lone -- ly __ sta -- ble
   with the ox -- en stand -- ing __ by,
   we shall see Him but __ in __ hea -- ven
@@ -268,7 +268,7 @@ wordsSingle = \lyricmode {
   
 wordsMidi = \lyricmode {
   \repeat unfold 14 ""
-  \set stanza = "1."
+  \stanza "1."
   "Once " "in " ro "yal " Da "vid's " \nom ci "ty " \yesm
   "\nstood " "a " lone "ly " cat "tle " "shed "
   "\nwhere " "a " mo "ther " "laid "  "her "  ba "by "
@@ -276,7 +276,7 @@ wordsMidi = \lyricmode {
   "\nMa" "ry " "was " "that " mo "ther " "mild, " 
   "\nJe" "sus " "Christ " "her " lit "tle " "child.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nHe " "came " "down " "to "  "earth "  "from " hea "ven "
   "\nWho " "is " "God " "and " "Lord "  "of "  "all. "
   "\nAnd " "His " shel "ter " "was "  "a "  sta "ble "
@@ -284,7 +284,7 @@ wordsMidi = \lyricmode {
   "\nWith " "the " "poor " "and " "mean " "and " \nom low "ly, " \yesm
   "\nlived " "on " "earth " "our " Sa "viour "  \nom ho "ly.\n" \yesm
 
-  \set stanza = "3."
+  \stanza "3."
   "\nNot " "in " "that " "poor " lone "ly "  sta "ble "
   "\nwith " "the " ox "en " stand "ing "  "by, "
   "\nwe " "shall " "see " "Him " "but "  "in "  hea "ven "
@@ -390,8 +390,27 @@ wordsMidi = \lyricmode {
     \layout {
       indent = 1.5\cm
       \pointAndClickOff
-      \context {
-        \Staff \RemoveAllEmptyStaves
+      \context { \Score
+        \accidentalStyle Score.modern
+        \remove Metronome_mark_engraver
+%        \remove Staff_collecting_engraver
+      }
+      \context { \Staff
+        \RemoveAllEmptyStaves
+        barNumberVisibility = #first-bar-number-invisible-save-broken-bars
+        \override BarNumber.break-visibility = ##(#f #t #t)
+        \consists Merge_rests_engraver
+      }
+      \context { \ChoirStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \PianoStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \Voice
+%        \consists Ambitus_engraver
       }
     }
   }

@@ -1,5 +1,6 @@
-\version "2.13.53"
+\version "2.27.6"
 
+\include "../kjp.ly"
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
 global = \transpose g f {
@@ -8,7 +9,7 @@ global = \transpose g f {
 }
 
 descantMusic = \transpose g f \relative c'' {
-  d4.-\f (c8) b(c) d(b) c4.(b8) a(b c a) b4 d g e d2 d
+  r4 d4.-\f (c8) b(c) d(b) c4.(b8) a(b c a) b4 d g e d2 d
   b4(cis) d e d cis8(b) a4 d, a'(d2) cis4 d2. r4
   g4.-\ff ( fis8 e fis g e fis4. e8 dis e fis dis e4) b b8(a) b(cis) d2 d4 r4
   r1 r4 d,4-\mf d'2(d4) r4 r2
@@ -23,12 +24,12 @@ sopMusic = \transpose g f \relative c'' {
     b'4 a b c
     b2 a4 g
     g2 fis4 e
-    fis( g) a b
-    fis2( e4.) d8
+    fis(g) a b
+    fis2(e4.) d8
     d2. r4
     d'2 c4 b
-    c2 b
-    a4 b g a
+    \slurDashed c2(b) \slurSolid
+    \slurDashed a4(b) g(a) \slurSolid
     fis2 d4 g
     g fis g a
     g2 d4 b'
@@ -68,8 +69,8 @@ altoMusic = \transpose g f \relative c' {
   d2( cis4.) d8
   d2. r4
   d2 e8(fis) g4
-  g( fis) g2
-  d4 d e e
+  g(fis) g2
+  \slurDashed d4(d) e(e) \slurSolid
   d2 d4 r4
   r1
   r2 r4 d4
@@ -84,7 +85,10 @@ altoMusic = \transpose g f \relative c' {
 tenorMusic = \transpose g f \relative c' {
   \partial 4 b4 b2 b4 b c2 a g4 a g g g2 fis4
   g g2 a4 a a( g) fis d a'2( g4.) fis8 fis2. r4
-  b2 c4 d c2 d2 d4 g, b c a2 fis4
+  b2 c4 d |
+  \slurDashed c2(d2) \slurSolid |
+  \slurDashed d4(g,) b(c) \slurSolid |
+  a2 fis4
   r4 r1 r2 r4
   g4 g fis g a g2 fis4
   d'4 d d a a a2 g
@@ -94,16 +98,19 @@ tenorMusic = \transpose g f \relative c' {
 bassMusic = \transpose g f \relative c' {
   \partial 4 g4 g2 g4 g g2 fis g4 fis g c, d2 d4
   e e2 d4 a d( b) fis g a2( a4.) d8 d2. r4
-  b'2 a4 g a2 g fis4 g e c d2 d4
+  b'2 a4 g |
+  \slurDashed a2(g) \slurSolid |
+  \slurDashed fis4(g) e(c) \slurSolid |
+  d2 d4
   r4 r1 r1 r1 r2 r4
   g4 a g fis e d( c) b( c) d2( d4.) g,8 g1
 }
 
-firstverse =\lyricmode {
-  \set stanza = "1. "
+verseOne =\lyricmode {
+  \stanza "1. "
   O come all ye faith- ful, Joy- ful and tri- um- phant,
   O come ye, O come ye to Beth- le- hem.
-  Come and be- hold him, born the King of An- gels:
+  Come and \nom be- hold him, born the King of \yesm An- gels:
 }
 
 chorus = \lyricmode {
@@ -113,22 +120,34 @@ chorus = \lyricmode {
   Christ, the Lord!
 }
 
-secondverse = \lyricmode {
-  \set stanza = "2. "
+verseTwo = \lyricmode {
+  \stanza "2. "
   _ God of _ __ God, _ Light _ of _ Light, _
   _ Lo! He ab- hors not the Vir- gins womb,
   Ve- ry _ God, Be- got- ten, not cre- a- ted:
 }
 
-thirdverse = \lyricmode {
-  \set stanza = "6. "
-  Sing, choirs of an- gels, Sing in ex- ul- ta- tion,
-  Sing, all ye cit- i- zens of heav'n a- bove;
+verseSix = \lyricmode {
+  \stanza "6. "
+  "" Sing, choirs of an- gels, Sing in ex- ul- ta- tion,
+  "" Sing, all ye \nom cit- i- zens \yesm of heav'n a- bove;
   Glo- ry to God In the high- est:
 }
 
+verseSeven = \lyricmode {
+  \stanza "7."
+  "" Yea, Lord we greet Thee,
+  Born this hap -- py morn -- ing,
+  "" Jes -- us to Thee be all glo -- ry given.
+  Word of the \nom Fath -- er now in flesh ap -- pear -- ing; \yesm
+}
+
 descant = \lyricmode {
-  _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+  \stanza "6. "
+  Sing, choirs of an- gels, Sing in ex- ul- ta- tion,
+  Sing, all ye cit- i- zens of heav'n a- bove;
+%  Glo- ry to God _ In _ the _ high- est:
+%  _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
   Glo- ry in the high- est:
   O come, O come, let us a- dore him,
   Christ the Lord.
@@ -203,6 +222,8 @@ pedalacc = \transpose g f \relative c {
   g4 a g fis e d c' b a d2 d, g1
 }
 
+#(set-global-staff-size 17)
+
 \book
 {
   \header {
@@ -212,54 +233,59 @@ pedalacc = \transpose g f \relative c {
   \score {
     <<
       \context ChoirStaff <<
+        \context Staff = descant \with {
+          instrumentName = Descant
+          shortInstrumentName = Desc
+        }
+        <<
+          \new Voice { \global \descantMusic }
+          \addlyrics \descant
+        >>
 	\context Staff = women <<
-	  \context Voice = sopranos { \voiceOne \global \sopMusic \descantMusic}
-	  \context Voice = altos { \voiceTwo << \global \altoMusic >> }
+	  \context Voice = sopranos { \vo \global \sopMusic }
+          \addlyrics \verseOne
+          \addlyrics { \verseSix \chorus }
+          \addlyrics \verseSeven
+	  \context Voice = altos { \vt \global \altoMusic }
 	>>
-	\context Lyrics = firstverse { s1 }
-	\context Lyrics = secondverse { s1 }
-	\context Lyrics = thirdverse { s1 }
 	\context Staff = men {
 	  <<
 	    \clef bass
-	    \context Voice = tenors { \voiceOne <<\global \tenorMusic >> }
-	    \context Voice = basses { \voiceTwo <<\global \bassMusic >> }
+	    \context Voice = tenors { \vo \global \tenorMusic }
+	    \context Voice = basses { \vt \global \bassMusic  }
 	  >>
-	  << \clef treble
-	     \context Voice = melody { \voiceOne << \melodyMusic >> }
-	   >>
+%	  << \clef treble
+%	     \context Voice = melody { \voiceOne << \melodyMusic >> }
+%	   >>
 	}
-	\context Lyrics = firstverse \lyricsto sopranos {\firstverse \chorus \descant \chorus}
-	\context Lyrics = secondverse \lyricsto altos {\secondverse}
-	\context Lyrics = thirdverse \lyricsto melody {\thirdverse \chorus}
-      >>
-      \context PianoStaff
-      <<
-	\context Staff = treble
-	{
-	  \key g \major\skip 4 \skip 1*20
-	  <<
-	    \context Voice = trebleaccone { \stemUp \trebleaccone }
-	    \context Voice = trebleacctwo { \stemDown \trebleacctwo }
-	  >> }
-	\context Staff = bass
-	{
-	  \clef bass \key g \major \skip 4 \skip 1*20
-	  <<
-	    \context Voice = bassacc { \stemUp \bassacc }
-	    \context Voice = pedalacc { \stemDown \pedalacc }
-	  >> }
       >>
     >>
     
     \layout {
-      \context {
-				% a little smaller so lyrics
-				% can be closer to the staff
-	\Staff \override VerticalAxisGroup #'minimum-Y-extent = #'(-3 . 3)
-        }
-	\context {\RemoveEmptyStaffContext
-	\override VerticalAxisGroup #'remove-first = ##t }
+      indent = 1.5\cm
+      \pointAndClickOff
+      \context { \Score
+        \accidentalStyle Score.modern
+        \remove Metronome_mark_engraver
+%        \remove Staff_collecting_engraver
+      }
+      \context { \Staff
+        \RemoveAllEmptyStaves
+        barNumberVisibility = #first-bar-number-invisible-save-broken-bars
+        \override BarNumber.break-visibility = ##(#f #t #t)
+        \consists Merge_rests_engraver
+      }
+      \context { \ChoirStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \PianoStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \Voice
+%        \consists Ambitus_engraver
+      }
     }
   }
 % Now the midi files
@@ -302,10 +328,7 @@ pedalacc = \transpose g f \relative c {
 	\Voice
 	\consists "Staff_performer"
       }
-      \context {
-	\Score
-	tempoWholesPerMinute = #(ly:make-moment 120 4)
-      }
+      \tempo 4 = 120
     }
   }
 % Sopranos singing melody
@@ -347,10 +370,7 @@ pedalacc = \transpose g f \relative c {
 	\Voice
 	\consists "Staff_performer"
       }
-      \context {
-	\Score
-	tempoWholesPerMinute = #(ly:make-moment 120 4)
-      }
+      \tempo 4 = 120
     }
   }
 % Altos
@@ -392,10 +412,7 @@ pedalacc = \transpose g f \relative c {
 	\Voice
 	\consists "Staff_performer"
       }
-      \context {
-	\Score
-	tempoWholesPerMinute = #(ly:make-moment 120 4)
-      }
+      \tempo 4 = 120
     }
   }
 % Tenors
@@ -437,10 +454,7 @@ pedalacc = \transpose g f \relative c {
 	\Voice
 	\consists "Staff_performer"
       }
-      \context {
-	\Score
-	tempoWholesPerMinute = #(ly:make-moment 120 4)
-      }
+      \tempo 4 = 120
     }
   }
 % Basses
@@ -482,10 +496,7 @@ pedalacc = \transpose g f \relative c {
 	\Voice
 	\consists "Staff_performer"
       }
-      \context {
-	\Score
-	tempoWholesPerMinute = #(ly:make-moment 120 4)
-      }
+      \tempo 4 = 120
     }
   }
 }

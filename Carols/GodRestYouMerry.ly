@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 % Make sure the few two lines are in sync!
 % Leave all lower case verses in place.
@@ -188,7 +188,7 @@ chorusEightMidi = \lyricmode {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   God rest you mer -- ry \nom gen -- tle -- men, \yesm
   Let no -- thing you dis -- may,
   Re -- mem -- ber Christ our Sa -- viour
@@ -198,7 +198,7 @@ wordsOne = \lyricmode {
 }
   
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   From God that is our Fa -- ther,
   The bless -- ed an -- gels came,
   Un -- to some cer -- tain shep -- herds,
@@ -208,7 +208,7 @@ wordsTwo = \lyricmode {
 }
   
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Go, fear not, said God's an -- gels,
   Let no -- thing you af -- fright,
   For there is born in \nom Beth -- le -- hem, \yesm
@@ -218,7 +218,7 @@ wordsThree = \lyricmode {
 }
   
 wordsFour = \lyricmode {
-  \set stanza = "4."
+  \stanza "4."
   The shep -- herds at those ti -- dings,
   Re -- joic -- éd much in mind,
   And left their flocks a -- feed -- ing
@@ -228,7 +228,7 @@ wordsFour = \lyricmode {
 }
   
 wordsFive = \lyricmode {
-  \set stanza = "5."
+  \stanza "5."
   Now when they came to \nom Beth -- le -- hem, \yesm
   Where our sweet Sa -- viour lay,
   They found him in a man -- ger,
@@ -238,7 +238,7 @@ wordsFive = \lyricmode {
 }
   
 wordsSix = \lyricmode {
-  \set stanza = "6."
+  \stanza "6."
   With sud -- den joy and glad -- ness,
   The shep -- herds were be -- guil'd,
   To see the Babe of \nom Is -- ra -- el, \yesm
@@ -248,7 +248,7 @@ wordsSix = \lyricmode {
 }
   
 wordsSeven = \lyricmode {
-  \set stanza = "7."
+  \stanza "7."
   Now to the Lord sing prais -- es,
   All you with -- in this place,
   Like we true lov -- ing breth -- ren,
@@ -258,7 +258,7 @@ wordsSeven = \lyricmode {
 }
   
 wordsEight = \lyricmode {
-  \set stanza = "8."
+  \stanza "8."
   God bless the ru -- ler \nom of this \yesm house,
   And send him long to reign.
   And ma -- ny~a mer -- ry Christ -- mas
@@ -268,7 +268,7 @@ wordsEight = \lyricmode {
 }
   
 wordsMidiOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "God " "rest " "you " mer "ry " gen tle "men, "
   "\nLet " no "thing " "you " dis "may, "
   "\nRe" mem "ber " "Christ " "our " Sa "viour "
@@ -279,7 +279,7 @@ wordsMidiOne = \lyricmode {
 }
 
 wordsMidiTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   "\nFrom " "God " "that " "is " "our " Fa "ther, "
   "\nThe " bless "ed " an "gels " "came, "
   "\nUn" "to " "some " cer "tain " shep "herds, "
@@ -290,7 +290,7 @@ wordsMidiTwo = \lyricmode {
 }
 
 wordsMidiThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   "\nGo, " "fear " "not, " "said " "God's " an "gels, "
   "\nLet " no "thing " "you " af "fright, "
   "\nFor " "there " "is " "born " "in " Beth le "hem, "
@@ -301,7 +301,7 @@ wordsMidiThree = \lyricmode {
 }
 
 wordsMidiFour = \lyricmode {
-  \set stanza = "4."
+  \stanza "4."
   "\nThe " shep "herds " "at " "those " ti "dings, "
   "\nRe" joic "éd " "much " "in " "mind, "
   "\nAnd " "left " "their " "flocks " a feed "ing "
@@ -312,7 +312,7 @@ wordsMidiFour = \lyricmode {
 }
 
 wordsMidiFive = \lyricmode {
-  \set stanza = "5."
+  \stanza "5."
   "\nNow " "when " "they " "came " "to " Beth le "hem, "
   "\nWhere " "our " "sweet " Sa "viour " "lay, "
   "\nThey " "found " "him " "in " "a " man "ger, "
@@ -323,7 +323,7 @@ wordsMidiFive = \lyricmode {
 }
 
 wordsMidiSix = \lyricmode {
-  \set stanza = "6."
+  \stanza "6."
   "\nWith " sud "den " "joy " "and " glad "ness, "
   "\nThe " shep "herds " "were " be "guil'd, "
   "\nTo " "see " "the " "Babe " "of " Is ra "el, "
@@ -334,7 +334,7 @@ wordsMidiSix = \lyricmode {
 }
 
 wordsMidiSeven = \lyricmode {
-  \set stanza = "7."
+  \stanza "7."
   "\nNow " "to " "the " "Lord " "sing " prais "es, "
   "\nAll " "you " with "in " "this " "place, "
   "\nLike " "we " "true " lov "ing " breth "ren, "
@@ -345,7 +345,7 @@ wordsMidiSeven = \lyricmode {
 }
 
 wordsMidiEight = \lyricmode {
-  \set stanza = "8."
+  \stanza "8."
   "\nGod " "bless " "the " ru "ler " "of " "this " "house, "
   "\nAnd " "send " "him " "long " "to " "reign. "
   "\nAnd " ma "ny~a " mer "ry " Christ "mas "
@@ -449,14 +449,14 @@ wordsMidi = {
             \new Voice \TempoTrack
             \new Voice { \global \keepWithTag #'dash \soprano \bar "|." }
             \new Voice = alto { \global \keepWithTag #'dash \alto }
-            \keepWithTag #usetags \tag #'V1 {\new Lyrics \lyricsto alto { \wordsOne \set stanza = "1-7." \chorus }}
+            \keepWithTag #usetags \tag #'V1 {\new Lyrics \lyricsto alto { \wordsOne \stanza "1-7." \chorus }}
             \keepWithTag #usetags \tag #'V2 {\new Lyrics \lyricsto alto   \wordsTwo}
             \keepWithTag #usetags \tag #'V3 {\new Lyrics \lyricsto alto   \wordsThree}
             \keepWithTag #usetags \tag #'V4 {\new Lyrics \lyricsto alto   \wordsFour}
             \keepWithTag #usetags \tag #'V5 {\new Lyrics \lyricsto alto   \wordsFive}
             \keepWithTag #usetags \tag #'V6 {\new Lyrics \lyricsto alto  \wordsSix}
             \keepWithTag #usetags \tag #'V7 {\new Lyrics \lyricsto alto   \wordsSeven}
-            \keepWithTag #usetags \tag #'V8 {\new Lyrics \lyricsto alto { \wordsEight \set stanza = "8." \chorusEight }}
+            \keepWithTag #usetags \tag #'V8 {\new Lyrics \lyricsto alto { \wordsEight \stanza "8." \chorusEight }}
           >>
                                   % Joint tenor/bass staff
           \new Staff = men

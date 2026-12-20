@@ -1,4 +1,4 @@
-\version "2.13.53"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -152,7 +152,7 @@ bassMusic = \transpose e f \relative c {
 }
 
 verseOne = \lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   _ Here we come a- was- sail- ing
   A- mong the leaves so green;
   _ Here we come a- was- sail- ing
@@ -200,7 +200,7 @@ MchorusLow = \lyricmode {
 }
 
 verseTwo = \lyricmode {
-  \set stanza = "2. "
+  \stanza "2. "
 %  We are not dai- ly beg- _ gars
 %  That beg from door to door,
 %  But we are neigh- bours' child- _ ren,
@@ -224,7 +224,7 @@ MverseTwo = \lyricmode {
 }
 
 verseThree = \lyricmode {
-  \set stanza = "3. "
+  \stanza "3. "
 %  _ We have got a lit- tle purse
 %  Of stret- ching leath- er- skin;
 %  We want a lit- tle mon- _ ey
@@ -248,7 +248,7 @@ MverseThree = \lyricmode {
 }
 
 verseFour = \lyricmode {
-  \set stanza = "4. "
+  \stanza "4. "
 %  God bless the mas- ter of this house
 %  Like- wise the mis- tress too;
 %  And all the lit- tle child- _ ren,
@@ -271,7 +271,7 @@ MverseFour = \lyricmode {
 }
 
 verseFive = \lyricmode {
-  \set stanza = "5. "
+  \stanza "5. "
   Good mas- ter and good mis- tress
   While you're sit- ting by the fire,
   Pray think of us poor child- _ ren,
@@ -299,7 +299,7 @@ MverseFive = \lyricmode {
     <<
       \context ChoirStaff <<
 	\context Staff = women <<
-	  #(set-accidental-style 'modern)
+	  \accidentalStyle modern
 	  \context Voice =
 	  sopranos { \voiceOne << {\global \partial 8 \sopMusic} >> }
 	  \context Voice =
@@ -327,17 +327,17 @@ MverseFive = \lyricmode {
       \context {
 				% a little smaller so lyrics
 				% can be closer to the staff
-	\Staff \override VerticalAxisGroup #'minimum-Y-extent = #'(-3 . 3)
+	\Staff \override VerticalAxisGroup.minimum-Y-extent = #'(-3 . 3)
       }
-      \context {\RemoveEmptyStaffContext
-		\override VerticalAxisGroup #'remove-first = ##t }
+      \context {\Staff \RemoveEmptyStaves
+		\override VerticalAxisGroup.remove-first = ##t }
     }
   }
   \score {
     <<
       \context ChoirStaff <<
 	\context Staff = women <<
-	  #(set-accidental-style 'modern)
+	  \accidentalStyle modern
 	  \context Voice =
 	  sopranos { \set midiInstrument = #"flute"
 		     \voiceOne << {\global \transpose e f {\partial 8 r8
@@ -401,10 +401,10 @@ MverseFive = \lyricmode {
 %      \context {
 %				% a little smaller so lyrics
 %				% can be closer to the staff
-%	\Staff \override VerticalAxisGroup #'minimum-Y-extent = #'(-3 . 3)
+%	\Staff \override VerticalAxisGroup.minimum-Y-extent = #'(-3 . 3)
 %      }
-%      \context {\RemoveEmptyStaffContext
-%		\override VerticalAxisGroup #'remove-first = ##t }
+%      \context {\Staff \RemoveEmptyStaves
+%		\override VerticalAxisGroup.remove-first = ##t }
 %    }
     \midi {
       \context {
@@ -415,17 +415,14 @@ MverseFive = \lyricmode {
 	\Voice
 	\consists "Staff_performer"
       }
-      \context {
-	\Score
-	tempoWholesPerMinute = #(ly:make-moment 100 4)
-      }
+      \tempo 4 = 100
     }
   }
   \score {
     <<
       \context ChoirStaff <<
 	\context Staff = women <<
-	  #(set-accidental-style 'modern)
+	  \accidentalStyle modern
 	  \context Voice =
 	  sopranos { \set midiInstrument = #"flute"
 		     \voiceOne << {\global \transpose e f {\partial 8 r8
@@ -487,10 +484,10 @@ MverseFive = \lyricmode {
 %      \context {
 %				% a little smaller so lyrics
 %				% can be closer to the staff
-%	\Staff \override VerticalAxisGroup #'minimum-Y-extent = #'(-3 . 3)
+%	\Staff \override VerticalAxisGroup.minimum-Y-extent = #'(-3 . 3)
 %      }
-%      \context {\RemoveEmptyStaffContext
-%		\override VerticalAxisGroup #'remove-first = ##t }
+%      \context {\Staff \RemoveEmptyStaves
+%		\override VerticalAxisGroup.remove-first = ##t }
 %    }
     \midi {
       \context {
@@ -501,10 +498,7 @@ MverseFive = \lyricmode {
 	\Voice
 	\consists "Staff_performer"
       }
-      \context {
-	\Score
-	tempoWholesPerMinute = #(ly:make-moment 100 4)
-      }
+      \tempo 4 = 100
     }
   }
 }

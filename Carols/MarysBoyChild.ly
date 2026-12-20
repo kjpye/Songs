@@ -1,4 +1,4 @@
-\version "2.18.2"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -355,7 +355,7 @@ drumtrack = \drummode {
 }
 
 maryslyrics =\lyricmode {
-%  \set stanza = "1. "
+%  \stanza "1. "
   Ma- ry's boy child, Je- sus Christ, was born on Christ- mas Day.
   And we will live for e- ver more, be- cause of Christ- mas Day.
   _ _
@@ -385,7 +385,7 @@ maryslyrics =\lyricmode {
 }
 
 firstverse = \lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   Oh my Lord, you sent your Son to save us
   Oh my Lord, Your ver- y self you gave us
   Oh my Lord, that sin may not en- slave us
@@ -393,7 +393,7 @@ firstverse = \lyricmode {
 }
 
 secondverse = \lyricmode {
-  \set stanza = "2. "
+  \stanza "2. "
   Oh my Lord, there in the crib they found Him,
   Oh my Lord, A gol- den ha- lo round Him,
   Oh my Lord, they gath- ered all a- round Him
@@ -401,7 +401,7 @@ secondverse = \lyricmode {
 }
 
 thirdverse = \lyricmode {
-  \set stanza = "3. "
+  \stanza "3. "
   Oh my Lord, they had be- gun to doubt you,
   Oh my Lord, Truth is they know a- bout you,
   Oh my Lord, but they were lost with- out you,
@@ -409,7 +409,7 @@ thirdverse = \lyricmode {
 }
 
 fourthverse = \lyricmode {
-  \set stanza = "4. "
+  \stanza "4. "
   Oh my Lord, you sent your Son to save us
   Oh my Lord, Your ver- y self you gave us
   Oh my Lord, that sin may not en- slave us
@@ -524,7 +524,7 @@ Mfourthverse = \lyricmode {
       \context {
 				% a little smaller so lyrics
 				% can be closer to the staff
-	\Staff \override VerticalAxisGroup #'minimum-Y-extent = #'(-3 . 3)
+	\Staff \override VerticalAxisGroup.minimum-Y-extent = #'(-3 . 3)
       }
     }
   }

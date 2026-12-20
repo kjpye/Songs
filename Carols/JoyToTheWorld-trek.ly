@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -51,7 +51,7 @@ bassMusic = \relative c {
 }
 
 firstVerse = \lyricmode {
-  \set stanza = "ff 1. "
+  \stanza "ff 1. "
   Joy to the world! The Lord is come;
   Let earth re- ceive her King;
   Let ev- 'ry heart pre- pare Him room,
@@ -108,7 +108,7 @@ MfirstverseE = \lyricmode {
 
 
 fourthVerse = \lyricmode {
-  \set stanza = "mf 4. "
+  \stanza "mf 4. "
   He rules the world with truth and grace,
   And makes the na- tions prove
   The glo- ries of His right- eous- ness,

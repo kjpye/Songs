@@ -1,4 +1,4 @@
-\version "2.14.2"
+\version "2.27.6"
 
 \header {
   title = "Yo Ho Ho and a Bottle of Rum"
@@ -55,7 +55,7 @@ bass = \relative c {
 }
 
 verseOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Fif- teen men on a dead man's chest,
 Yo- ho- ho and a bot- tle of rum!
 Drink and the De- vil had done for the rest,
@@ -70,13 +70,13 @@ Yo- ho- ho and a bot- tle of rum!
 }
 
 verseTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   ha
   
 }
 
 verseThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   ho
   
 }
@@ -91,13 +91,13 @@ verseThree = \lyricmode {
       \new Voice = "alto" { \voiceTwo \alto }
     >>
     \new Lyrics \with {
-      \override VerticalAxisGroup #'staff-affinity = #CENTER
+      \override VerticalAxisGroup.staff-affinity = #CENTER
     } \lyricsto "soprano" \verseOne
 %    \new Lyrics \with {
-%      \override VerticalAxisGroup #'staff-affinity = #CENTER
+%      \override VerticalAxisGroup.staff-affinity = #CENTER
 %    } \lyricsto "soprano" \verseTwo
 %    \new Lyrics \with {
-%      \override VerticalAxisGroup #'staff-affinity = #CENTER
+%      \override VerticalAxisGroup.staff-affinity = #CENTER
 %    } \lyricsto "soprano" \verseThree
 %    \new Staff \with {
 %      midiInstrument = "choir aahs"

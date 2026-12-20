@@ -1,4 +1,4 @@
-\version "2.18.2"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -64,7 +64,7 @@ bassMusic = \relative c {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   While shep- herds watched their flocks by night,
   All sea- ted on the ground,
   The an- gel of the Lord came down,
@@ -72,7 +72,7 @@ wordsOne = \lyricmode {
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2. "
+  \stanza "2. "
   "\"Fear" "not!\"" said he, for migh- ty dread
   Had seized their troub- led mind.
   "\"Glad" ti- dings of great joy I bring
@@ -80,7 +80,7 @@ wordsTwo = \lyricmode {
 }
 
 wordsThree = \lyricmode {
-  \set stanza = "3. "
+  \stanza "3. "
   "\"To" you, in Da- vid's town, this day
   is born of Da- vid's line
   A sa- viour, who is Christ the Lord,
@@ -88,7 +88,7 @@ wordsThree = \lyricmode {
 }
 
 wordsFour = \lyricmode {
-  \set stanza = "4. "
+  \stanza "4. "
   "\"The" heav'n- ly Babe you there shall find
   To hu- man view dis- played,
   All mean- ly wrapped in swath- ing bands,
@@ -96,7 +96,7 @@ wordsFour = \lyricmode {
 }
 
 wordsFive = \lyricmode {
-  \set stanza = "5. "
+  \stanza "5. "
   Thus spake the ser- aph and forth- with
   Ap- peared a shin- ing throng
   Of an- gels prai- sing God on high,
@@ -104,7 +104,7 @@ wordsFive = \lyricmode {
 }
 
 wordsSix = \lyricmode {
-  \set stanza = "6. "
+  \stanza "6. "
   "\"All" glo- ry be to God on high,
   And to the Earth be peace;
   Good will hence- forth from Heav'n to men
@@ -131,9 +131,9 @@ wordsSix = \lyricmode {
 	>>
 	\context Lyrics = wordsOne   { s1 }
 	\context Lyrics = wordsTwo   { s1 }
-	\context Lyrics = wordsThree { s1 }
-	\context Lyrics = wordsFour  { s1 }
-	\context Lyrics = wordsFive  { s1 }
+%	\context Lyrics = wordsThree { s1 }
+%	\context Lyrics = wordsFour  { s1 }
+%	\context Lyrics = wordsFive  { s1 }
 	\context Lyrics = wordsSix   { s1 }
 	\context Staff = men {
 	  <<
@@ -148,9 +148,9 @@ wordsSix = \lyricmode {
 	}
 	\context Lyrics = wordsOne   \lyricsto altos { \wordsOne }
 	\context Lyrics = wordsTwo   \lyricsto altos { \wordsTwo }
-	\context Lyrics = wordsThree \lyricsto altos { \wordsThree }
-	\context Lyrics = wordsFour  \lyricsto altos { \wordsFour }
-	\context Lyrics = wordsFive  \lyricsto altos { \wordsFive }
+%	\context Lyrics = wordsThree \lyricsto altos { \wordsThree }
+%	\context Lyrics = wordsFour  \lyricsto altos { \wordsFour }
+%	\context Lyrics = wordsFive  \lyricsto altos { \wordsFive }
 	\context Lyrics = wordsSix   \lyricsto altos { \wordsSix }
       >>
     >>
@@ -159,10 +159,10 @@ wordsSix = \lyricmode {
       \context {
 				% a little smaller so lyrics
 				% can be closer to the staff
-	\Staff \override VerticalAxisGroup #'minimum-Y-extent = #'(-3 . 3)
+	\Staff \override VerticalAxisGroup.minimum-Y-extent = #'(-3 . 3)
       }
-      \context {\RemoveEmptyStaffContext
-		\override VerticalAxisGroup #'remove-first = ##t }
+      \context {\Staff \RemoveEmptyStaves
+		\override VerticalAxisGroup.remove-first = ##t }
     }
   }
   \score {
@@ -204,7 +204,7 @@ wordsSix = \lyricmode {
       }
       \context {
 	\Score
-	tempoWholesPerMinute = #(ly:make-moment 100 4)
+	tempoWholesPerMinute = #100/4
       }
     }
   }

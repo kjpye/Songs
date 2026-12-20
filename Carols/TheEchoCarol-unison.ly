@@ -1,4 +1,4 @@
-\version "2.18.2"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -173,7 +173,7 @@ bassMusic = \relative c {
 }
 
 firstverse = \lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   While by my sheep I watched at night
   Glad tid- ings brought an an- gel bright
 }
@@ -184,7 +184,7 @@ Mfirstverse = \lyricmode {
 }
 
 secondverse = \lyricmode {
-  \set stanza = "2. "
+  \stanza "2. "
   "\"There" shall be "born\"" so he did say,
   "\"in" Beth- le- hem, a Child to- "day\""
   How great my joy!
@@ -202,13 +202,13 @@ Msecondverse = \lyricmode {
 }
 
 thirdverse = \lyricmode {
-  \set stanza = "3. "
+  \stanza "3. "
   "\"There" shall be he in man- ger dim,
   Who shall re- deem the world from "sin\"."
 }
 
 Mthirdverse = \lyricmode {
-  \set stanza = "mf 3. "
+  \stanza "mf 3. "
   No more let sins and sor- rows grow,
   Nor thorns in- fest the ground;
 }
@@ -237,14 +237,14 @@ Mthirdverse = \lyricmode {
       \context PianoStaff <<
 	\context Staff = treble <<
           \set Staff.printPartCombineTexts = ##f
-          \partcombine
+          \partCombine
           << \global \sopMusic >>
           << \global \altoMusic >>
 	>>
 	\context Staff = bass <<
           \clef bass
           \set Staff.printPartCombineTexts = ##f
-          \partcombine
+          \partCombine
           << \global \tenorMusic >>
           << \global \bassMusic >>
 	>>
@@ -255,10 +255,10 @@ Mthirdverse = \lyricmode {
       \context {
 				% a little smaller so lyrics
 				% can be closer to the staff
-	\Staff \override VerticalAxisGroup #'minimum-Y-extent = #'(-3 . 3)
+	\Staff \override VerticalAxisGroup.minimum-Y-extent = #'(-3 . 3)
         }
-	\context {\RemoveEmptyStaffContext
-	\override VerticalAxisGroup #'remove-first = ##t }
+	\context {\Staff \RemoveEmptyStaves
+	\override VerticalAxisGroup.remove-first = ##t }
     }
   }
   \score {
@@ -301,7 +301,7 @@ Mthirdverse = \lyricmode {
       }
       \context {
 	\Score
-	tempoWholesPerMinute = #(ly:make-moment 100 4)
+	tempoWholesPerMinute = #100/4
       }
     }
   }
@@ -345,7 +345,7 @@ Mthirdverse = \lyricmode {
       }
       \context {
 	\Score
-	tempoWholesPerMinute = #(ly:make-moment 100 4)
+	tempoWholesPerMinute = #100/4
       }
     }
   }
@@ -389,7 +389,7 @@ Mthirdverse = \lyricmode {
       }
       \context {
 	\Score
-	tempoWholesPerMinute = #(ly:make-moment 100 4)
+	tempoWholesPerMinute = #100/4
       }
     }
   }

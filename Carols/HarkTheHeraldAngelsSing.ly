@@ -1,4 +1,4 @@
-\version "2.13.53"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -122,7 +122,7 @@ bassmusic = \transpose g f \relative c' {
 }
 
 verseone = \lyricmode {
-  \set stanza = "f 1. "
+  \stanza "f 1. "
   Hark! the her- ald ang- els sing
   Glo- ry to the new- born King;
   Peace on earth and mer- cy mild,
@@ -149,7 +149,7 @@ Mverseone = \lyricmode {
 }
 
 versetwo = \lyricmode {
-  \set stanza = "mf 2. "
+  \stanza "mf 2. "
   Christ, by high- est heav'n a- dored,
   Christ, the ev- er- last- ing Lord,
   Late in time be- hold Him come,
@@ -176,7 +176,7 @@ Mversetwo = \lyricmode {
 }
 
 versethree = \lyricmode {
-  \set stanza = "ff 3. "
+  \stanza "ff 3. "
   Hail the heav'n born Prince of Peace!
   Hail the Son of Right- eous- ness!
   Light and Life to all he brings,
@@ -220,7 +220,7 @@ Mversethree = \lyricmode {
     >>
     \layout {
       \context {
-        \RemoveEmptyStaffContext
+        \Staff \RemoveEmptyStaves
       }
     }
   }
@@ -249,10 +249,7 @@ Mversethree = \lyricmode {
 	\Voice
 	\consists "Staff_performer"
       }
-      \context {
-	\Score
-	tempoWholesPerMinute = #(ly:make-moment 120 4)
-      }
+      \tempo 4 = 120
     }
 
   }

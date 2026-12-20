@@ -1,4 +1,4 @@
-\version "2.13.53"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -169,7 +169,7 @@ bassaccMusic = \relative c {
 }
 
 firstverse = \lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   See him ly- ing on a bed of straw;
   draugh- ty stab- le with an o- pen door,
   Mar- y crad- _ ling the babe she bore; 
@@ -182,7 +182,7 @@ firstverse = \lyricmode {
 }
 
 secondverse = \lyricmode {
-  \set stanza = "2. "
+  \stanza "2. "
   Star of sil- ver sweep a- cross the skies,
   show where Je- sus in the man- ger lies. 
   Shep- herds swift- ly from your stu- por rise 
@@ -194,7 +194,7 @@ secondverse = \lyricmode {
 }
 
 thirdverse = \lyricmode {
-  \set stanza = "3. "
+  \stanza "3. "
   Mine are rich- es from thy pov- er- ty,
   From thine in- noc- ence, e- tern- it- y; 
   Mine, for- give- ness by thy death for me, _
@@ -206,7 +206,7 @@ thirdverse = \lyricmode {
 }
 
 fourthverse = \lyricmode {
-  \set stanza = "4. "
+  \stanza "4. "
   An- gels, sing a- gain the song you sang, 
   _ bring God’s glor- y to the heart of man; 
   Sing the Beth- l’hem’s lit- tle bab- y can 
@@ -264,10 +264,10 @@ fourthverse = \lyricmode {
       \context {
 				% a little smaller so lyrics
 				% can be closer to the staff
-	\Staff \override VerticalAxisGroup #'minimum-Y-extent = #'(-3 . 3)
+	\Staff \override VerticalAxisGroup.minimum-Y-extent = #'(-3 . 3)
         }
-	\context {\RemoveEmptyStaffContext
-	\override VerticalAxisGroup #'remove-first = ##t }
+	\context {\Staff \RemoveEmptyStaves
+	\override VerticalAxisGroup.remove-first = ##t }
     }
     \midi {}
   }

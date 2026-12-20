@@ -1,4 +1,4 @@
-\version "2.13.53"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -64,7 +64,7 @@ bassMusic = \relative c {
 }
 
 firstverseA = \lyricmode {
-  \set stanza = "ff 1. "
+  \stanza "ff 1. "
   Joy to the world! The Lord is come;
   Let earth re- ceive her King;
 }
@@ -114,7 +114,7 @@ MfirstverseE = \lyricmode {
 }
 
 secondverseA = \lyricmode {
-  \set stanza = "f 2. "
+  \stanza "f 2. "
   Joy to the earth! the Sav- iour reigns;
   Let all their songs em- ploy;
 }
@@ -164,13 +164,13 @@ MsecondverseE = \lyricmode {
 }
 
 thirdverseA = \lyricmode {
-  \set stanza = "3. "
+  \stanza "3. "
   No more let sins and sor- rows grow,
   Nor thorns in- fest the ground;
 }
 
 MthirdverseA = \lyricmode {
-  \set stanza = "mf 3. "
+  \stanza "mf 3. "
   No more let sins and sor- rows grow,
   Nor thorns in- fest the ground;
 }
@@ -190,7 +190,7 @@ MthirdverseB = \lyricmode {
 }
 
 fourthverseA = \lyricmode {
-  \set stanza = "mf 4. "
+  \stanza "mf 4. "
   He rules the world with truth and grace,
   And makes the na- tions prove
 }
@@ -284,10 +284,10 @@ MfourthverseE = \lyricmode {
       \context {
 				% a little smaller so lyrics
 				% can be closer to the staff
-	\Staff \override VerticalAxisGroup #'minimum-Y-extent = #'(-3 . 3)
+	\Staff \override VerticalAxisGroup.minimum-Y-extent = #'(-3 . 3)
         }
-	\context { % \RemoveEmptyStaffContext
-	\override VerticalAxisGroup #'remove-first = ##t }
+	\context { % \Staff \RemoveEmptyStaves
+	\override VerticalAxisGroup.remove-first = ##t }
     }
   }
   \score {

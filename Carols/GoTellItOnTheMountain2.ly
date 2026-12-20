@@ -1,4 +1,4 @@
-\version "2.13.53"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -125,7 +125,7 @@ melodyBassA = \relative c {
 }
 
 melodyBassB = \relative c {
-      d4^\markup{\musicglyph #"scripts.segno"}( b8 a) r a b a
+      d4^\markup{\musicglyph "scripts.segno"}( b8 a) r a b a
       d4(b8 a~a2)
       d4(b8 a) r a b a %5
       d4 cis b(a)
@@ -148,7 +148,7 @@ melodyBass = \relative c {
     \melodyBassB
     \melodyBassC
   }
-  %gis2^\markup{\musicglyph #"scripts.segno"} gis8 fis e cis
+  %gis2^\markup{\musicglyph "scripts.segno"} gis8 fis e cis
   %e2.^\fermata^\markup{D.S. al FINE}
 }
 
@@ -192,7 +192,7 @@ emptyrefrain = \lyricmode {
 }
 
 firstverse = \lyricmode {
-  \set stanza = "1. "
+  \stanza "1. "
   _ When I was a sin- ner
   I prayed both night and day
   I asked the Lord to help me
@@ -207,7 +207,7 @@ Mfirstverse = \lyricmode {
 }
 
 secondverse = \lyricmode {
-  \set stanza = "2. "
+  \stanza "2. "
   While shep- herds kept their watch- ing
   O'er wand' ring flocks by night
   Be- hold from out the Heav- ens
@@ -222,7 +222,7 @@ Msecondverse = \lyricmode {
 }
 
 thirdverse = \lyricmode {
-  \set stanza = "3. "
+  \stanza "3. "
   _ God made me a watch- er
   Up- on the cit- y wall
   And if I am a christ- ian
