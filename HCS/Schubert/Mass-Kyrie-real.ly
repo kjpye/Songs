@@ -57,7 +57,7 @@ dynamicsSopKyrie = {
 
 sopranoKyrie = \relative {
   \globalKyrie
-  b'2 c4 | d2 e4 | a,2(c8 b) | a2 r4 |
+  b'2^\markup\bold\huge Kyrie ^\markup\bold\huge\with-color "red" STAND c4 | d2 e4 | a,2(c8 b) | a2 r4 |
   b2 c4 | d2 e4 | b2(a4) | b4 8. 16 8 8 | c2 4 |
   r4 c8. 16 8 8 | b2 d8. 16 | a2(cis4) | d2 r4 | R2. | % 4a
   R2. | b2 c4 | d2 e4 | a,2(c8 b) | a2 r4 |

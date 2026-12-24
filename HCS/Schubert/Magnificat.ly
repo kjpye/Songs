@@ -1,4 +1,4 @@
-\version "2.25.24"
+\version "2.27.6"
 
 \include "../kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -131,12 +131,13 @@ dynamicsSop = {
 }
 
 soprano = \relative {
+  \set breathMarkType = #'tickmark
   \global
   R1*3 | r2 r4 g' |
-  c4 8 8 d4 e8 8 | f4 e d4. 8 | c4 e d fis |
-  g4. 8 4 f8 8 | e2 d4 f | e d c8 c d d | % 2a
-  e2 e,4 e' | f4. 8 e4 c | a'4. 8 g2 |
-  fis4 8 8 g4 e | d2. 4 | b2 r |
+  c4 8 8 d4 e8 8 | f4 e d4. 8 | c4 \breathe e d fis |
+  g4. 8 4 f8 8 | e2 d4 \breathe f | e d c8 c d d | % 2a
+  e2 e,4 \breathe e' | f4. 8 e4 \breathe c | a'4. 8 g2 |
+  fis4 8 8 g4 e | d2. 4 | b4 r r2 |
   R1*2 | g4 b8 c d4. 8 | % 3a
   d4 c8 c b4 8 8 | 4(d8) e fis4 4 | R1 |
   a,4 c8 d e4. 8 | 4 d8 d cis4 c8 c | c4(e8) f g4 g |
@@ -320,12 +321,13 @@ dynamicsAlto = {
 }
 
 alto = \relative {
+  \set breathMarkType = #'tickmark
   \global
   R1*3 | r2 r4 g' |
-  g4 8 8 4 8 8 | f(g) 4 4. 8 | e4 g g c |
-  b4. 8 bes4 a 8 8 | 2 f4 g | g e4 8 8 a a | % 2a
-  a4(gis8 fis) gis4 4 | 4. 8 4 c | 4. 8 2 |
-  a4 8 8 bes4 4 | 2 a | g r |
+  g4 8 8 4 8 8 | f(g) 4 4. 8 | e4 \breathe g g c |
+  b4. 8 bes4 a 8 8 | 2 f4 \breathe g | g e4 8 8 a a | % 2a
+  a4(gis8 fis) gis4 \breathe 4 | 4. 8 4 \breathe c | 4. 8 2 |
+  a4 8 8 bes4 4 | 2 a | g4 r r2 |
   R1*3 | % 3a
   r2 e4 g8 a | b4. 8 4 a8 a | 4 8 8 8 8 gis4 |
   a4 r r2 | r fis4 a8 b | c4. 8 4 b8 8 |
@@ -510,12 +512,13 @@ dynamicsTenor = {
 }
 
 tenor = \relative {
+  \set breathMarkType = #'tickmark
   \global
   R1*3 | r2 r4 g |
-  e'4 8 8 d4 c8 c | c(d) c4 c b | c c d d |
-  d4. 8 cis4 d8 8 | 4(cis) d d | c b c8 c a a | % 2a
-  b2 4 4 | 4. 8 c4 c | f4. 8 2 |
-  ees4 8 8 e4 e | d(g2) fis4 | g2 r |
+  e'4 8 8 d4 c8 c | c(d) c4 c b | c \breathe c d d |
+  d4. 8 cis4 d8 8 | 4(cis) d \breathe d | c b c8 c a a | % 2a
+  b2 4 \breathe 4 | 4. 8 c4 \breathe c | f4. 8 2 |
+  ees4 8 8 e4 e | d(g2) fis4 | g4 r r2 |
   R1*3 | % 3a
   a,4 c8 d e4. 8 | 4 d8 d cis4 8 8 | d4 ees e e |
   R1 | b4 d8 e fis4. 8 | 4 g8 e d4 8 8 |
@@ -700,12 +703,13 @@ dynamicsBass = {
 }
 
 bass = \relative {
+  \set breathMarkType = #'tickmark
   \global
   R1*3 | r2 r4 g |
-  c,4 c'8 8 b4 bes8 8 | a(b) c4 g4. 8 | c,4 c' b a |
-  g4. 8 e4 f8 g | a2 d,4 b' | c gis a8 a f f | % 2a
-  e2 4 4 | d4. 8 c4 c' | f,4. 8 c'2 |
-  c4 8 8 cis4 4 | d2. 4 | g,2 r |
+  c,4 c'8 8 b4 bes8 8 | a(b) c4 g4. 8 | c,4 \breathe c' b a |
+  g4. 8 e4 f8 g | a2 d,4 \breathe b' | c gis a8 a f f | % 2a
+  e2 4 \breathe 4 | d4. 8 c4 \breathe c' | f,4. 8 c'2 |
+  c4 8 8 cis4 4 | d2. 4 | g,4 r r2 |
   R1*2 | r2 d4 f8 g | % 3a
   a4. 8 4 g8 g | fis4 8 8 4. 8 | 4(f) e2 |
   r2 e4 g8 a | b4. 8 4 a8 8 | 4 g8 8 4 4 |

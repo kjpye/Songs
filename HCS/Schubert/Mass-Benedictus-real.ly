@@ -52,7 +52,7 @@ dynamicsSopSoloBenedictus = {
 
 sopranoSoloBenedictus = \relative {
   \globalBenedictus
-  R2.^\markup\bold\huge Benedictus | R | r4 r8 r b'8 c | d4.~8 b g | fis4(a8) c4 8 |
+  R2.^\markup\bold\huge Benedictus ^\markup\bold\huge\with-color "red" SIT | R | r4 r8 r b'8 c | d4.~8 b g | fis4(a8) c4 8 |
   b4 a16 g cis4(\grace {d16 c} b16) c | d4. r4 r8 | 4.~8(e16 d) c(b) | 8.(c16) 8 r4 8 | 4 16 16 8(d16 c) b a |
   ais8. b16 8 r4 r8 | c8.(d16) e8 cis4 d8 | c8.(d16) e8 cis4 d8 | 4. 16(c) b(a) gis(a) | b8. a16 g8 8(a) ais |
   b4. r4 r8 | d4(dis8) e16(b) d(c) b(a) | g8. a16 b8 c4 fis,8 | g4. r4 r8 | r d g b d r |
@@ -67,7 +67,7 @@ sopranoSoloBenedictus = \relative {
   r8 ees8. 16 16(d) 8 r | r d8. 16 g8 d r |e8.(fis16) g8 4 d8 | e8.(fis16) g8 4 d8 | % 33a
   r8 g b, b16(c) d(e) d(c) | b8. c16 d8 g(fis8.) 16 |
   fis4. r4 r8 | r g(b,) c8. e16 gis(a) |
-  d,8. c16 b8 a(e'8.) d16 | g,4 r8 r4 r8 | % 34a
+  d,8. c16 b8 a(e'8.) d16 | g,4 r8^\markup\bold\huge\with-color "red" STAND r4 r8 | % 34a
   R2.*3 \section \key d \major \time 2/4 |
   R2*5 |
   R2*14 | % 35

@@ -167,8 +167,11 @@ wordsSopAgnusDei = \lyricmode {
   mi -- se -- re -- re, mi -- se -- re -- re nob -- is,
   mi -- se -- re -- re nob -- is,
   mi -- se -- re -- re, mi -- se -- re -- re nob -- is,
-  mi -- se -- re -- re nob -- is,
-  mi -- se -- re -- re, mi -- se -- re -- re nob -- is.
+%  mi -- se -- re -- re nob -- is,
+%  mi -- se -- re -- re, mi -- se -- re -- re nob -- is.
+                                % 39c
+  Do -- na no -- bis pa -- cem,
+  do --na no -- bis, do -- na no -- bis pa -- cem!
 }
 
 wordsSopAgnusDeiMidi = \lyricmode {
@@ -176,8 +179,8 @@ wordsSopAgnusDeiMidi = \lyricmode {
   "\nmi" se re "re, " mi se re "re " nob "is, "
   "\nmi" se re "re " nob "is, "
   "\nmi" se re "re, " mi se re "re " nob "is, "
-  "\nmi" se re "re " nob "is, "
-  "\nmi" se re "re, " mi se re "re " nob "is. "
+  "\nDo" "na " no "bis " pa "cem, "
+  "\ndo""na " no "bis, " do "na " no "bis " pa "cem! "
 }
 
 dynamicsAltoAgnusDei = {
@@ -210,8 +213,11 @@ wordsAltoAgnusDei = \lyricmode {
   mi -- se -- re -- re, mi -- se -- re -- re nob -- is,
   mi -- se -- re -- re nob -- is,
   mi -- se -- re -- re, mi -- se -- re -- re nob -- is,
-  mi -- se -- re -- re nob -- is,
-  mi -- se -- re -- re, mi -- se -- re -- re nob -- is.
+%  mi -- se -- re -- re nob -- is,
+%  mi -- se -- re -- re, mi -- se -- re -- re nob -- is.
+                                % 39c
+  Do -- na no -- bis pa -- cem,
+  do --na no -- bis, do -- na no -- bis pa -- cem!
 }
 
 wordsAltoAgnusDeiMidi = \lyricmode {
@@ -219,8 +225,8 @@ wordsAltoAgnusDeiMidi = \lyricmode {
   "\nmi" se re "re, " mi se re "re " nob "is, "
   "\nmi" se re "re " nob "is, "
   "\nmi" se re "re, " mi se re "re " nob "is, "
-  "\nmi" se re "re " nob "is, "
-  "\nmi" se re "re, " mi se re "re " nob "is. "
+  "\nDo" "na " no "bis " pa "cem, "
+  "\ndo""na " no "bis, " do "na " no "bis " pa "cem! "
 }
 
 dynamicsTenorAgnusDei = {
@@ -253,8 +259,11 @@ wordsTenorAgnusDei = \lyricmode {
   mi -- se -- re -- re, mi -- se -- re -- re nob -- is,
   mi -- se -- re -- re nob -- is,
   mi -- se -- re -- re, mi -- se -- re -- re nob -- is,
-  mi -- se -- re -- re nob -- is,
-  mi -- se -- re -- re, mi -- se -- re -- re nob -- is.
+%  mi -- se -- re -- re nob -- is,
+%  mi -- se -- re -- re, mi -- se -- re -- re nob -- is.
+                                % 39c
+  Do -- na no -- bis pa -- cem,
+  do --na no -- bis, do -- na no -- bis pa -- cem!
 }
 
 wordsTenorAgnusDeiMidi = \lyricmode {
@@ -262,8 +271,8 @@ wordsTenorAgnusDeiMidi = \lyricmode {
   "\nmi" se re "re, " mi se re "re " nob "is, "
   "\nmi" se re "re " nob "is, "
   "\nmi" se re "re, " mi se re "re " nob "is, "
-  "\nmi" se re "re " nob "is, "
-  "\nmi" se re "re, " mi se re "re " nob "is. "
+  "\nDo" "na " no "bis " pa "cem, "
+  "\ndo""na " no "bis, " do "na " no "bis " pa "cem! "
 }
 
 dynamicsBassAgnusDei = {
@@ -282,8 +291,8 @@ bassAgnusDei = \relative {
   b,8. 16 8 e fis8. e16 a,8 fis' | e4(a) d, r | R1 |
   R1*4 |
   R1*3 | % 38a
-  R1*2 | cis8.^\markup\halign #RIGHT Tutti b16 e,8 cis b4(e) |
-  a4 r a'8. 16 8 d | fis,8. 16 8 b cis8. b16 e,8 cis | b4(e) a, r |
+  R1*2 | cis'8.^\markup\halign #RIGHT Tutti b16 e,8 cis b4(e) |
+  a,4 r a'8. 16 8 d | fis,8. 16 8 b cis8. b16 e,8 cis | b4(e) a, r |
   R1*2 |
   R1*3 | % 39a
   R1*3 |
@@ -297,8 +306,13 @@ wordsBassAgnusDei = \lyricmode {
   mi -- se -- re -- re, mi -- se -- re -- re, mi -- se -- re -- re nob -- is,
   mi -- se -- re -- re nob -- is,
   mi -- se -- re -- re, mi -- se -- re -- re, mi -- se -- re -- re nob -- is,
-  mi -- se -- re -- re nob -- is,
-  mi -- se -- re -- re, mi -- se -- re -- re, mi -- se -- re -- re nob -- is.
+%  mi -- se -- re -- re nob -- is,
+%  mi -- se -- re -- re, mi -- se -- re -- re, mi -- se -- re -- re nob -- is.
+                                % 39c
+  Do -- na o -- bis pa -- cem,
+  do -- na pa -- cem, do -- na no -- bis,
+  do -- na no -- bis pa -- cem!
+  
 }
 
 wordsBassAgnusDeiMidi = \lyricmode {
@@ -306,8 +320,9 @@ wordsBassAgnusDeiMidi = \lyricmode {
   "\nmi" se re "re, " mi se re "re, " mi se re "re " nob "is, "
   "\nmi" se re "re " nob "is, "
   "\nmi" se re "re, " mi se re "re, " mi se re "re " nob "is, "
-  "\nmi" se re "re " nob "is, "
-  "\nmi" se re "re, " mi se re "re, " mi se re "re " nob "is. "
+  "\nDo" "na " o "bis " pa "cem, "
+  "\ndo" "na " pa "cem, " do "na " no "bis, "
+  "\ndo" "na " no "bis " pa "cem! "
 }
 
 pianoRHoneAgnusDei = \relative {

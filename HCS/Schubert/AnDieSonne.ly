@@ -1,4 +1,4 @@
-\version "2.25.24"
+\version "2.27.6"
 
 \include "../kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -83,6 +83,7 @@ dynamicsSop = {
 }
 
 soprano = \relative {
+  \set breathMarkType = #'tickmark
   \global
   r16 | r2 r4 r8. a'16 | a4. g8 f8. g16 a8. b16 | c2. r8. 16 |
   bes4. a8 g8. a16 bes8. cis16 | d2. r8. 16 | cis4 4 d e | cis2 d4. r16 16 | f2~4.. 16 |
@@ -95,14 +96,14 @@ soprano = \relative {
   bes8(d) f4 2~ | 4 bes, a ees'8(c) | bes4 r r2 | r2 r4 fis' | g4. f8 8(ees) d(c) | bes4 d c r | % 5a
   R1*2 | r4 a a a | bes4. 8 ces4 des | ces2 bes | aes4. 8 bes4 4 | ces2. f,4 |
   ges2 r | R1*3 | r2 r4 des' | 2 bes4 des | 2 aes | ces4 4 bes aes |
-  ges2. 4 | 4 f c' ees | des2 c | bes2. 4 | 4 4 aes g | aes2 r8. 16 bes8. c16 | % 6a
+  ges2. \breathe 4 | 4 f c' ees | des2 c | bes2. 4 | 4 4 aes g | aes2 r8. 16 bes8. c16 | % 6a
   des4. 8 4 ces | bes2 r8. 16 c8. d16 | ees4. 8 4 des | c2 r4 e | f1 | f,2 f |
   ges2 f | ees2. 4 | des2.\fermata aes'4 | 2 f4 aes | 2 ees | ges4. 8 bes4 4 | aes2. des4 | 8(ces) 4 4 4 | 2(bes4) aes |
   ges2 r | R1 | r4 fis4 4 4 | 2(e~) | e dis | e r8. g16 a8. b16 | c4. 8 4 b | % 7a
   a2 r8. 16 b8. cis16 | d4. 8 4 c | b2. dis4 | e1 | e,2 2 | f e | d2. 4 |
   c2.\fermata r8. a'16 | 4. g8 f8. g16 a8. b16 | c2. r8. 16 | bes4. a8 g8. a16 bes8. cis16 | d2. r8. 16 |
   cis4 4 d e | cis2 d4. r16 d | f2~4.. 16 | e4 f g b, | c2 r | r4 r8. e16 4 4 | % 8a
-  e4. 8 d4 cis | d2 r | r4 r8. fis16 4 4 | 4. 8 e4 dis | e2 r | R1 |
+  e4. 8 d4 cis | d2 r | r4 r8. fis16 4 4 | 4.. 16 e4 dis | e2 r | R1 |
   r2 r4 c | d4. 8 4 4 | e,2. bes'4 | a2 4 bes | a4. 8 g4 4 | f1~ | 2 r |
 }
 
@@ -224,6 +225,7 @@ dynamicsAlto = {
 }
 
 alto = \relative {
+  \set breathMarkType = #'tickmark
   \global
   r16 | r2 r4 r8. f'16 | 4. c8 a8. c16 f8. d16 | c2. r8. a'16 |
   g4. d8 bes8. d16 g8. e16 | d2. r8. f16 | e4 a bes4 4 | a2 4. r8 | r4 r8. 16 b4.. 16 |
@@ -236,14 +238,14 @@ alto = \relative {
   r2 r4 f' | d' d ees a, | bes8(d) f,4 2~ | 4 bes a c | b4. 8 c4 g | f e f r | % 5a
   R1*2 | r4 ees4 4 4 | des4. 8 ees4 fes | ees2 des | ees4. 8 4 4 | 2 ces |
   bes2 r | R1*3 | r2 r4 ges' | 2 4 4 | des2 2 | ces4 4 des4 4 |
-  des2. 4 | c c ees ges | f2 ges | f2. 4 | e e e e | f2 r | % 6a
+  des2. \breathe 4 | c c ees ges | f2 ges | f2. 4 | e e e e | f2 r | % 6a
   r2 r8. des16 8. 16 | 4. 8 bes'4 aes | g2 r8. ees16 8. 16 | ees4. 8 c'4 bes | aes2 r | r des, |
   ees2 des | des c | des2.\fermata 4 | 2 4 4 | aes2 2 | des4. 8 ees4 4 | f2. aes4 | ges4 4 4 aes | f2. 4 |
   ees2 r | R1 | r4 dis4 4 4 | b1~ | 2 2 | 2 r | r r8. c16 8. 16 | % 7a
   c4. 8 a'4 g | fis2 r8. d16 8. 16 | 4. 8 b'4 a | g2 r | r c, | d c | c b |
   c2.\fermata r8. f16 | 4. c8 a8. c16 f8. d16 | c2. r8. a'16 |g4. d8 bes8. d16 g8. e16 | d2. r8. f16 |
   e4 a bes4 4 | a2 4. r8 | r4 r8. a16 b4.. 16 | c4 c g f | e2 r | r4 r8. g16 4 4 | % 8a
-  g4. 8 a4 g | f2 r | r4 r8. a16 4 4 | 4. 8 b4 a | g2 r | R1 |
+  g4. 8 a4 g | f2 r | r4 r8. a16 4 4 | 4.. 16 b4 a | g2 r | R1 |
   R1 | r2 r4 g | c4. 8 4 e, | f2. 4 | 4. 8 e4 c | 1~ | 2 r |
 }
 
@@ -359,6 +361,7 @@ dynamicsTenor = {
 }
 
 tenor = \relative {
+  \set breathMarkType = #'tickmark
   \global
   r16 | R1 | r2 r4 r8. f16 | g4. 8 e8. f16 g8. a16 |
   bes2. r8. g16 | a4. g8 f8. g16 a8. b16 | cis4 e f g | e4. 8 g4. r16 f, | d'2~4.. 16 |
@@ -371,14 +374,14 @@ tenor = \relative {
   d'4 d ees a, | bes8(d) f4 2~ | 4 bes, a ees'8(c) | bes4 r r c | d4. 8 c4 d8(ees) | d4 bes a r | % 5a
   R1*2 | r4 c c c | bes4. ges'8 4 bes, | ces2 ges | aes4. 8 g4 g | aes2 2 |
   ges2 r | R1*3 | r2 r4 bes | 2 des4 bes | aes2 des | ges,4 4 4 f |
-  ges2. 4 | c f, f' c | des2 a | bes2. 4 | g g c bes | aes2 r | % 6a
+  ges2. \breathe 4 | c f, f' c | des2 a | bes2. 4 | g g c bes | aes2 r | % 6a
   r2 r8. f16 ges8. aes16 | bes4. 8 4 4 | 2 r8. g16 aes8. bes16 | c4. 8 4 4 | 2 r | r des4(aes) |
   aes2 2 | 2. 4 | f2.\fermata 4 | 2 aes4 f | ees2 aes | ges4. 8 4 4 | f2. f'4 | ees4 4 4 4 | d2. 4 |
   ees2 r | R1 | r4 a, a a | g1 | fis | g2 r | r r8. e16 f8. g16 | % 7a
   a4. 8 4 4 | 2 r8. fis16 g8. a16 | b4. 8 4 4 | 2 r | r c4(g) | 2 2 | 2. 4 |
   e2.\fermata r4 | r2 r4 r8. f16 | g4. f8 e8. f16 g8. a16 | bes2. r8. g16 | a4. g8 f8. g16 a8. b16 |
   cis4 e f g | e4. 8 g4. r16 f, | d'2~4.. 16 | c4 c c d | c2 r | r4 r8. 16 4 4 | % 8a
-  cis4. 8 f4 e | d2 r | r4 r8. 16 4 4 | dis4. 8 g4 fis | e2 r | r2 r4 e |
+  cis4. 8 f4 e | d2 r | r4 r8. 16 4 4 | dis4.. 16 g4 fis | e2 r | r2 r4 e |
   f4. 8 4 4 | g,2. 4 | 4. 8 4 4 | f2. d'4 | c4. 8 4 b | a1~ | 2 r |
 }
 
@@ -496,6 +499,7 @@ dynamicsBass = {
 }
 
 bass = \relative {
+  \set breathMarkType = #'tickmark
   \global
   r16 | R1 | r2 r4 r8. d16 | e4. d8 c8. d16 e8. fis16 |
   g2. r8. e16 | f4. e8 d8. e16 f8. gis16 | a4 4 4 g | 4. 8 f4. r8 | r4 r8. f16 g4.. 16 |
@@ -508,14 +512,14 @@ bass = \relative {
   R1 | r2 r4 f' | d' d ees8(c) a4 | bes8(d) f,4 f aes | g4. 8 c4 c, | f4 f f r | % 5a
   r4 f f f | ges4. 8 4 4 | 1~ | 1~ | 2 ges, | ces4. 8 bes4 4 | aes2 des |
   ges,2 r | R1*3 | r2 r4 ges' | 2 4 4 | f2 f | ees4 4 des ces |
-  bes2. 4 | a a a a | bes2 ees | des2. 4 | c c c c | f2 r | % 6a
+  bes2. \breathe 4 | a a a a | bes2 ees | des2. 4 | c c c c | f2 r | % 6a
   r2 r8. des16 ees8. f16 | ges4. 8 4 f | ees2 r8. 16 f8. g16 | aes4. 8 4 g | f2 r | r des |
   c2 des | aes2. 4 | des2.\fermata 4 | 2 4 4 | c2 c | bes4. 8 c4 c | des2. r4 | r2 r4 aes | bes2. 4 |
-  ees4. des8 ces4 bes | a2 bes | 2. 4 | 1 | 1 | e2 r | r r8. c16 d8. e16 | % 7a
+  ees4. des8 ces4 bes | a2 \breathe bes | 2. 4 | 1 | 1 | e2 r | r r8. c16 d8. e16 | % 7a
   f4. 8 4 e | d2 r8. 16 e8. fis16 | g4. 8 4 fis | e2 r | r c | b2 c | g2. 4 |
-  c2.\fermata r4 | r2 r4 r8. d16 | e4. d8 c8. d16 e8. fis16 | e2. r8. c16 | d4. e8 d8. e16 f8. gis16 |
+  c2.\fermata r4 | r2 r4 r8. d16 | e4. d8 c8. d16 e8. fis16 | g2. r8. c,16 | d4. e8 d8. e16 f8. gis16 |
   a4 a a g | 4. 8 f4. r8 | r4 r8. 16 g4.. 16 | c4 a e g | c,4.. 16 4 4 | bes'2. 4 | % 8a
-  a2. 4 | d,4. 8 4 4 | c'2. 4 | b2. b,4 | c2 r4 e | g4. 8 4 bes, |
+  a2. 4 | d,4.. 16 4 4 | c'2. 4 | b2. b,4 | c2 r4 e | g4. 8 4 bes, |
   a2. 4 | bes4. 8 4 b | c2. 4 | d2 4 bes | c4. 8 4 4 | f1~ | 2 r |
   \bar "|."
 }

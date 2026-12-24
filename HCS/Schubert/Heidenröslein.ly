@@ -1,4 +1,4 @@
-\version "2.25.24"
+\version "2.27.6"
 
 \include "../kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -83,7 +83,7 @@ wordsChorus = \lyricmode {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "[Chorus] Once" a boy a wild __ rose __ spied,
   In the hedge -- row grow -- ing;
   Fresh in all her youth -- full __ pride,
@@ -92,7 +92,7 @@ wordsOne = \lyricmode {
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   "[Solo] Said" the boy I’ll ga -- ther __ you,
   wild rose in the hea -- ther!
   Said the rose then I’ll __ pierce you,
@@ -101,7 +101,7 @@ wordsTwo = \lyricmode {
 }
 
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   "[Tutti] Thought" -- less -- ly he pull’d the rose,
   In the hedge -- row grow -- ing;
   But her thorns their spears op -- pose,
@@ -116,7 +116,7 @@ wordsSingle = {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Once " "a " "boy " "a " "wild "  "rose "  "spied, "
   "\nIn " "the " hedge "row " grow "ing; "
   "\nFresh " "in " "all " "her " youth "full "  "pride, "
@@ -125,7 +125,7 @@ wordsMidi = \lyricmode {
   "\nLit" "tle " "wild " "rose, " "wild " "rose " "red, "
   "\nIn " "the " hedge "row " grow "ing.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\n[Solo] Said " "the " "boy " "I’ll " ga "ther "  "you, "
   "\nwild " "rose " "in " "the " hea "ther! "
   "\nSaid " "the " "rose " "then " "I’ll "  "pierce " "you, "
@@ -134,7 +134,7 @@ wordsMidi = \lyricmode {
   "\nLit" "tle " "wild " "rose, " "wild " "rose " "red, "
   "\nIn " "the " hedge "row " grow "ing.\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\n[Tutti] Thought" less "ly " "he " "pull’d " "the " "rose, "
   "\nIn " "the " hedge "row " grow "ing; "
   "\nBut " "her " "thorns " "their " "spears " op "pose, "

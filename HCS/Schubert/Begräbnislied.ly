@@ -1,4 +1,4 @@
-\version "2.25.13"
+\version "2.27.6"
 
 \include "../kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -67,7 +67,7 @@ RehearsalTrack = {
 
 dynamicsSop = {
   \override DynamicTextSpanner.style = #'none
-  s2.. s8\pp | s1*3 | s2..\f s8\p | s1 | s2 s\cresc | s1\f\< | s1\ff |
+  s2.. s8\pp | s1*2 | s2 s\cresc | s2..\f s8\p | s1 | s2 s\cresc | s1\f\< | s1\ff |
   s8 s4.\pp s\< s8\! | s8\> s\! s2. | s8 s4\< s\! s4.\> | s1\! | s4 s\cresc s2\f | s2 s8 s4.\mf | % 2
   s1\fp | s\fp | s\fp | s1*2 | s2.. s8\pp | s1 | s4 s4.\fp s\cresc |
   s1\mf | s2 s\cresc | s1*2 | s1\f | s2\cresc s\f\> | s1\pp | s |
@@ -79,7 +79,7 @@ soprano = \relative {
   bes4 fis g4.\fermata 8 | 4. 8 4 4 | bes4. 8 4 4 | b4. 8 c4 4 | bes4. 8 2\fermata |
   r8 f f f f8. 16 8 g | aes4 r r2 | r8 aes8 8 8 8. 16 8 bes | % 2a
   c4 r r2 | r8. c16 d8. 16 ees8. bes16 b8. 16 | c2->\fermata r8 g f ees |
-  aes4. r16 f ees4 d | f2->\fermata r8 e aes g | f4. r16 f d4. 8 | c1 | % 3a
+  aes4. r16 f ees4 d | f2->\fermata r8 e aes g | f4. r16 f d4. 8 | c1-> | % 3a
   R1 | r2\fermata r4. g'8 | 4. 8 aes8. 16 4 | r8 aes bes4. b8 c8. bes16 |
   aes8. 16 f8 8 g4\fermata r8 g | 4. 8 4 a | bes4. 8 4 4 | b4. 8 c4 c | % 4a
   bes4 4 g\fermata g | b4. 8 c4. ees,8 | 4 g c,2 | R1\fermata |
@@ -122,7 +122,7 @@ wordsWomenMidi = \lyricmode {
 
 dynamicsAlto = {
   \override DynamicTextSpanner.style = #'none
-  s2.. s8\pp | s1*3 | s2..\f s8\p | s1 | s2 s\cresc | s1\f\< | s1\ff |
+  s2.. s8\pp | s1*2 | s2 s\cresc | s2..\f s8\p | s1 | s2 s\cresc | s1\f\< | s1\ff |
   s8 s4.\pp s\< s8\! | s8\> s\! s2. | s8 s4\< s\! s4.\> | s1\! | s4 s\cresc s2\f | s2 s8 s4.\mf | % 2
   s1\fp | s\fp | s\fp | s1*2 | s2.. s8\pp | s1 | s4 s4.\fp s\cresc |
   s1\mf | s2 s\cresc | s1*2 | s1\f | s2\cresc s\f\> | s1\pp | s |
@@ -159,7 +159,7 @@ wordsAlto = \lyricmode {
 
 dynamicsTenor = {
   \override DynamicTextSpanner.style = #'none
-  s2.. s8\pp | s1*3 | s2..\f s8\p | s1 | s2 s\cresc | s1\f\< | s1\ff |
+  s2.. s8\pp | s1*2 | s2 s\cresc | s2..\f s8\p | s1 | s2 s\cresc | s1\f\< | s1\ff |
   s1 | s8 s\pp s4\< s\> s\! | s1 | s4. s4\< s4.\> | s4\! s\cresc s2\f | s2 s8 s4.\mf | % 2
   s1\fp | s\fp | s\fp | s1*2 | s2.. s8\pp | s1 | s4 s4.\fp s\cresc |
   s1\mf | s2 s\cresc | s1*2 | s1\f | s2\cresc s\f\> | s1\pp | s |
@@ -213,7 +213,7 @@ wordsMenMidi = \lyricmode {
 
 dynamicsBass = {
   \override DynamicTextSpanner.style = #'none
-  s2.. s8\pp | s1*3 | s2..\f s8\p | s1 | s2 s\cresc | s1\f\< | s1\ff |
+  s2.. s8\pp | s1*2 | s2 s\cresc | s2..\f s8\p | s1 | s2 s\cresc | s1\f\< | s1\ff |
   s1 | s8 s\pp s4\< s\> s\! | s1 | s4. s4\< s4.\> | s4\! s\cresc s2\f | s2 s8 s4.\mf | % 2
   s1\fp | s\fp | s\fp | s1*2 | s2.. s8\pp | s1 | s4 s4.\fp s\cresc |
   s1\mf | s2 s\cresc | s1*2 | s1\f | s2\cresc s\f\> | s1\pp | s |

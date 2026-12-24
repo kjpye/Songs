@@ -1,4 +1,4 @@
-\version "2.25.24"
+\version "2.27.6"
 
 \include "../kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -213,7 +213,7 @@ wordsBassSolo = \lyricmode {
 dynamicsSop = {
   \override DynamicTextSpanner.style = #'none
   s1*2 | s2.. s8\p | s1*5 | s2.. s8\f |
-  s1 | s2. s4\p | s1 | s\cresc | s\ff | s2. s4\p | s1 | s2 s4\< s\> s1\! | % 2
+  s1 | s2.\> s4\p | s1 | s\cresc | s\ff | s2. s4\p | s1 | s2 s4\< s\> s1\! | % 2
   s2. s4\pp | s1*15 | s1*36 |
   s2 s4 s8 s\p | s1*3 | % 6d
   s1*6 | s1\cresc | s2.\ff\> s4\! | s2. s4\p | s1 |
@@ -412,7 +412,7 @@ wordsSopMidi = \lyricmode {
 dynamicsAlto = {
   \override DynamicTextSpanner.style = #'none
   s1*2 | s2.. s8\p | s1*5 | s2.. s8\f |
-  s1 | s2. s4\p | s1 | s\cresc | s\ff | s | s\p | s2 s4\< s\> s1\! | % 2
+  s1 | s2.\> s4\p | s1 | s\cresc | s\ff | s | s\p | s2 s4\< s\> s1\! | % 2
   s2. s4\pp | s1*15 | s1*36 |
   s2 s4 s8 s\p | s1*3 | % 6d
   s1*6 | s1\cresc | s2.\ff\> s4\! | s1 | s\p |
@@ -608,7 +608,7 @@ wordsAltoMidi = \lyricmode {
 dynamicsTenor = {
   \override DynamicTextSpanner.style = #'none
   s1*2 | s2.. s8\p | s1*5 | s2.. s8\f |
-  s1 | s2. s4\p | s1 | s\cresc | s\ff | s | s\p | s2 s4\< s\> s1\! | % 2
+  s1 | s2.\> s4\p | s1 | s\cresc | s\ff | s | s\p | s2 s4\< s\> s1\! | % 2
   s2. s4\pp | s1*15 | s1*36 |
   s2 s4 s8 s\p | s1*3 | % 6d
   s1*6 | s1\cresc | s2.\ff\> s4\! | s1 | s\p |
@@ -648,7 +648,7 @@ tenor = \relative {
   r4 | R2.*3 | r2
   bes4 | c4. bes8 aes g | g(aes8) 4 r8 c | 4. bes8 aes g | % 10a
   g4(aes) r8 c | 4.(bes8) aes(g) | aes2 4 | bes2 c4 |
-  ees2. | des8 f ees(des) c(bes) | ees2 g,4 | aes2
+  ees2. | des8 \breathe f ees(des) c(bes) | ees2 g,4 | aes2
   es'4 c2 4 | des2 ees4 | c2. | des8 8 ees(f) ges(f) | % 11a
   ees2 fes4 | c2 r4 | R2. | r2 ees4 | ges4. 8 8 8 |
   ges8(f) 4 des8 8 | 4 4 4 | 4. 8 ees fes | ees2
@@ -810,7 +810,7 @@ wordsTenorMidi = \lyricmode {
 dynamicsBass = {
   \override DynamicTextSpanner.style = #'none
   s1*2 | s2.. s8\p | s1*5 | s2.. s8\f |
-  s1 | s2. s4\p | s1 | s\cresc | s\ff | s | s\p | s1*2 | % 2
+  s1 | s2.\> s4\p | s1 | s\cresc | s\ff | s | s\p | s1*2 | % 2
   s1*2 | s2. s4\pp | s1*13 | s1*36 |
   s2 s4 s8 s\p | s1*3 | % 6d
   s1*6 | s1\cresc | s2.\ff\> s4\! | s1 | s\p |
@@ -842,10 +842,10 @@ bass = \relative {
   f4 g | c,2. r8 c | ees4. \breathe 8 4. 8 | des2 4 ees |
   aes4. 8 ces4 4 | fes,2 r | f4 8. 16 4 4 |
   c4.(ees8) aes2 | r8 c, aes c ees4 4 | aes,2. 4 | f'4. 8 4 4 | % 8a
-  ees2 4 4 | aes,4 4 bes4 4 | ees2. 4 | fes4-> 4 4 4 |
-  ees2 4 ees, | fes4-> 4 4 4 | ees2. r4 | R1 | r2 r4\fermata \section \time 3/4
+  ees2 4 4 | aes,4 4 bes4 4 | ees2. 4^\markup\with-color "red" "B1 only" | fes4-> 4 4 4 |
+  ees2 4 ees,^\markup\with-color "red" "B2 only" | fes4-> 4 4 4 | ees2. r4 | R1 | r2 r4\fermata \section \time 3/4
   \partial 4 r4 | R2.*3 | r2 % 9a
-  aes'4 | a4. bes8 bes, c16(d) | ees4 4 \breathe c | des4. bes8 ees ees | 4(aes)
+  aes'4^\markup\with-color "red" Tutti | a4. bes8 bes, c16(d) | ees4 4 \breathe c | des4. bes8 ees ees | 4(aes)
   r4 | R2.*3 | r2
   ees4 | f4. ees8 des c | bes4 bes' des | c4. 8 bes aes | ees2
   r4 | r2 des4 | c4. 8 8 8 | des4 4 r8 8 % 10a
@@ -1236,7 +1236,7 @@ ffz = #(make-dynamic-script "ffz")
 dynamicsPiano = {
   \override DynamicTextSpanner.style = #'none
   s1\p s1*7 | s2.. s8\f |
-  s1 | s2. s4\p | s1 | s\cresc | s\ff | s2. s4\p | s1*3 | % 2
+  s1 | s2.\> s4\p | s1 | s\cresc | s\ff | s2. s4\p | s1*3 | % 2
   s2 s\pp | s1*4 | s2 s\f | s1 | s2 s\p | s s4\> s\! | s4. s8\p s2 | s1*3 | s1\pp | s2 s\ff | s1 |
   s1\ffz | s\pp | s2 s\ff | s1 | s2..\> s8\! | s1*5 | s2 s\cresc | s1\fz | s\fp | s\p | s2 s\decresc | s2.. % 4
   s8 | s1\ff | s1*3 | s2 s\decresc | s1*3 | s1\p | s1*3 |
