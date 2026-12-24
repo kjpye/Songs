@@ -1,4 +1,4 @@
-\version "2.25.30"
+\version "2.27.6"
 
 \include "../kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -212,7 +212,7 @@ wordsTenorOne = \lyricmode {
   jol -- ly good ale __ and __ old. __
   jol -- ly good ale __ and __ old. __ % 14c
 
-  \set stanza = "2. "
+  \stanza "2. "
   seek. __ % 10c
   cheek __
   should __
@@ -256,7 +256,7 @@ wordsTenorOneMidi = \lyricmode {
   "\njol" "ly " "good " "ale "  "and "  "old. " 
   "\njol" "ly " "good " "ale "  "and "  "old. "  % 14c
 
-  \set stanza = "2. "
+  \stanza "2. "
   "\nseek. "  % 10c
   "\ncheek " 
   "\nshould " 
@@ -347,7 +347,7 @@ wordsTenorTwo = \lyricmode {
   
 %  Jol -- ly good ale __ and old. __
 
-  \set stanza = "2. "
+  \stanza "2. "
   seek. __ % 10c
   cheek __
   should __
@@ -395,7 +395,7 @@ wordsTenorTwoMidi = \lyricmode {
   
   "\nJol" "ly " "good " "ale "  "and " "old. " 
 
-  \set stanza = "2. "
+  \stanza "2. "
   "\nseek. "  % 10c
   "\ncheek " 
   "\nshould " 
@@ -681,7 +681,7 @@ wordsBassOne = \lyricmode {
   Whe -- ther it be new __ or __ old,
   good ale -- and __ old, __ and old __
 
-  \set stanza = "2. "
+  \stanza "2. "
   And Tib my wife, that
   as her life
   \nom Lov -- eth \yesm well good ale __ to seek,
@@ -735,7 +735,7 @@ wordsBassOneMidi = \lyricmode {
   "\nWhe" "ther " "it " "be " "new "  "or "  "old, "
   "\ngood " ale "and "  "old, "  "and " "old " 
 
-  \set stanza = "2. "
+  \stanza "2. "
   "\nAnd " "Tib " "my " "wife, " "that "
   "\nas " "her " "life "
   \nom Lov -- eth \yesm well good ale __ to seek,
@@ -887,7 +887,7 @@ wordsBassTwo = \lyricmode {
   Whe -- ther it be new __ or __ old,
   good ale -- and __ old, __ and old __
 
-  \set stanza = "2. "
+  \stanza "2. "
   And Tib my wife, that as her life
   \nom Lov -- eth \yesm well good ale __ to seek,
   Full oft drinks she, till ye may __ see
@@ -938,7 +938,7 @@ wordsBassTwoMidi = \lyricmode {
   "\nWhe" "ther " "it " "be " "new "  "or "  "old, "
   "\ngood " ale "and "  "old, "  "and " "old " 
 
-  \set stanza = "2. "
+  \stanza "2. "
   "\nAnd " "Tib " "my " "wife, " "that " "as " "her " "life "
   \nom Lov -- eth \yesm well good ale __ to seek,
   "\nFull " "oft " "drinks " "she, " "till " "ye " "may "  "see "

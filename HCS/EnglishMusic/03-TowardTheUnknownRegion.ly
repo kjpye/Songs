@@ -1,4 +1,4 @@
-\version "2.25.29"
+\version "2.27.6"
 
 \include "../kjp.ly"
 \include "predefined-guitar-fretboards.ly"

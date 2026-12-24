@@ -1,4 +1,4 @@
-\version "2.25.28"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -1020,6 +1020,7 @@ pianoLHtwo = \relative {
           }
           <<
             \new Voice \TempoTrack
+            \new Voice \RehearsalTrack
             \new Voice \soprano
             \addlyrics \wordsSopSingle
           >>
@@ -1130,6 +1131,7 @@ pianoLHtwo = \relative {
         }
         <<
           \new Voice \TempoTrack
+          \new Voice \RehearsalTrack
           \new Dynamics \with {alignAboveContext = sopsolo} \dynamicsSopSolo
           \new Voice \sopranoSolo
           \addlyrics \wordsSopSolo
@@ -1142,6 +1144,7 @@ pianoLHtwo = \relative {
           }
           <<
             \new Voice \TempoTrack
+          \new Voice \RehearsalTrack
             \new Voice \soprano
             \addlyrics \wordsSopSingle
           >>
@@ -1253,6 +1256,7 @@ pianoLHtwo = \relative {
         <<
           \magnifyStaff #4/7
           \new Voice \TempoTrack
+          \new Voice \RehearsalTrack
           \new Dynamics \with {alignAboveContext = sopsolo} \teeny \dynamicsSopSolo
           \new Voice \sopranoSolo
           \addlyrics {\tiny \wordsSopSolo}
@@ -1265,6 +1269,7 @@ pianoLHtwo = \relative {
           }
           <<
             \new Voice \TempoTrack
+          \new Voice \RehearsalTrack
             \new Dynamics \with {alignAboveContext = soprano} \dynamicsSop
             \new Voice \soprano
             \addlyrics \wordsSopSingle
@@ -1385,6 +1390,7 @@ pianoLHtwo = \relative {
         <<
           \magnifyStaff #4/7
           \new Voice \TempoTrack
+          \new Voice \RehearsalTrack
           \new Dynamics \with {alignAboveContext = sopsolo} \teeny \dynamicsSopSolo
           \new Voice \sopranoSolo
           \addlyrics {\tiny \wordsSopSolo}
@@ -1398,6 +1404,7 @@ pianoLHtwo = \relative {
           <<
           \magnifyStaff #4/7
             \new Voice \TempoTrack
+          \new Voice \RehearsalTrack
             \new Dynamics \with {alignAboveContext = soprano} \teeny \dynamicsSop
             \new Voice \soprano
             \addlyrics {\tiny \wordsSopSingle}
@@ -1517,6 +1524,7 @@ pianoLHtwo = \relative {
         <<
           \magnifyStaff #4/7
           \new Voice \TempoTrack
+          \new Voice \RehearsalTrack
           \new Dynamics \with {alignAboveContext = sopsolo} \teeny \dynamicsSopSolo
           \new Voice \sopranoSolo
           \addlyrics {\tiny \wordsSopSolo}
@@ -1530,6 +1538,7 @@ pianoLHtwo = \relative {
           <<
           \magnifyStaff #4/7
             \new Voice \TempoTrack
+          \new Voice \RehearsalTrack
             \new Dynamics \with {alignAboveContext = soprano} \teeny \dynamicsSop
             \new Voice \soprano
             \addlyrics {\tiny \wordsSopSingle}
@@ -1641,6 +1650,7 @@ pianoLHtwo = \relative {
 %   \articulate
     <<
       <<
+        \new Voice \RehearsalTrack
                                 % Soprano Solo staff
         \new Staff = sopsolo \with {
           instrumentName = "Soprano Solo"
@@ -1779,6 +1789,7 @@ pianoLHtwo = \relative {
           }
           <<
             \new Voice \TempoTrack
+          \new Voice \RehearsalTrack
             \new Voice \soprano
             \addlyrics \wordsSopMidi
           >>
@@ -1943,6 +1954,7 @@ pianoLHtwo = \relative {
           }
           <<
             \new Voice \TempoTrack
+          \new Voice \RehearsalTrack
             \new Voice \soprano
           >>
                                 % Single alto staff
@@ -2025,6 +2037,7 @@ pianoLHtwo = \relative {
           }
           <<
             \new Voice \TempoTrack
+          \new Voice \RehearsalTrack
             \new Voice \soprano
           >>
                                 % Single alto staff
