@@ -1,4 +1,4 @@
-\version "2.25.16"
+\version "2.27.6"
 
 \include "../kjp.ly"
 \include "articulate.ly"
@@ -72,27 +72,27 @@ chorusMen = \lyricmode {
 verses = 6
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
 }
   
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
 }
   
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
 }
   
 wordsFour = \lyricmode {
-  \set stanza = "4."
+  \stanza "4."
 }
   
 wordsFive = \lyricmode {
-  \set stanza = "5."
+  \stanza "5."
 }
   
 wordsSix = \lyricmode {
-  \set stanza = "6."
+  \stanza "6."
 }
   
 wordsMidi = \lyricmode {

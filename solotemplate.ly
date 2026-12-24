@@ -1,6 +1,6 @@
-\version "2.25.0"
+\version "2.27.6"
 
-\include "../kjp.ly"
+\include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
@@ -36,19 +36,18 @@ today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 global = {
   \key f \major
   \time 3/4
-  \tempo 4=120
   \partial 4
 }
 
 TempoTrack = {
   \global
+  \tempo 4=120
   \set Score.tempoHideNote = ##t
 }
 
 RehearsalTrack = {
 %  \set Score.currentBarNumber = #5
-  \textMark \markup { \box "1a" }
-  s2 s2
+  \textMark \markup\box "1a" s2.*4
 }
 
 ChordTrack = \chordmode {
@@ -120,23 +119,20 @@ pianoLHtwo = \relative {
       <<
         \new ChoirStaff
         <<
-          \new Dynamics \TempoTrack
-          \new Dynamics \dynamicsMelody
-          \new Staff \with {
-            \consists "Volta_engraver"
-            \accidentalStyle Score.modern
+          \new Staff = melody \with {
           }
           <<
             \new Voice \RehearsalTrack
-            \new Voice = "melody" \melody
-            \new Lyrics \lyricsto "melody" \wordsOne
-            \new Lyrics \lyricsto "melody" \wordsTwo
+            \new Dynamics \TempoTrack
+            \new Dynamics \with {alignAboveContext = melody} \dynamicsMelody
+            \new Voice \melody
+            \addlyrics \wordsOne
+            \addlyrics \wordsTwo
           >>
         >>
         \new PianoStaff
         <<
           \new Staff = pianorh \with {
-            \accidentalStyle Score.modern
           }
           <<
             \new Voice \pianoRHone
@@ -144,7 +140,6 @@ pianoLHtwo = \relative {
           >>
           \new Dynamics \dynamicsPiano
           \new Staff = pianolh \with {
-            \accidentalStyle Score.modern
           }
           <<
             \clef "bass"
@@ -156,12 +151,28 @@ pianoLHtwo = \relative {
     >>
     \layout {
       indent = 1.5\cm
-      \context {
-        \Score
-        \remove "Volta_engraver"
-        }
-      \context {
-        \Staff \RemoveAllEmptyStaves
+      \pointAndClickOff
+      \context { \Score
+        \accidentalStyle Score.modern
+        \remove Metronome_mark_engraver
+%        \remove Staff_collecting_engraver
+      }
+      \context { \Staff
+        \RemoveAllEmptyStaves
+        barNumberVisibility = #first-bar-number-invisible-save-broken-bars
+        \override BarNumber.break-visibility = ##(#f #t #t)
+        \consists Merge_rests_engraver
+      }
+      \context { \ChoirStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \PianoStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \Voice
+%        \consists Ambitus_engraver
       }
     }
   }
@@ -190,21 +201,19 @@ pianoLHtwo = \relative {
       <<
         \new ChoirStaff
         <<
-          \new Dynamics \TempoTrack
-          \new Dynamics \dynamicsMelody
-          \new Staff \with {
-            \accidentalStyle Score.modern
+          \new Staff = melody \with {
           }
           <<
+            \new Dynamics \TempoTrack
+            \new Dynamics \with {alignAboveContext = melody} \dynamicsMelody
             \new Voice \RehearsalTrack
-            \new Voice = "melody" \melody
-            \new Lyrics \lyricsto "melody" { \wordsOne \wordsTwo }
+            \new Voice \melody
+            \addlyrics { \wordsOne \wordsTwo }
           >>
         >>
         \new PianoStaff
         <<
           \new Staff = pianorh \with {
-            \accidentalStyle Score.modern
           }
           <<
             \new Voice \pianoRHone
@@ -212,7 +221,6 @@ pianoLHtwo = \relative {
           >>
           \new Dynamics \dynamicsPiano
           \new Staff = pianolh \with {
-            \accidentalStyle Score.modern
           }
           <<
             \clef "bass"
@@ -223,10 +231,29 @@ pianoLHtwo = \relative {
       >>
     >>
     \layout {
-      #(layout-set-staff-size 20)
       indent = 1.5\cm
-      \context {
-        \Staff \RemoveAllEmptyStaves
+      \pointAndClickOff
+      \context { \Score
+        \accidentalStyle Score.modern
+        \remove Metronome_mark_engraver
+%        \remove Staff_collecting_engraver
+      }
+      \context { \Staff
+        \RemoveAllEmptyStaves
+        barNumberVisibility = #first-bar-number-invisible-save-broken-bars
+        \override BarNumber.break-visibility = ##(#f #t #t)
+        \consists Merge_rests_engraver
+      }
+      \context { \ChoirStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \PianoStaff
+        \consists Metronome_mark_engraver
+        \consists Staff_collecting_engraver
+      }
+      \context { \Voice
+%        \consists Ambitus_engraver
       }
     }
   }
@@ -243,42 +270,48 @@ pianoLHtwo = \relative {
 %   \articulate
     <<
       <<
-        \new ChordNames \ChordTrack
+        \new ChordNames = guitar \with {
+          midiInstrument = "Acoustic Guitar (Nylon)"
+        }
+        \ChordTrack
       >>
       <<
         \new ChoirStaff
         <<
-          \new Dynamics \TempoTrack
-          \new Dynamics \dynamicsMelody
-          \new Staff \with {
-            \accidentalStyle Score.modern
+          \new Staff = melody \with {
+            midiInstrument = "choir aahs"
           }
           <<
-            \new Voice = "melody" \melody
-            \new Lyrics \lyricsto "melody" { \midiWords }
+            \new Dynamics \TempoTrack
+            \new Dynamics \dynamicsMelody
+            \new Voice \melody
+            \addlyrics \midiWords
           >>
         >>
         \new PianoStaff
         <<
-          \new Staff = pianorh \with {
-            \accidentalStyle Score.modern
+          \new Staff = piano \with {
+            midiInstrument = "acoustic grand piano"
           }
           <<
             \new Voice \pianoRHone
             \new Voice \pianoRHtwo
-          >>
-          \new Dynamics \dynamicsPiano
-          \new Staff = pianolh \with {
-            \accidentalStyle Score.modern
-          }
-          <<
-            \clef "bass"
+            \new Dynamics \dynamicsPiano
             \new Voice \pianoLHone
             \new Voice \pianoLHtwo
           >>
         >>
       >>
     >>
-    \midi {}
+    \midi {
+      \context {
+        \Staff
+        \consists "Dynamic_performer"
+      }
+      \context {
+        \Voice
+        \remove "Dynamic_performer"
+      }
+    }
   }
 }

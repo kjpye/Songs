@@ -1,4 +1,4 @@
-\version "2.25.11"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -87,7 +87,7 @@ wordsOne = \lyricmode {
 %    right-margin = 1
 %    paper-width = 190\mm
 %    page-breaking = #ly:one-page-breaking
-%    system-system-spacing.basic-distance = #22
+%    system-system-spacing.basic-distance = #15
 %    system-separator-markup = \slashSeparator
   }
   \score {
