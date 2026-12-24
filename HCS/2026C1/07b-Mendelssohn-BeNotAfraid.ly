@@ -1,4 +1,4 @@
-\version "2.25.35"
+\version "2.27.6"
 
 \include "../kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -45,6 +45,7 @@ TempoTrack = {
   \tempo "Più Adagio" 8=80 s4.*4 s1*5
   \tempo "Allegro maestoso" 4=132 s2.*88
 % Be not afraid
+  s2.*4
   \tempo "Allegro maestoso, ma moderato" 4=112 s1*33
   \tempo "Più animato." 4=128 s1*49
   \set Score.tempoHideNote = ##t
@@ -72,7 +73,7 @@ RehearsalTrack = {
   \textMark \markup\box "110c" \time 4/4 s1*5 % 3
 %  \textMark \markup\box "110d" s1*2
   \textMark \markup\box "110d+2"
-  \time 3/4 s2.*88 % 2
+  \time 3/4 s2.*64 % 2
 %  \textMark \markup\box "110e" s2.*6
 %  \textMark \markup\box "111a" s2.*6
 %  \textMark \markup\box "111b" s2.*5
@@ -84,11 +85,11 @@ RehearsalTrack = {
 %  \textMark \markup\box "112c" s2.*4
 %  \textMark \markup\box "112d" s2.*5
 %  \textMark \markup\box "112e" s2.*6
-%  \textMark \markup\box "113a" s2.*6
-%  \textMark \markup\box "113b" s2.*5
-%  \textMark \markup\box "113c" s2.*5
-%  \textMark \markup\box "113d" s2.*7
-%  \textMark \markup\box "113e" s2.*5
+  \textMark \markup\box "113a" s2.*6
+  \textMark \markup\box "113b" s2.*5
+  \textMark \markup\box "113c" s2.*5
+  \textMark \markup\box "113d" s2.*7
+  \textMark \markup\box "113e" s2.*5
                                 % Be Not Afraid
   \break
   \textMark \markup { \box "114a" } \time 4/4 s1*4
@@ -118,17 +119,42 @@ RehearsalTrack = {
 }
 
 dynamicsEmpty = {
-  s4.*65 | s1*5 | s2.*88 |
+  s4.*65 | s1*5 | s2.*64 |
 }
 
 vocalEmpty = {
-  \compressMMRests {R4.*61 | R4.*4 | R1*5 | R2.*88 |}
+  \compressMMRests {R4.*61 | R4.*4 | R1*5 | R2.*88 |} R2.*4
   \key g \major
+}
+
+dynamicsSolo = {
+  s4.*65 | s1*5 | s2.*64 |
+  s2.\sf | s2.*5 | s2\sf s4\cresc | s2.*2 | s2.\f | s2.*3 | s4 s2\f | s2.*3 | s2 s4\f | s2.*4 | s2.\f | s2.*5 |
+}
+
+solo = \relative {
+  \compressMMRests {R4.*61 | R4.*4 | R1*5 | R2.*64 |}
+  \key b \major
+  fis''2.~( | 4 e) dis | cis2 4 | cis(dis) e | dis2 r4 | 4 cis fis, | % 113a
+  fis'2. | 4 e dis | cis2. | 4(ais' gis | fis e) cis |
+  b2 \acciaccatura dis8 cis8.(b16) | 2^\markup\bold\huge\with-color "red" STAND r4 | r b4 8. cis16 | dis2 r4 | r b4 8. cis16 |
+  dis2 r4 | r r b | 2. | a' | gis~ | gis | fis-> |
+  cis2 dis4 | b2 r4 | R2.*3 \section \key g \major \time 4/4 |
+}
+
+wordsSolo = \lyricmode {
+  fraid for I, I am thy God;
+  Be not a -- fraid,
+  Be not a -- fraid,
+  I I am thy God,
+  Be not a -- fraid,
+  be not a -- fraid,
+  for I, thy God will strength -- en thee.”
 }
 
 dynamicsSop = {
   \override DynamicTextSpanner.style = #'none
-  \dynamicsEmpty
+  \dynamicsEmpty s2.*28
   s2 s\f | s1*12 |
   s1*8 | s2 s\f | s1*6 | % 115
   s1*11 | s4. s8\f s2 | s1*4 |
@@ -280,7 +306,7 @@ wordsSopMidi = \lyricmode {
 
 dynamicsAlto = {
   \override DynamicTextSpanner.style = #'none
-  \dynamicsEmpty
+  \dynamicsEmpty s2.*28
   s2 s\f | s1*12 |
   s1*8 | s2 s\f | s1*6 | % 115
   s1*16 |
@@ -403,7 +429,7 @@ wordsAltoMidi = \lyricmode {
 
 dynamicsTenor = {
   \override DynamicTextSpanner.style = #'none
-  \dynamicsEmpty
+  \dynamicsEmpty s2.*28
   s2 s\f | s1*12 |
   s1*7 | s2 s\f | s1*7 | % 115
   s1*16 |
@@ -528,7 +554,7 @@ wordsTenorMidi = \lyricmode {
 
 dynamicsBass = {
   \override DynamicTextSpanner.style = #'none
-  \dynamicsEmpty
+  \dynamicsEmpty s2.*28
   s2 s\f | s1*12 |
   s1*7 | s2 s\f | s1*7 | % 115
   s1*15 | s4. s8\f s2 |
@@ -655,13 +681,23 @@ wordsBassMidi = \lyricmode {
 }
 
 pianoEmpty = {
-  \compressMMRests {R4.*65 | R1*5 | \key b \major R2.*84 |}
+  \compressMMRests {R4.*65 | R1*5 | \key b \major R2.*64 |}
 }
 
 pianoRHone = \relative {
   \global
   \pianoEmpty \break
-  <b dis fis>8. 16 8. 16 <b e gis>8. <cis e ais>16 | % 113e+
+  \vo r4 b'~<b fis'> | q(e dis) | \ov <gis, cis>2 <b gis'>4 | % 113a
+  \vo <ais fis'>4(<b dis> <cis e>) | <b dis>2. |
+  \ov <gis b dis>4(<cis, ais' cis> fis) |
+  \vo <fis a>2. | gis4(e' dis) | cis \ov <gis gis'>(<fis fis'> | % 113b
+  <eis eis'>4 <fis fis'> <ais cis>) |
+  <fis b fis'>8. <fis b>16 <e gis b>8. 16 8. 16 |
+  <dis fis b>4 r <e fis ais> | \*3{<dis fis b>8. 16} | % 113c
+  <e gis b>4 r r | r8. <dis fis b>16 8. 16 8. 16 | <e gis b>4 r r |
+  r8. <b' dis fis>16 8. 16 8. 16 | <b dis fis b>4 r r | R2. | % 113d
+  <bis, fis' a bis>2. | <cis gis' cis> | <cis eis gis cis> | \vo <fis cis'> |
+  <ais, cis e fis>2. | <b dis fis>8. 16 8. 16 <b e gis>8. <cis e ais>16 | % 113e
   <dis fis ais>8. <fis b dis>16 8. <b dis fis>16 <b e gis>8. <cis e ais>16 |
   <dis fis b>4.. <b, b'>16 8. 16 |
   q4-> q-> q-> \section \key g \major |
@@ -759,8 +795,13 @@ pianoRHone = \relative {
 
 pianoRHtwo = \relative {
   \global \vt
-  \pianoEmpty s2.*4 |
-  s1*7 | s2. d'4 | s1*5 |
+  \pianoEmpty
+  <fis' a>2 a4 | gis4~2 | s2. | s4 fis2~ | 4(eis fis) | s2. | % 113a
+  fis4(e dis) | gis2.~ | 4 s2 | s2.*2 |
+  s2.*5 |
+  s2.*6 | cis,2(dis4) |
+  s2.*5 |
+  s1*7 | s2. d4 | s1*5 | % 114
   s1*2 | s4 <d g> fis e | dis e dis g | s2 fis | % 115a
   s2 <e g> | s1*4 |
   <d g b>4 <c fis> <d g> <e g>8. 16 | s1*2 | s2 b'4 s | s1 |
@@ -783,7 +824,12 @@ pianoRHtwo = \relative {
 dynamicsPiano = {
   \override DynamicTextSpanner.style = #'none
   \dynamicsEmpty
-  s2\sf s2\ff | s1*12 |
+  s2.\cresc | s | s2 s4\p | s2.*3 | % 113a
+  s2 s4\cresc | s2. | s4 s2\cresc | s2. | s2 s4\cresc |
+  s2. | s\ff | s | s8. s16\ff s2 | s2. |
+  s8. s16\ff s2 | s2.*2 | s2\pp s4\cresc | s2.*3 |
+  s2. | s\ff | s | s4.. s16\ff s4 | s2. |
+  s2\sf s2\ff | s1*12 | % 114
   s1*6 | s2 s\ff | s1\sf | s2 s\sf | s1*2 | s2 s\fz | s1*3 | % 115
   s1*5 | s4 s2.\f | s4 s2.\sf | % 116a
   s4 s2.\sf | s4 s2.-\markup\italic simile | s1*3 |
@@ -798,7 +844,15 @@ dynamicsPiano = {
 pianoLHone = \relative {
   \global
   \pianoEmpty
-  \repeat unfold 6 {<b,, b'>8. 16} q4.. r16 r4 | R2. | \section \key g \major | % 113e+
+  \vo r8. b16 2~ | 4(cis dis | e) cis2 | 4 s2 | r8. b16 2 | s2. | % 113a
+  r8. b16 2~ | 4 cis dis | e8. <b cis>16 \*3{8. 16} \*2{<ais cis>8. 16} | % 113b
+  \ov <dis, fis b dis>4 r <e, e'> |
+  <gis gis'>4 r <gis, gis'> | \*3{<b b'>8. 16} | 4 r r | % 113c
+  r8. <b' b'>16 8. 16 8. 16 | <b e gis b>4 r r |
+  r8. <b, b'>16 \*2{8. 16} | 4 r r | R2. | <dis' fis a> | % 113d
+  \vo gis2(ais4) | \ov <cis, gis' b>2. | <fis b> |
+  <fis, fis'>2. \*6 {<b, b'>8. 16} | q4.. r16 r4 | % 113e
+  R2. \section \key g \major |
                                 % and now for Be Not Afraid
   r2 <g g'>4 8. 16 | 4 4 4 4 | 2 <g' g'>4 8. 16 | 4 <fis fis'> <e e'> <d d'> |
   q4 8. 16 2 | 4 8. 16 2 | 4 8. 16 2 | 4 8. 16 a'4 fis8. d16 |
@@ -857,7 +911,12 @@ pianoLHone = \relative {
 
 pianoLHtwo = \relative {
   \global \vt
-  \pianoEmpty s1*4 \key g \major
+  \pianoEmpty
+  dis2. | e~ | 4 4(eis) | fis2 4 | b,(gis' fis | eis fis e) | % 113a
+  dis4(cis b | e2.) | 4(eis dis | cis fis e) | s2. |
+  s2.*5 |
+  s2.*4 | e2. | s2.*2 |
+  s2.*5 \key g \major |
   s1*8 | s4 b, s2 | s1*2 | s2 d2~ | d2 s |
   s1*12 | s4 bes' a4. g8 | fis4 c' b4. a8 | <g b>2 e | % 115
   s1*10 | s2 g,4 fis | e r r <g g'> | s1*2 | s2 d'4 fis, | s1 |
@@ -876,6 +935,16 @@ pianoLHtwo = \relative {
   \score {
     <<
       <<
+        \new Staff = solo \with {
+          instrumentName = Solo
+          shortInstrumentName = Sol
+          \accidentalStyle Score.modern
+        }
+        <<
+          \new Dynamics \with {alignAboveContext = solo} \dynamicsSolo
+          \new Voice \solo
+          \addlyrics \wordsSolo
+        >>
         \new ChoirStaff <<
                                 % Single soprano staff
           \new Staff = soprano \with {
@@ -976,6 +1045,9 @@ pianoLHtwo = \relative {
         \Voice
 %        \consists Ambitus_engraver
       }
+      \context { \Lyrics
+                 autoExtenders = ##t
+               }
     }
   }
 }
@@ -989,6 +1061,16 @@ pianoLHtwo = \relative {
   \score {
     <<
       <<
+        \new Staff = solo \with {
+          instrumentName = Solo
+          shortInstrumentName = Sol
+          \accidentalStyle Score.modern
+        }
+        <<
+          \new Dynamics \with {alignAboveContext = solo} \dynamicsSolo
+          \new Voice \solo
+          \addlyrics \wordsSolo
+        >>
         \new ChoirStaff <<
                                 % Single soprano staff
           \new Staff = soprano \with {
@@ -1094,6 +1176,9 @@ pianoLHtwo = \relative {
         \Voice
 %        \consists Ambitus_engraver
       }
+      \context { \Lyrics
+                 autoExtenders = ##t
+               }
     }
   }
 }
@@ -1107,6 +1192,16 @@ pianoLHtwo = \relative {
   \score {
     <<
       <<
+        \new Staff = solo \with {
+          instrumentName = Solo
+          shortInstrumentName = Sol
+          \accidentalStyle Score.modern
+        }
+        <<
+          \new Dynamics \with {alignAboveContext = solo} \dynamicsSolo
+          \new Voice \solo
+          \addlyrics \wordsSolo
+        >>
         \new ChoirStaff <<
                                 % Single soprano staff
           \new Staff = soprano \with {
@@ -1212,6 +1307,9 @@ pianoLHtwo = \relative {
         \Voice
 %        \consists Ambitus_engraver
       }
+      \context { \Lyrics
+                 autoExtenders = ##t
+               }
     }
   }
 }
@@ -1225,6 +1323,16 @@ pianoLHtwo = \relative {
   \score {
     <<
       <<
+        \new Staff = solo \with {
+          instrumentName = Solo
+          shortInstrumentName = Sol
+          \accidentalStyle Score.modern
+        }
+        <<
+          \new Dynamics \with {alignAboveContext = solo} \dynamicsSolo
+          \new Voice \solo
+          \addlyrics \wordsSolo
+        >>
         \new ChoirStaff <<
                                 % Single soprano staff
           \new Staff = soprano \with {
@@ -1330,6 +1438,9 @@ pianoLHtwo = \relative {
         \Voice
 %        \consists Ambitus_engraver
       }
+      \context { \Lyrics
+                 autoExtenders = ##t
+               }
     }
   }
 }
@@ -1343,6 +1454,16 @@ pianoLHtwo = \relative {
   \score {
     <<
       <<
+        \new Staff = solo \with {
+          instrumentName = Solo
+          shortInstrumentName = Sol
+          \accidentalStyle Score.modern
+        }
+        <<
+          \new Dynamics \with {alignAboveContext = solo} \dynamicsSolo
+          \new Voice \solo
+          \addlyrics \wordsSolo
+        >>
         \new ChoirStaff <<
                                 % Single soprano staff
           \new Staff = soprano \with {
@@ -1448,6 +1569,9 @@ pianoLHtwo = \relative {
         \Voice
 %        \consists Ambitus_engraver
       }
+      \context { \Lyrics
+                 autoExtenders = ##t
+               }
     }
   }
 }
@@ -1468,6 +1592,16 @@ pianoLHtwo = \relative {
   \score {
     <<
       <<
+        \new Staff = solo \with {
+          instrumentName = Solo
+          shortInstrumentName = Sol
+          \accidentalStyle Score.modern
+        }
+        <<
+          \new Dynamics \with {alignAboveContext = solo} \dynamicsSolo
+          \new Voice \solo
+          \addlyrics \wordsSolo
+        >>
         \new ChoirStaff <<
                                 % Single soprano staff
           \new Staff = soprano \with {
@@ -1573,6 +1707,9 @@ pianoLHtwo = \relative {
         \Voice
 %        \consists Ambitus_engraver
       }
+      \context { \Lyrics
+                 autoExtenders = ##t
+               }
     }
   }
 }
@@ -1593,6 +1730,16 @@ pianoLHtwo = \relative {
   \score {
     <<
       <<
+        \new Staff = solo \with {
+          instrumentName = Solo
+          shortInstrumentName = Sol
+          \accidentalStyle Score.modern
+        }
+        <<
+          \new Dynamics \with {alignAboveContext = solo} \dynamicsSolo
+          \new Voice \solo
+          \addlyrics \wordsSolo
+        >>
         \new ChoirStaff <<
                                 % Single soprano staff
           \new Staff = soprano \with {
@@ -1698,6 +1845,9 @@ pianoLHtwo = \relative {
         \Voice
 %        \consists Ambitus_engraver
       }
+      \context { \Lyrics
+                 autoExtenders = ##t
+               }
     }
   }
 }
@@ -1718,6 +1868,16 @@ pianoLHtwo = \relative {
   \score {
     <<
       <<
+        \new Staff = solo \with {
+          instrumentName = Solo
+          shortInstrumentName = Sol
+          \accidentalStyle Score.modern
+        }
+        <<
+          \new Dynamics \with {alignAboveContext = solo} \dynamicsSolo
+          \new Voice \solo
+          \addlyrics \wordsSolo
+        >>
         \new ChoirStaff <<
                                 % Single soprano staff
           \new Staff = soprano \with {
@@ -1823,6 +1983,9 @@ pianoLHtwo = \relative {
         \Voice
 %        \consists Ambitus_engraver
       }
+      \context { \Lyrics
+                 autoExtenders = ##t
+               }
     }
   }
 }
@@ -1843,6 +2006,16 @@ pianoLHtwo = \relative {
   \score {
     <<
       <<
+        \new Staff = solo \with {
+          instrumentName = Solo
+          shortInstrumentName = Sol
+          \accidentalStyle Score.modern
+        }
+        <<
+          \new Dynamics \with {alignAboveContext = solo} \dynamicsSolo
+          \new Voice \solo
+          \addlyrics \wordsSolo
+        >>
         \new ChoirStaff <<
                                 % Single soprano staff
           \new Staff = soprano \with {
@@ -1948,6 +2121,9 @@ pianoLHtwo = \relative {
         \Voice
 %        \consists Ambitus_engraver
       }
+      \context { \Lyrics
+                 autoExtenders = ##t
+               }
     }
   }
 }
@@ -1960,6 +2136,16 @@ pianoLHtwo = \relative {
 %   \articulate
     <<
       <<
+        \new Staff = solo \with {
+          instrumentName = Solo
+          shortInstrumentName = Sol
+          \accidentalStyle Score.modern
+        }
+        <<
+          \new Dynamics \with {alignAboveContext = solo} \dynamicsSolo
+          \new Voice \solo
+          \addlyrics \wordsSolo
+        >>
         \new ChoirStaff <<
                                 % Single soprano staff
           \new Staff = soprano \with {
@@ -2051,6 +2237,16 @@ pianoLHtwo = \relative {
 %   \articulate
     <<
       <<
+        \new Staff = solo \with {
+          instrumentName = Solo
+          shortInstrumentName = Sol
+          \accidentalStyle Score.modern
+        }
+        <<
+          \new Dynamics \with {alignAboveContext = solo} \dynamicsSolo
+          \new Voice \solo
+          \addlyrics \wordsSolo
+        >>
         \new ChoirStaff <<
                                 % Single soprano staff
           \new Staff = soprano \with {
@@ -2142,6 +2338,16 @@ pianoLHtwo = \relative {
 %   \articulate
     <<
       <<
+        \new Staff = solo \with {
+          instrumentName = Solo
+          shortInstrumentName = Sol
+          \accidentalStyle Score.modern
+        }
+        <<
+          \new Dynamics \with {alignAboveContext = solo} \dynamicsSolo
+          \new Voice \solo
+          \addlyrics \wordsSolo
+        >>
         \new ChoirStaff <<
                                 % Single soprano staff
           \new Staff = soprano \with {
@@ -2233,6 +2439,16 @@ pianoLHtwo = \relative {
 %   \articulate
     <<
       <<
+        \new Staff = solo \with {
+          instrumentName = Solo
+          shortInstrumentName = Sol
+          \accidentalStyle Score.modern
+        }
+        <<
+          \new Dynamics \with {alignAboveContext = solo} \dynamicsSolo
+          \new Voice \solo
+          \addlyrics \wordsSolo
+        >>
         \new ChoirStaff <<
                                 % Single soprano staff
           \new Staff = soprano \with {
