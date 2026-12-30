@@ -1,4 +1,4 @@
-\version "2.25.81"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -115,7 +115,7 @@ wordsOne = \lyricmode {
   or else a lit -- tle con -- ser -- va -- tive!
   Fal, lal, la!
 
-  \set stanza = "2."
+  \stanza "2."
   When
 }
 
@@ -157,7 +157,7 @@ wordsSingle = \lyricmode {
   or else a lit -- tle con -- ser -- va -- tive!
   Fal, lal, la!
 
-  \set stanza = "2."
+  \stanza "2."
   When in that house M. P.'s di -- vide,
   if they’ve a brain and cer -- e -- bel -- lum, too,
   They’ve got to leave that brain out -- side,
@@ -206,7 +206,7 @@ midiWords = \lyricmode {
   "\nor " "else " "a " lit "tle " con ser va "tive! "
   "\nFal, " "lal, " "la! "
 
-  \set stanza = "2."
+  \stanza "2."
   "\nWhen " "in " "that " "house " "M. " "P.'s " di "vide, "
   "\nif " "they’ve " "a " "brain " "and " cer e bel "lum, " "too, "
   "\nThey’ve " "got " "to " "leave " "that " "brain " out "side, "
