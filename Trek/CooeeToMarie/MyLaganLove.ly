@@ -1,4 +1,4 @@
-\version "2.25.23"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -199,7 +199,7 @@ wordsThree = \lyricmode {
 }
 
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Where La -- gan stream sings lul -- la -- by
   There blooms a __ li -- ly fair.
   The twi -- light gleam is in her eye
@@ -209,7 +209,7 @@ wordsSingle = \lyricmode {
   Nor life I owe nor li -- ber -- ty,
   For love is lord of all.
 
-  \set stanza = "2."
+  \stanza "2."
   Her fa -- ther sails a \nom run -- ning barge, \yesm _
   ’Twixt Leamh -- beag and the druim;
   And on the lone -- ly riv -- er marge,
@@ -219,7 +219,7 @@ wordsSingle = \lyricmode {
   But dew -- love keeps her mem -- or -- y
   Green on the La -- gan side.
 
-  \set stanza = "3."
+  \stanza "3."
   And oft -- times, when the bee -- tle’s horn
   Hath lulled the eve to sleep,
   I steal un -- to her shiel -- ing lorn,
@@ -229,7 +229,7 @@ wordsSingle = \lyricmode {
   And home in sad sweet un -- der tone,
   The song of heart’s de -- sire.
 
-  \set stanza = "4."
+  \stanza "4."
   Her wel -- come, like her love for me
   Is from her heart with -- in.
   Her warm kiss is fel -- i -- ci -- ty
@@ -239,7 +239,7 @@ wordsSingle = \lyricmode {
   To feel the wind of long -- ing blow
   From out the dark of night.
 
-  \set stanza = "5."
+  \stanza "5."
   Where La -- gan stream sings lul -- la -- by,
   There blooms a li -- ly fair.
   The twi -- light gleam is in her eye,
@@ -251,7 +251,7 @@ wordsSingle = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Where " La "gan " "stream " "sings " lul la "by "
   "\nThere " "blooms " "a "  li "ly " "fair. "
   "\nThe " twi "light " "gleam " "is " "in " "her " "eye "
@@ -261,7 +261,7 @@ wordsMidi = \lyricmode {
   "\nNor " "life " "I " "owe " "nor " li ber "ty, "
   "\nFor " "love " "is " "lord " "of " "all.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nHer " fa "ther " "sails " "a " \nom run "ning " "barge, " \yesm ""
   "\n’Twixt " Leamh "beag " "and " "the " "druim; "
   "\nAnd " "on " "the " lone "ly " riv "er " "marge, "
@@ -271,7 +271,7 @@ wordsMidi = \lyricmode {
   "\nBut " dew "love " "keeps " "her " mem or "y "
   "\nGreen " "on " "the " La "gan " "side.\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nAnd " oft "times, " "when " "the " bee "tle’s " "horn "
   "\nHath " "lulled " "the " "eve " "to " "sleep, "
   "\nI " "steal " un "to " "her " shiel "ing " "lorn, "
@@ -281,7 +281,7 @@ wordsMidi = \lyricmode {
   "\nAnd " "home " "in " "sad " "sweet " un "der " "tone, "
   "\nThe " "song " "of " "heart’s " de "sire.\n"
 
-  \set stanza = "4."
+  \stanza "4."
   "\nHer " wel "come, " "like " "her " "love " "for " "me "
   "\nIs " "from " "her " "heart " with "in. "
   "\nHer " "warm " "kiss " "is " fel i ci "ty "
@@ -291,7 +291,7 @@ wordsMidi = \lyricmode {
   "\nTo " "feel " "the " "wind " "of " long "ing " "blow "
   "\nFrom " "out " "the " "dark " "of " "night.\n"
 
-  \set stanza = "5."
+  \stanza "5."
   "\nWhere " La "gan " "stream " "sings " lul la "by, "
   "\nThere " "blooms " "a " li "ly " "fair. "
   "\nThe " twi "light " "gleam " "is " "in " "her " "eye, "

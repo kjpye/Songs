@@ -1,4 +1,4 @@
-\version "2.25.28"
+\version "2.27.6"
 
 \include "../../kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -144,6 +144,26 @@ wordsSoloMidi = \lyricmode {
   "\nand " "burns "  "in "  "soft " "sweet " un der "tones "
   "\nthe " "song "  "of " "heart’s " de "sire, "
   "\nthe " "song "  "of "  "heart’s " de "sire. "
+}
+
+wordsSoloMidiOnly = \lyricmode {
+  "Where " La "gan " "stream " "sing " lull a "by, "
+  "\nthere " "blows "  "a " lil "y " "fair. "
+  "\nThe " twi "light " "gleam " "is " "in "  "her "  "eye, "
+  "\nthe " "night "  "is " "on " "her " "hair. "
+  "\nAnd " "like " "a " love "sick " len an "shee, "
+  "\nshe "  "hath " "my " "heart "  "in " "thrall. " 
+  "\nNo " "life " "I " "own, " "no " lib er "ty, "
+  "\nwith " "love "  "is " "lord " "of " "all. "
+  "\nAnd " some "times " "when " "the " bee "tle's " "horn " 
+  "\nhath " "lulled "  "the " "eve " "to " "sleep. "
+  "\nI " "steal " un "to " "her " shiel "ing " "low " 
+  "\nand " "through "  "her " door "een " "peep. "
+  "\nThere " "on " "the " crick "et's " sing "ing " "stone, "
+  "\nshe "  "stirs " "the " bog "wood "  "fire "
+  "\nand " "burns "  "in "  "soft " "sweet " un der "tones "
+  "\nthe " "song "  "of " "heart's " de "sire, "
+  "\nthe " "song "  "of " "heart's " de "sire. "
 }
 
 soprano = \relative {
@@ -1269,6 +1289,49 @@ bass = \relative {
 %            \addlyrics \wordsBassMidi
           >>
         >>
+      >>
+    >>
+    \midi {
+      \context {
+        \Staff
+        \consists "Dynamic_performer"
+      }
+      \context {
+        \Voice
+        \remove "Dynamic_performer"
+      }
+    }
+  }
+}
+
+\book {
+  \paper {
+    output-suffix = words-only
+    top-margin = 0
+    left-margin = 7
+    right-margin = 1
+    paper-width = 190\mm
+    page-breaking = #ly:one-page-breaking
+    system-system-spacing.basic-distance = #15
+    system-separator-markup = \slashSeparator
+  }
+  \score {
+%   \articulate
+    <<
+      <<
+                                % Single solo staff
+        \new Staff = solo \with {
+          instrumentName = #"Solo"
+            shortInstrumentName = #"So"
+            midiInstrument = "choir aahs"
+            \accidentalStyle Score.modern
+          }
+          <<
+            \new Voice \TempoTrack
+            \new Voice \RehearsalTrack
+            \new NullVoice \solo
+            \addlyrics \wordsSoloMidiOnly
+          >>
       >>
     >>
     \midi {

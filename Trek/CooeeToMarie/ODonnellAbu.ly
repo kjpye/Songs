@@ -1,4 +1,4 @@
-\version "2.25.29"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -130,7 +130,7 @@ nom  = {   \set ignoreMelismata = ##t }
 yesm = { \unset ignoreMelismata       }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Proud -- ly the note of the trum -- pet is sound -- ing,
   Loud -- ly the war cries a -- rise on the Gael;
   Fleet -- ly the steed by Lough Swil -- ly is \nom boun -- ding,
@@ -144,7 +144,7 @@ wordsOne = \lyricmode {
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   Prince -- ly O' -- Neill to our aid is \nom ad -- vanc -- ing
   With ma -- ny \yesm a chief -- tain and warr -- i -- or \nom clan.
   A thou -- sand \yesm proud steeds in his van -- guard are pranc -- ing
@@ -158,7 +158,7 @@ wordsTwo = \lyricmode {
 }
 
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Wild -- ly o'er Des -- mond the war- wolf is howl -- ing;
   Fear -- less the eag -- le sweeps ov -- er the \nom plain;
   The fox \yesm in the streets of the ci -- ty is \nom prow -- ling--
@@ -186,7 +186,7 @@ wordsThree = \lyricmode {
 }
 
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Proud -- ly the note of the trum -- pet is sound -- ing,
   Loud -- ly the war cries a -- rise on the Gael;
   Fleet -- ly the steed by Lough Swil -- ly is boun -- ding,
@@ -198,7 +198,7 @@ wordsSingle = \lyricmode {
   Throng from each moun -- tain pass
   On -- ward for Er -- in, “O’ -- Don -- nell A -- bú!”
 
-  \set stanza = "2."
+  \stanza "2."
   Prince -- ly O' -- Neill to our aid is ad -- vanc -- ing
   With ma -- ny a chief -- tain and warr -- i -- or clan.
   A thou -- sand proud steeds in his van -- guard are pranc -- ing
@@ -210,7 +210,7 @@ wordsSingle = \lyricmode {
   Borne on the bree -- ze's wing,
   Tír Chon -- aill's dread war- cry, “O' -- Donn -- ell A -- bú!”
 
-  \set stanza = "3."
+  \stanza "3."
   Wild -- ly o'er Des -- mond the war- wolf is howl -- ing;
   Fear -- less the eag -- le sweeps ov -- er the plain;
   The fox in the streets of the ci -- ty is prow -- ling--
@@ -225,7 +225,7 @@ wordsSingle = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Proud" "ly " "the " "note " "of " "the " trum "pet " "is " sound "ing, "
   "\nLoud" "ly " "the " "war " "cries " a "rise " "on " "the " "Gael; "
   "\nFleet" "ly " "the " "steed " "by " "Lough " Swil "ly " "is " boun "ding, "
@@ -237,7 +237,7 @@ wordsMidi = \lyricmode {
   "\nThrong " "from " "each " moun "tain " "pass "
   "\nOn" "ward " "for " Er "in, " "\"O'" Don "nell " A "bu!”\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nPrince" "ly " "O'" "Neill " "to " "our " "aid " "is " ad vanc "ing "
   "\nWith " ma "ny " "a " chief "tain " "and " warr i "or " "clan. "
   "\nA " thou "sand " "proud " "steeds " "in " "his " van "guard " "are " pranc "ing "
@@ -249,7 +249,7 @@ wordsMidi = \lyricmode {
   "\nBorne " "on " "the " bree "ze's " "wing, "
   "\nTír " Chon "aill's " "dread " war "cry, " "\"O'" Donn "ell " A "bú!”\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nWild" "ly " "o'er " Des "mond " "the " war "wolf " "is " howl "ing; "
   "\nFear" "less " "the " eag "le " "sweeps " ov "er " "the " "plain; "
   "\nThe " "fox " "in " "the " "streets " "of " "the " ci "ty " "is " prow ling

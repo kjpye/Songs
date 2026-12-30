@@ -1,4 +1,4 @@
-\version "2.25.28"
+\version "2.27.6"
 
 \include "../../kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -110,7 +110,7 @@ wordsTwo = \lyricmode {
 }
 
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Meet me in St. Lou -- is, St. Lou -- is,
   Meet me at the Fair. __
   You will see the lights are shin -- ing
@@ -121,7 +121,7 @@ wordsSingle = \lyricmode {
   Meet me in St Lou -- is, St. Lou -- is,
   Meet me at the Fair! __
 
-  \set stanza = "2."
+  \stanza "2."
   See her in St. Lou -- is, St. Lou -- is,
   See her at the Fair. __
   You won’t hear her glo -- rious sing -- ing,
@@ -134,25 +134,25 @@ wordsSingle = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Meet " "me " "in " "St. " Lou "is, " "St. " Lou "is, "
   "\nMeet " "me " "at " "the " "Fair. " 
   "\nYou " "will " "see " "the " "lights " "are " shin "ing "
-  "\nev" ’ry "where " "in " "there. "
+  "\nev" "'ry" "where " "in " "there. "
   "\nYou " "can " "dance " "the " Hoo "chie " Coo "chie, "
   "\nwith " "your " lit "tle " toots "ie " woots "ie. "
-  "\nWhy " "don’t " "you "
+  "\nWhy " "don't " "you "
   "\nMeet " "me " "in " "St " Lou "is, " "St. " Lou "is, "
   "\nMeet " "me " "at " "the " "Fair!\n" 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nSee " "her " "in " "St. " Lou "is, " "St. " Lou "is, "
   "\nSee " "her " "at " "the " "Fair. " 
-  "\nYou " "won’t " "hear " "her " glo "rious " sing "ing, "
+  "\nYou " "won't " "hear " "her " glo "rious " sing "ing, "
   "\nan" y "place " "but " "there. "
-  "\nShe’s " "the " "queen " "of " Er "in " "song, "
+  "\nShe's " "the " "queen " "of " Er "in " "song, "
   "\nwith " tra dit "ion " run "ning " "strong. "
-  "\nWhy " "don’t " "you "
+  "\nWhy " "don't " "you "
   "\nMeet " "me " "in " "St. " Lou "is, " "St, " Lou "is, "
   "\nMeet " "me " "at " "the " "Fair! " 
 }

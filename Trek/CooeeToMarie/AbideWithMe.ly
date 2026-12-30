@@ -1,4 +1,4 @@
-\version "2.25.28"
+\version "2.27.6"
 %\include "../include/merge-rests.ly"
 
 \header {
