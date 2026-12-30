@@ -1,4 +1,4 @@
-\version "2.25.2"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 \include "articulate.ly"
@@ -33,7 +33,7 @@ today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
   copyright   = \today
 }
 
-%ct = \compoundMeter #'((3 3 2 8))
+%ct = \timeAbbrev #'((3 3 2 8))
 ct = \time 4/4
 
 global = {
@@ -96,7 +96,7 @@ dynamicsWomen = {
 soprano = \relative {
   \global
   \set Timing.beamExceptions = #'()
-  \set Timing.baseMoment = #(ly:make-moment 1/8)
+  \set Timing.beatBase = #1/8
   \set Timing.beatStructure = 3,3,2
   R1*8 |
   r8 bes'~(16 a c8~8 bes a g) | % 1c
@@ -232,7 +232,7 @@ wordsJointMidi = \lyricmode {
 alto = \relative {
   \global
   \set Timing.beamExceptions = #'()
-  \set Timing.baseMoment = #(ly:make-moment 1/8)
+  \set Timing.beatBase = #1/8
   \set Timing.beatStructure = 3,3,2
   s1*11 s2. s1 s2.*2 | s2 f'4(
   d2 f4~ | 1 | e8. f16 e4~8 f4 e8 | c2.) | R | % 2b
@@ -255,7 +255,7 @@ alto = \relative {
 altoApart = \relative {
   \global
   \set Timing.beamExceptions = #'()
-  \set Timing.baseMoment = #(ly:make-moment 1/8)
+  \set Timing.beatBase = #1/8
   \set Timing.beatStructure = 3,3,2
   R1*8 |
   r8 bes'~(16 a c8~8 bes a g) | % 1c
@@ -318,7 +318,7 @@ dynamicsMen = {
 tenor = \relative {
   \global
   \set Timing.beamExceptions = #'()
-  \set Timing.baseMoment = #(ly:make-moment 1/8)
+  \set Timing.beatBase = #1/8
   \set Timing.beatStructure = 3,3,2
   R1*4 |
   r8 a8^\markup unison ~(16 g bes8~8 a g f) | r8 a~(16 g bes8~8 a4.) | r8 a~(16 g bes8~8 a g f | e8. f16 g2.) |
@@ -348,7 +348,7 @@ wordsMen = \lyricmode {
   Ah __
   ode to free -- dom,
   It would be __ in prose that chimes with me.
-  If I ev -- er write my ode to free -- dom,
+  It would be a sim -- ple ode to free -- dom,
   not pre -- ten -- tious but with dig -- ni -- ty. __
   I would like to think that free -- dom is __
   more than just a word.
@@ -402,7 +402,7 @@ wordsMenMidi = \lyricmode {
 bass = \relative {
   \global
   \set Timing.beamExceptions = #'()
-  \set Timing.baseMoment = #(ly:make-moment 1/8)
+  \set Timing.beatBase = #1/8
   \set Timing.beatStructure = 3,3,2
   s1*11 | s2. | s1 | s2.*2 s2 f4~( |
   f2.~ | 2~8 g4 f8 | c1 | f,2.) | R | % 2b
@@ -425,7 +425,7 @@ bass = \relative {
 bassApart = \relative {
   \global
   \set Timing.beamExceptions = #'()
-  \set Timing.baseMoment = #(ly:make-moment 1/8)
+  \set Timing.beatBase = #1/8
   \set Timing.beatStructure = 3,3,2
   R1*4 |
   r8 a8^\markup unison ~(16 g bes8~8 a g f) | r8 a~(16 g bes8~8 a4.) | r8 a~(16 g bes8~8 a g f | e8. f16 g2.) |
@@ -451,7 +451,7 @@ bassApart = \relative {
 pianoRHone = \relative {
   \global
   \set Timing.beamExceptions = #'()
-  \set Timing.baseMoment = #(ly:make-moment 1/8)
+  \set Timing.beatBase = #1/8
   \set Timing.beatStructure = 3,3,2
   <c' f a c>2. <c f g c>4 |
   <c f bes>4. <c f a c>4. a'8 f |
@@ -535,7 +535,7 @@ pianoRHone = \relative {
 pianoRHtwo = \relative {
   \global
   \set Timing.beamExceptions = #'()
-  \set Timing.baseMoment = #(ly:make-moment 1/8)
+  \set Timing.beatBase = #1/8
   \set Timing.beatStructure = 3,3,2
   s1 | s2. c'4 | s1 | s |
   s1*4 |
@@ -567,7 +567,7 @@ dynamicsPiano = {
 pianoLHone = \relative {
   \global
   \set Timing.beamExceptions = #'()
-  \set Timing.baseMoment = #(ly:make-moment 1/8)
+  \set Timing.beatBase = #1/8
   \set Timing.beatStructure = 3,3,2
   <f, f'>4. 4. r8 <c c'> |
   <f f'>4. q4 c'8 f bes, |
@@ -652,7 +652,7 @@ pianoLHone = \relative {
 pianoLHtwo = \relative {
   \global
   \set Timing.beamExceptions = #'()
-  \set Timing.baseMoment = #(ly:make-moment 1/8)
+  \set Timing.beatBase = #1/8
   \set Timing.beatStructure = 3,3,2
   s1
   \bar "|."
