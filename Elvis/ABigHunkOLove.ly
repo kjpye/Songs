@@ -1,4 +1,4 @@
-\version "2.25.31"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -148,9 +148,9 @@ wordsOne = \lyricmode {
     Oh, no, no, ba -- by.
     I ain’t ask -- in’ much of you.
     Just a big -- a big -- a big -- a hunk o’ love will do. __
-    \alternative { {\set stanza = "2." You’re just a} {""} }
+    \alternative { {\stanza "2." You’re just a} {""} }
   }
-  \set stanza = "3."
+  \stanza "3."
   I got a wish -- bone in my pock -- et. % 80a
   I got a rab -- bit’s foot ’round my wrist.
   And I’d have ev -- ’ry -- thing my luck -- y charms could bring __
@@ -181,7 +181,7 @@ wordsSingle = \lyricmode {
   I ain’t ask -- in’ much of you.
   Just a big -- a big -- a big -- a hunk o’ love will do. __
 
-  \set stanza = "2."
+  \stanza "2."
   You’re just a nat -- ’ral born bee -- hive.
   Filled __ with hon -- ey to the top.
   But I ain’t greed -- y, ba -- by,
@@ -190,7 +190,7 @@ wordsSingle = \lyricmode {
   I ain’t ask -- in’ much of you.
   Just a big -- a big -- a big -- a hunk o’ love will do. __
 
-  \set stanza = "3."
+  \stanza "3."
   I got a wish -- bone in my pock -- et. % 80a
   I got a rab -- bit’s foot ’round my wrist.
   And I’d have ev -- ’ry -- thing my luck -- y charms could bring __
@@ -213,7 +213,7 @@ midiWords = \lyricmode {
   "\nI " "ain’t " ask "in’ " "much " "of " "you. "
   "\nJust " "a " big "a " big "a " big "a " "hunk " "o’ " "love " "will " "do. " 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nYou’re " "just " "a " nat "’ral " "born " bee "hive. "
   "\nFilled "  "with " hon "ey " "to " "the " "top. "
   "\nBut " "I " "ain’t " greed "y, " ba "by, "
@@ -222,7 +222,7 @@ midiWords = \lyricmode {
   "\nI " "ain’t " ask "in’ " "much " "of " "you. "
   "\nJust " "a " big "a " big "a " big "a " "hunk " "o’ " "love " "will " "do. " 
 
-  \set stanza = "3."
+  \stanza "3."
   "\nI " "got " "a " wish "bone " "in " "my " pock "et. " % 80a
   "\nI " "got " "a " rab "bit’s " "foot " "’round " "my " "wrist. "
   "\nAnd " "I’d " "have " ev ’ry "thing " "my " luck "y " "charms " "could " "bring " 

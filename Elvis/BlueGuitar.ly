@@ -1,4 +1,4 @@
-\version "2.25.19"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -162,7 +162,7 @@ wordsOne = \lyricmode {
   \skip 1 Oh, I weep and I can’t get no sleep,
   you know why, __ Blue Gui -- tar. __
 
-  \set stanza = "2."
+  \stanza "2."
   Talk a -- bout
   \skip 1
 }
@@ -177,27 +177,27 @@ wordsTwo = \lyricmode {
 }
 
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Blue __ Gui -- tar, __ what makes you cry? __
   \skip 1 You got the blues? __ Oh, Lord, so have I! __
   \nom If I’m \yesm hurt -- in’ or not you’re \skip 1 all that I got, __
   Blue Gui -- tar. __
-  \set stanza = "4." Speak of good
+  \stanza "4." Speak of good
 }
 
 wordsFour = \lyricmode {
-  \set stanza = "4."
+  \stanza "4."
   \nom "(Speak" of \yesm "good)" times, __ fun that I’ve had, __
   \skip 1 I’ve had it good, __ but I’ve got it bad! __
   \nom So here’s \yesm mud in your eye till my tears have run dry, __
   Blue Gui -- tar. __
-  \set stanza = "5."
+  \stanza "5."
   Sing me a
 }
 
 wordsFive = \lyricmode {
   \repeat unfold 36 \skip 1
-  \set stanza = "5."
+  \stanza "5."
   \nom "(Sing" me \yesm "a)" song __ of nights gone by, __
   There’s no -- bod -- y here __ to care if I cry! __
   Oh, __ I’ve shared a few of my se -- crets with you, __
@@ -210,24 +210,24 @@ wordsSingle = \lyricmode {
   Oh, I weep and I can’t get no sleep,
   you know why, __ Blue Gui -- tar. __
 
-  \set stanza = "2."
+  \stanza "2."
   Talk a -- bout her, __ you know which one. __
   Oh, how we loved, __ and did we have fun! __
   But she was jeal -- ous of you;
   you’re my choice of the two, __ Blue Gui -- tar. __
 
-  \set stanza = "3."
+  \stanza "3."
   Blue __ Gui -- tar, __ what makes you cry? __
   You got the blues? __ Oh, Lord, so have I! __
   If I’m hurt -- in’ or not you’re all that I got, __
   Blue Gui -- tar. __
-  \set stanza = "4."
+  \stanza "4."
   Speak of good times, __ fun that I’ve had, __
   I’ve had it good, __ but I’ve got it bad! __
   So here’s mud in your eye till my tears have run dry, __
   Blue Gui -- tar. __
 
-  \set stanza = "5."
+  \stanza "5."
   Sing me a song __ of nights gone by, __
   There’s no -- bod -- y here __ to care if I cry! __
   Oh, __ I’ve shared a few of my se -- crets with you, __
@@ -240,25 +240,25 @@ midiWords = \lyricmode {
   "\nOh, " "I " "weep " "and " "I " "can’t " "get " "no " "sleep, "
   "\nyou " "know " "why, "  "Blue " Gui "tar.\n" 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nTalk " a "bout " "her, "  "you " "know " "which " "one. " 
   "\nOh, " "how " "we " "loved, "  "and " "did " "we " "have " "fun! " 
   "\nBut " "she " "was " jeal "ous " "of " "you; "
   "\nyou’re " "my " "choice " "of " "the " "two, "  "Blue " Gui "tar.\n" 
 
-  \set stanza = "3."
+  \stanza "3."
   "\nBlue "  Gui "tar, "  "what " "makes " "you " "cry? " 
   "\nYou " "got " "the " "blues? "  "Oh, " "Lord, " "so " "have " "I! " 
   "\nIf " "I’m " hurt "in’ " "or " "not " "you’re " "all " "that " "I " "got, " 
   "\nBlue " Gui "tar.\n" 
 
-  \set stanza = "4."
+  \stanza "4."
   "\nSpeak " "of " "good " "times, "  "fun " "that " "I’ve " "had, " 
   "\nI’ve " "had " "it " "good, "  "but " "I’ve " "got " "it " "bad! " 
   "\nSo " "here’s " "mud " "in " "your " "eye " "till " "my " "tears " "have " "run " "dry, " 
   "\nBlue " Gui "tar.\n" 
 
-  \set stanza = "5."
+  \stanza "5."
   "\nSing " "me " "a " "song "  "of " "nights " "gone " "by, " 
   "\nThere’s " no bod "y " "here "  "to " "care " "if " "I " "cry! " 
   "\nOh, "  "I’ve " "shared " "a " "few " "of " "my " se "crets " "with " "you, " 

@@ -1,4 +1,4 @@
-\version "2.25.23"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -164,49 +164,49 @@ melodySingle = {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1. 4."
+  \stanza "1. 4."
   A -- maz -- ing __ grace, how __ sweet the __ sound
   that __ saved a __ wretch like __ me! __
   I __ once __ was __ lost __ but __ now I’m __ found,
   was __ blind, but now I see. __
-  \set stanza = "2."
+  \stanza "2."
   When __
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   "(When)" we’ve been __ there ten __ thou -- sand __ years,
   bright shin -- ing __ as the sun. __
   We’ve __ no __ less __ days __ to __ sing God’s __ praise,
   than __ when we’d first be -- "" "" gun. __
-  \set stanza = "3."
+  \stanza "3."
   Through __ man -- y __ dan -- gers, toils and snares
   I __ have al -- read -- y __ come; __
   ’Tis __ grace that brought me __ safe thus far,
   And __ grace will lead me home. __
-  \set stanza = "4."
+  \stanza "4."
   A --
   see. __
   Was __ blind, but __ now I see. __
 }
 
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   A -- maz -- ing __ grace, how __ sweet the __ sound
   that __ saved a __ wretch like __ me! __
   I __ once __ was __ lost __ but __ now I’m __ found,
   was __ blind, but now I see. __
-  \set stanza = "2."
+  \stanza "2."
   When __ we’ve been __ there ten __ thou -- sand __ years,
   bright shin -- ing __ as the sun. __
   We’ve __ no __ less __ days __ to __ sing God’s __ praise,
   than __ when we’d first be -- gun. __
-  \set stanza = "3."
+  \stanza "3."
   Through __ man -- y __ dan -- gers, toils and snares
   I __ have al -- read -- y __ come; __
   ’Tis __ grace that brought me __ safe thus far,
   And __ grace will lead me home. __
-  \set stanza = "4."
+  \stanza "4."
   A -- maz -- ing __ grace, how __ sweet the __ sound
   that __ saved a __ wretch like __ me! __
   I __ once __ was __ lost __ but __ now I’m __ found,
@@ -215,22 +215,22 @@ wordsSingle = \lyricmode {
 }
 
 midiWords = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "A" maz "ing "  "grace, " "how "  "sweet " "the "  "sound "
   "\nthat "  "saved " "a "  "wretch " "like "  "me! " 
   "\nI "  "once "  "was "  "lost "  "but "  "now " "I’m "  "found, "
   "\nwas "  "blind, " "but " "now " "I " "see.\n" 
-  \set stanza = "2."
+  \stanza "2."
   "\nWhen "  "we’ve " "been "  "there " "ten "  thou "sand "  "years, "
   "\nbright " shin "ing "  "as " "the " "sun. " 
   "\nWe’ve "  "no "  "less "  "days "  "to "  "sing " "God’s "  "praise, "
   "\nthan "  "when " "we’d " "first " be "gun.\n" 
-  \set stanza = "3."
+  \stanza "3."
   "\nThrough "  man "y "  dan "gers, " "toils " "and " "snares "
   "\nI "  "have " al read "y "  "come; " 
   "\n’Tis "  "grace " "that " "brought " "me "  "safe " "thus " "far, "
   "\nAnd "  "grace " "will " "lead " "me " "home.\n" 
-  \set stanza = "4."
+  \stanza "4."
   "\nA" maz "ing "  "grace, " "how "  "sweet " "the "  "sound "
   "\nthat "  "saved " "a "  "wretch " "like "  "me! " 
   "\nI "  "once "  "was "  "lost "  "but "  "now " "I’m "  "found, "

@@ -1,4 +1,4 @@
-\version "2.25.21"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -115,7 +115,7 @@ wordsOne = \lyricmode {
   Kiss me, my dar -- lin’; __ be mine to -- night. __
   To -- mor -- row __ will be too late. __
   It’s now or nev -- er; __ my love won’t wait. __
-  \set stanza = "1."
+  \stanza "1."
   When I first saw you, __ with your smile so ten -- der,
   My heart was cap -- tured; __ my soul sur -- ren -- dered.
   I’ve spent a life -- time __ wait -- ing for the right time,
@@ -125,7 +125,7 @@ wordsOne = \lyricmode {
 
 wordsTwo = \lyricmode {
   \repeat unfold 34 \skip 1
-  \set stanza = "2."
+  \stanza "2."
   Just like a wil -- low __ we would cry an o -- cean,
   If we lost true love __ and sweet de -- vo -- tion.
   Your lips ex -- cite me; __ let your arms in --vite me,
@@ -137,7 +137,7 @@ wordsSingle = \lyricmode {
   Kiss me, my dar -- lin’; __ be mine to -- night. __
   To -- mor -- row __ will be too late. __
   It’s now or nev -- er; __ my love won’t wait. __
-  \set stanza = "1."
+  \stanza "1."
   When I first saw you, __ with your smile so ten -- der,
   My heart was cap -- tured; __ my soul sur -- ren -- dered.
   I’ve spent a life -- time __ wait -- ing for the right time,
@@ -148,7 +148,7 @@ wordsSingle = \lyricmode {
   To -- mor -- row __ will be too late. __
   It’s now or nev -- er; __ my love won’t wait. __
 
-  \set stanza = "2."
+  \stanza "2."
   Just like a wil -- low __ we would cry an o -- cean,
   If we lost true love __ and sweet de -- vo -- tion.
   Your lips ex -- cite me; __ let your arms in --vite me,
@@ -165,7 +165,7 @@ midiWords = \lyricmode {
   "\nKiss " "me, " "my " dar "lin’; "  "be " "mine " to "night. " 
   "\nTo" mor "row "  "will " "be " "too " "late. " 
   "\nIt’s " "now " "or " nev "er; "  "my " "love " "won’t " "wait. " 
-  \set stanza = "1."
+  \stanza "1."
   "\nWhen " "I " "first " "saw " "you, "  "with " "your " "smile " "so " ten "der, "
   "\nMy " "heart " "was " cap "tured; "  "my " "soul " sur ren "dered. "
   "\nI’ve " "spent " "a " life "time "  wait "ing " "for " "the " "right " "time, "
@@ -176,7 +176,7 @@ midiWords = \lyricmode {
   "\nTo" mor "row "  "will " "be " "too " "late. " 
   "\nIt’s " "now " "or " nev "er; "  "my " "love " "won’t " "wait. " 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nJust " "like " "a " wil "low "  "we " "would " "cry " "an " o "cean, "
   "\nIf " "we " "lost " "true " "love "  "and " "sweet " de vo "tion. "
   "\nYour " "lips " ex "cite " "me; "  "let " "your " "arms " in"vite " "me, "

@@ -1,4 +1,4 @@
-\version "2.25.31"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -94,7 +94,7 @@ wordsChorus = \lyricmode {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   \nom Let’s take \yesm the phone off the hook,
   Turn the \nom amp ’way \yesm down low;
   Ba -- by, put down that book,
@@ -102,7 +102,7 @@ wordsOne = \lyricmode {
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   I’ll just pull down that blind,
   Now come o -- ver here;
   I got one thing in mind,
@@ -111,7 +111,7 @@ wordsTwo = \lyricmode {
 }
 
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   Ev -- ’ry -- thing’s right to -- night,
   Mm, it’s \nom great when \yesm we kiss;
   Now your arms hold me tight,

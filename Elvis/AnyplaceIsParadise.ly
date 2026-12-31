@@ -1,4 +1,4 @@
-\version "2.25.23"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -100,7 +100,7 @@ dynamicsMelody = {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Wheth -- er I’m rid -- ing down the high -- way
   or walk -- ing down the street,
   It makes no dif -- f’frence, ba -- by doll, __
@@ -109,12 +109,12 @@ wordsOne = \lyricmode {
   it makes me feel so ver -- y nice. __
   An -- y -- place is par -- a -- dise __ when I’m with you.
 
-  \set stanza = "2."
+  \stanza "2."
   Wheth -- er we’re
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   "(Wheth" -- er we’re) stand -- ing on your door -- step
   or sit -- ting in the park,
   Or stroll -- ing down a shad -- y lane __
@@ -123,12 +123,12 @@ wordsTwo = \lyricmode {
   and look in -- to your pret -- ty eyes. __
   An -- y -- place is par -- a -- dise __ when I’m with you.
 
-  \set stanza = "3."
+  \stanza "3."
   Give me a
 }
 
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   "(Give" me a) cave up in the moun -- tains
   \nom Or a \yesm shack down by the sea,
   And I will be in heav -- en
@@ -137,12 +137,12 @@ wordsThree = \lyricmode {
   And see the hea -- ven in your eyes,
   An -- y -- place is par -- a -- dise __ when I’m with you.
 
-  \set stanza = "4."
+  \stanza "4."
   Ba -- by I’d
 }
 
 wordsFour = \lyricmode {
-  \set stanza = "4."
+  \stanza "4."
   "(Ba" -- by, I’d) lice deep in the jun -- gle
   And sleep up in a tree,
   And let the rest of~the world go by,

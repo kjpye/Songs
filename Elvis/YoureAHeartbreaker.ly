@@ -1,4 +1,4 @@
-\version "2.25.21"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -125,7 +125,7 @@ melodySingle = {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   You’re a heart -- break -- er,
   you’re a love fak -- er,
   A heart -- break -- er play -- ing with fire. __
@@ -141,13 +141,13 @@ wordsOne = \lyricmode {
   you’re a love fak -- er,
   but you can’t break my heart __ an -- y -- more __
 
-  \set stanza = "2." You’re a
+  \stanza "2." You’re a
 
   more __
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   "(You’re" a) smooth talk -- er,
   you’re a \nom real cool \yesm walk -- er,
   But now you have talked out of turn. __
@@ -157,7 +157,7 @@ wordsTwo = \lyricmode {
 }
 
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   You’re a heart -- break -- er,
   you’re a love fak -- er,
   A heart -- break -- er play -- ing with fire. __
@@ -173,7 +173,7 @@ wordsSingle = \lyricmode {
   you’re a love fak -- er,
   but you can’t break my heart __ an -- y -- more __
 
-  \set stanza = "2."
+  \stanza "2."
   You’re a smooth talk -- er,
   you’re a real cool walk -- er,
   But now you have talked out of turn. __
@@ -191,7 +191,7 @@ wordsSingle = \lyricmode {
 }
 
 midiWords = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "You’re " "a " heart break "er, "
   "\nyou’re " "a " "love " fak "er, "
   "\nA " heart break "er " play "ing " "with " "fire. " 
@@ -207,7 +207,7 @@ midiWords = \lyricmode {
   "\nyou’re " "a " "love " fak "er, "
   "\nbut " "you " "can’t " "break " "my " "heart "  an y "more\n" 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nYou’re " "a " "smooth " talk "er, "
   "\nyou’re " "a " \nom "real " "cool " \yesm walk "er, "
   "\nBut " "now " "you " "have " "talked " "out " "of " "turn. " 

@@ -1,4 +1,4 @@
-\version "2.25.20"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -165,7 +165,7 @@ wordsOne = \lyricmode {
     La, la, la, la, la, __ la, la, la, la, la, __ la, la, la.
     La, la, la, la, la, __ la, la, la, la, la, __ la, la, la.
   }
-  \set stanza = "1."
+  \stanza "1."
   How will I know __ if I ar -- rive __ in time __ to know __ you? __
   If you had tak -- en the time __ to show __ me __
   I would -- n’t be lone -- ly. __
@@ -184,7 +184,7 @@ wordsTwo = \lyricmode {
   \repeat volta 2 {
     \repeat unfold 26 \skip 1
   }
-  \set stanza = "2."
+  \stanza "2."
   Where will I go? __
   Who will I have __ to lie __ be -- side __ me, __
   to ease this emp -- ti -- \skip 1 ness __ in \nom in -- side \yesm me? __
@@ -196,12 +196,12 @@ wordsSingle = \lyricmode {
     La, la, la, la, la, __ la, la, la, la, la, __ la, la, la.
     La, la, la, la, la, __ la, la, la, la, la, __ la, la, la.
   }
-  \set stanza = "1."
+  \stanza "1."
   How will I know __ if I ar -- rive __ in time __ to know __ you? __
   If you had tak -- en the time __ to show __ me __
   I would -- n’t be lone -- ly. __
 
-  \set stanza = "2."
+  \stanza "2."
   Where will I go? __
   Who will I have __ to lie __ be -- side __ me, __
   to ease this emp -- ti -- ness __ in in -- side me? __
@@ -221,12 +221,12 @@ midiWords = \lyricmode {
     "La, " "la, " "la, " "la, " "la, "  "la, " "la, " "la, " "la, " "la, "  "la, " "la, " "la. "
     "\nLa, " "la, " "la, " "la, " "la, "  "la, " "la, " "la, " "la, " "la, "  "la, " "la, " "la.\n"
   }
-  \set stanza = "1."
+  \stanza "1."
   "\nHow " "will " "I " "know "  "if " "I " ar "rive "  "in " "time "  "to " "know "  "you? " 
   "\nIf " "you " "had " tak "en " "the " "time "  "to " "show "  "me " 
   "\nI " would "n’t " "be " lone "ly.\n" 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nWhere " "will " "I " "go? " 
   "\nWho " "will " "I " "have "  "to " "lie "  be "side "  "me, " 
   "\nto " "ease " "this " emp ti "ness "  "in " in "side " "me? " 

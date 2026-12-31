@@ -1,4 +1,4 @@
-\version "2.25.31"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -167,7 +167,7 @@ wordsOne = \lyricmode {
   That there ain’t no good in men.
   They’ll do you wrong, __
   Yes, they’ll do __ you wrong.
-  \set stanza = "(Johnnie:) 1."
+  \stanza "(Johnnie:) 1."
   Frank -- ie and me, __ we are lov -- ers, __
   \nom Oh, __ _ Lord -- y, \yesm how __ we can love;
   _ \nom Vowed we’d \yesm be true __ \nom to each \yesm oth -- er, __
@@ -178,7 +178,7 @@ wordsOne = \lyricmode {
 
 wordsTwo = \lyricmode {
   \repeat unfold 37 \skip 1
-  \set stanza = "(Johnnie:) 2."
+  \stanza "(Johnnie:) 2."
   I knew that I __ was a win -- ner, __
   \nom When  __ _ a \yesm new girl __ caught my eye; _
   \nom But I \yesm could -- n’t \nom two -- time \yesm Frank -- ie, __
@@ -189,19 +189,19 @@ wordsTwo = \lyricmode {
 
 wordsThree = \lyricmode {
   \repeat unfold 37 \skip 1
-  \set stanza = "(Johnnie:) 3."
+  \stanza "(Johnnie:) 3."
   Ba -- by, leave me __ here to gam -- ble, __
   I’ll __ be home __ be -- fore dawn;
   _ Don’t wait up __ \nom for me, \yesm hon -- ey, __
   Don’t you wor -- ry while I’m gone.
-  \set stanza = "(Frankie:)"
+  \stanza "(Frankie:)"
   _ You’re my \nom man, _
   Now \yesm don’t you do __ me wrong.
 }
 
 wordsFour = \lyricmode {
   \repeat unfold 37 \skip 1
-  \set stanza = "(Group:) 4."
+  \stanza "(Group:) 4."
   John -- nie he was -- n’t too luck -- y, __
   \nom He __ _ was \yesm a  -- los -- in’ that night;
   _ So he tried __ \nom _ to \yesm change \nom his luck \yesm
@@ -212,7 +212,7 @@ wordsFour = \lyricmode {
 
 wordsFive = \lyricmode {
   \repeat unfold 37 \skip 1
-  \set stanza = "(Girl:) 5."
+  \stanza "(Girl:) 5."
   \nom Frank -- ie, I don’t wan -- na __ \yesm make \nom you no \yesm trou -- ble, __
   \nom Hon -- ey, I don’t wan -- na __ \yesm tell \nom you no \yesm lie,
   But! \nom I saw \yesm your sweet __ man, __ John -- nie, __
@@ -223,9 +223,9 @@ wordsFive = \lyricmode {
 
 wordsSix = \lyricmode {
   \repeat unfold 37 \skip 1
-  \set stanza = "(Instrumental:) 6."
+  \stanza "(Instrumental:) 6."
   \repeat unfold 15 \skip 1
-  \set stanza = "(Frankie:)"
+  \stanza "(Frankie:)"
   \nom If Johnnie’s \yesm out cheat -- \nom in’ with \yesm Nel -- lie, __
   Then I’ll have to do him in.
   ’Cause he’s my man, __
@@ -234,7 +234,7 @@ wordsSix = \lyricmode {
 
 wordsSeven = \lyricmode {
   \repeat unfold 37 \skip 1
-  \set stanza = "(Group:) 7." 
+  \stanza "(Group:) 7." 
   Frank -- ie went out __ to find John -- nie, __
   \nom She  __ _ was -- n’t \yesm look -- in’ for fun;
   _ \nom In her \yesm sweet dainty __ \nom lit -- tle \yesm hand, __ _
@@ -245,7 +245,7 @@ wordsSeven = \lyricmode {
 
 wordsEight = \lyricmode {
   \repeat unfold 37 \skip 1
-  \set stanza = "(Group:) 8."
+  \stanza "(Group:) 8."
   Frank -- ie looked in -- to the bar -- room, __
   \nom Right __ _ there \yesm in front __ of her eye;
   _ \nom There was \yesm her sweet __ \nom _ man, \yesm John -- nie, __
@@ -256,19 +256,19 @@ wordsEight = \lyricmode {
 
 wordsNine = \lyricmode {
   \repeat unfold 37 \skip 1
-  \set stanza = "(Johnnie:) 9."
+  \stanza "(Johnnie:) 9."
   Frank -- ie, I beg __ you don’t shoot \nom me, __ _
   They’ll put __ _ you \yesm a -- way __ in a cell;
   _ \nom They’ll put \yesm you where __ the \nom cold wind \yesm blows, __
   From the hot -- test corner of hell. __ ""
-  \set stanza = "(Frankie:)"
+  \stanza "(Frankie:)"
   \nom John -- nie, you’re my \yesm man, __
   But you’re \nom do -- in’ \yesm me wrong.
 }
 
 wordsTen = \lyricmode {
   \repeat unfold 37 \skip 1
-  \set stanza = "(Johnnie:) 10."
+  \stanza "(Johnnie:) 10."
   Please roll me o -- ver real eas -- y, __
   \nom Please __ _ roll \yesm me o -- ver real slow;
   _ Roll me o \nom _ -- ver \yesm gen -- tly, __
@@ -284,7 +284,7 @@ wordsSingle = \lyricmode {
   That there ain’t no good in men.
   They’ll do you wrong, __
   Yes, they’ll do __ you wrong.
-  \set stanza = "(Johnnie:) 1."
+  \stanza "(Johnnie:) 1."
   Frank -- ie and me, __ we are lov -- ers, __
   Oh, Lord -- y, how __ we can love;
   Vowed we’d be true __ to each oth -- er, __
@@ -292,7 +292,7 @@ wordsSingle = \lyricmode {
   I’m your man, __
   I’ll nev -- er do __ you wrong.
 
-  \set stanza = "(Johnnie:) 2."
+  \stanza "(Johnnie:) 2."
   I knew that I __ was a win -- ner, __
   When a new girl __ caught my eye;
   But I could -- n’t two -- time Frank -- ie, __
@@ -300,16 +300,16 @@ wordsSingle = \lyricmode {
   I’m Frank -- ie’s man, __
   I would -- n’t do __ her wrong.
 
-  \set stanza = "(Johnnie:) 3."
+  \stanza "(Johnnie:) 3."
   Ba -- by, leave me __ here to gam -- ble, __
   I’ll __ be home __ be -- fore dawn;
   Don’t wait up __ for me, hon -- ey, __
   Don’t you wor -- ry while I’m gone.
-  \set stanza = "(Frankie:)"
+  \stanza "(Frankie:)"
   You’re my man,
   Now don’t you do __ me wrong.
 
-  \set stanza = "(Group:) 4."
+  \stanza "(Group:) 4."
   John -- nie he was -- n’t too luck -- y, __
   He was a  -- los -- in’ that night;
   So he tried __ to change his luck
@@ -317,7 +317,7 @@ wordsSingle = \lyricmode {
   He’s Frank -- ie’s man, __
   But he’s do -- ing her wrong.
 
-  \set stanza = "(Girl:) 5."
+  \stanza "(Girl:) 5."
   Frank -- ie, I don’t wan -- na __ make you no trou -- ble, __
   Honey, I don’t wanna __ tell you no lie,
   But! I saw your sweet __ man, __ _ John -- nie, __
@@ -325,15 +325,15 @@ wordsSingle = \lyricmode {
   Hon -- ey, he’s your man, __
   And he’s do -- in’ you wrong.
 
-  \set stanza = "(Instrumental:) 6."
+  \stanza "(Instrumental:) 6."
   \repeat unfold 15 \skip 1
-  \set stanza = "(Frankie:)"
+  \stanza "(Frankie:)"
   If Johnnie’s out cheat -- in’ with Nel -- lie, __
   Then I’ll have to do him in.
   ’Cause he’s my man, __
   But he’s do -- in’ me wrong.
 
-  \set stanza = "(Group:) 7." 
+  \stanza "(Group:) 7." 
   Frank -- ie went out __ to find John -- nie, __
   She was -- n’t look -- in’ for fun;
   In her sweet dainty __ lit -- tle hand, __
@@ -341,7 +341,7 @@ wordsSingle = \lyricmode {
   To shoot her man, __
   ’Cause he was do -- in’ her wrong.
 
-  \set stanza = "(Group:) 8."
+  \stanza "(Group:) 8."
   Frank -- ie looked in -- to the bar -- room, __
   Right there in front __ of her eye;
   There was her sweet __ man, John -- nie, __
@@ -349,16 +349,16 @@ wordsSingle = \lyricmode {
   He was her man, __
   She caught him do -- in’ her wrong.
 
-  \set stanza = "(Johnnie:) 9."
+  \stanza "(Johnnie:) 9."
   Frank -- ie, I beg __ you don’t shoot me, __
   They’ll put you a -- way __ in a cell;
   They’ll put you where __ the cold wind blows, __
   From the hot -- test corner of hell. __
-  \set stanza = "(Frankie:)"
+  \stanza "(Frankie:)"
   John -- nie, you’re my man, __
   But you’re do -- in’ me wrong.
 
-  \set stanza = "(Johnnie:) 10."
+  \stanza "(Johnnie:) 10."
   Please roll me o -- ver real eas -- y, __
   Please roll me o -- ver real slow;
   Roll me o -- ver gen -- tly, __
@@ -374,7 +374,7 @@ midiWords = \lyricmode {
   "\nThat " "there " "ain’t " "no " "good " "in " "men. "
   "\nThey’ll " "do " "you " "wrong, " 
   "\nYes, " "they’ll " "do "  "you " "wrong.\n"
-  \set stanza = "(Johnnie:) 1."
+  \stanza "(Johnnie:) 1."
   "\n[Johnnie] Frank" "ie " "and " "me, "  "we " "are " lov "ers, " 
   "\nOh, " Lord "y, " "how "  "we " "can " "love; "
   "\nVowed " "we’d " "be " "true "  "to " "each " oth "er, " 
@@ -382,7 +382,7 @@ midiWords = \lyricmode {
   "\nI’m " "your " "man, " 
   "\nI’ll " nev "er " "do "  "you " "wrong.\n"
 
-  \set stanza = "(Johnnie:) 2."
+  \stanza "(Johnnie:) 2."
   "\n[Johnnie] I " "knew " "that " "I "  "was " "a " win "ner, " 
   "\nWhen " "a " "new " "girl "  "caught " "my " "eye; "
   "\nBut " "I " could "n’t " two "time " Frank "ie, " 
@@ -390,16 +390,16 @@ midiWords = \lyricmode {
   "\nI’m " Frank "ie’s " "man, " 
   "\nI " would "n’t " "do "  "her " "wrong.\n"
 
-  \set stanza = "(Johnnie:) 3."
+  \stanza "(Johnnie:) 3."
   "\n[Johnnie] Ba" "by, " "leave " "me "  "here " "to " gam "ble, " 
   "\nI’ll "  "be " "home "  be "fore " "dawn; "
   "\nDon’t " "wait " "up "  "for " "me, " hon "ey, " 
   "\nDon’t " "you " wor "ry " "while " "I’m " "gone. "
-  \set stanza = "(Frankie:)"
+  \stanza "(Frankie:)"
   "\n[Frankie] You’re " "my " "man, "
   "\nNow " "don’t " "you " "do "  "me " "wrong.\n"
 
-  \set stanza = "(Group:) 4."
+  \stanza "(Group:) 4."
   "\n[Group] John" "nie " "he " was "n’t " "too " luck "y, " 
   "\nHe " "was " a los "in’ " "that " "night; "
   "\nSo " "he " "tried "  "to " "change " "his " "luck "
@@ -407,7 +407,7 @@ midiWords = \lyricmode {
   "\nHe’s " Frank "ie’s " "man, " 
   "\nBut " "he’s " do "ing " "her " "wrong.\n"
 
-  \set stanza = "(Girl:) 5."
+  \stanza "(Girl:) 5."
   "\n[Girl] Frank" "ie, " "I " "don’t " wan "na "  "make " "you " "no " trou "ble, " 
   "\nHoney, " "I " "don’t " "wanna "  "tell " "you " "no " "lie, "
   "\nBut! " "I " "saw " "your " "sweet "  "man, "  "" John "nie, " 
@@ -415,15 +415,15 @@ midiWords = \lyricmode {
   "\nHon" "ey, " "he’s " "your " "man, " 
   "\nAnd " "he’s " do "in’ " "you " "wrong.\n"
 
-  \set stanza = "(Instrumental:) 6."
+  \stanza "(Instrumental:) 6."
   "\n[Instrumental]\n" \repeat unfold 14 \skip 1
-  \set stanza = "(Frankie:)"
+  \stanza "(Frankie:)"
   "\n[Frankie] If " "Johnnie’s " "out " cheat "in’ " "with " Nel "lie, " 
   "\nThen " "I’ll " "have " "to " "do " "him " "in. "
   "\n’Cause " "he’s " "my " "man, " 
   "\nBut " "he’s " do "in’ " "me " "wrong.\n"
 
-  \set stanza = "(Group:) 7." 
+  \stanza "(Group:) 7." 
   "\n[Group] Frank" "ie " "went " "out "  "to " "find " John "nie, " 
   "\nShe " was "n’t " look "in’ " "for " "fun; "
   "\nIn " "her " "sweet " "dainty "  lit "tle " "hand, " 
@@ -431,7 +431,7 @@ midiWords = \lyricmode {
   "\nTo " "shoot " "her " "man, " 
   "\n’Cause " "he " "was " do "in’ " "her " "wrong.\n"
 
-  \set stanza = "(Group:) 8."
+  \stanza "(Group:) 8."
   "\n[Group] Frank" "ie " "looked " in "to " "the " bar "room, " 
   "\nRight " "there " "in " "front "  "of " "her " "eye; "
   "\nThere " "was " "her " "sweet "  "man, " John "nie, " 
@@ -439,16 +439,16 @@ midiWords = \lyricmode {
   "\nHe " "was " "her " "man, " 
   "\nShe " "caught " "him " do "in’ " "her " "wrong.\n"
 
-  \set stanza = "(Johnnie:) 9."
+  \stanza "(Johnnie:) 9."
   "\n[Johnnie] Frank" "ie, " "I " "beg "  "you " "don’t " "shoot " "me, " 
   "\nThey’ll " "put " "you " a "way "  "in " "a " "cell; "
   "\nThey’ll " "put " "you " "where "  "the " "cold " "wind " "blows, " 
   "\nFrom " "the " hot "test " "corner " "of " "hell. " 
-  \set stanza = "(Frankie:)"
+  \stanza "(Frankie:)"
   "\n[Frankie] John" "nie, " "you’re " "my " "man, " 
   "\nBut " "you’re " do "in’ " "me " "wrong.\n"
 
-  \set stanza = "(Johnnie:) 10."
+  \stanza "(Johnnie:) 10."
   "\n[Johnnie] Please " "roll " "me " o "ver " "real " eas "y, " 
   "\nPlease " "roll " "me " o "ver " "real " "slow; "
   "\nRoll " "me " o "ver " gen "tly, " 

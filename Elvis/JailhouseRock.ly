@@ -1,4 +1,4 @@
-\version "2.25.21"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -147,7 +147,7 @@ dynamicsMelody = {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   The war -- den threw a par -- ty in the coun -- ty jail. __
   The pri -- son band was \nom there and \yesm they be -- gan to wail. __
   The band was jump -- in’ and the joint be -- gan \nom to swing. __ \yesm _
@@ -161,7 +161,7 @@ chorus = \lyricmode {
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   "" Spi -- der Mur -- phy played the ten -- or sax -- o -- phone.
   "" Lit -- tle Joe was \nom blow -- in’ \yesm on the slide trom -- bone. __
   The drum -- mer boy from Il -- lin -- ois went crash, \nom boom, bang! __ \yesm _
@@ -169,7 +169,7 @@ wordsTwo = \lyricmode {
 }
 
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   "" Num -- ber For -- ty -- sev -- en said to Num -- ber Three:
   "" You’re the cut -- est jail -- bird I \nom ev -- er \yesm did see. __
   I sure would be de -- light -- ed with your \nom com -- pa -- ny. __ \yesm _
@@ -177,7 +177,7 @@ wordsThree = \lyricmode {
 }
 
 wordsFour = \lyricmode {
-  \set stanza = "4."
+  \stanza "4."
   The sad sack was a- sit -- tin’ on a block of stone,
   Way ov -- er in the \nom cor -- ner \yesm weep -- ing all a -- lone.
   The war -- den said: Hey, bud -- dy, don’t you be \nom no square. \yesm _
@@ -185,7 +185,7 @@ wordsFour = \lyricmode {
 }
 
 wordsFive = \lyricmode {
-  \set stanza = "5."
+  \stanza "5."
   "" Shif -- ty Hen -- ry said to Bugs: For Heav -- en’s sake,
   "" No one’s look -- in’; \nom now’s our \yesm chance to make a break.
   Bug -- sy turned to Shift -- y and he said: Nix, nix;
@@ -193,7 +193,7 @@ wordsFive = \lyricmode {
 }
 
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   The war -- den threw a par -- ty in the coun -- ty jail. __
   The pri -- son band was there and they be -- gan to wail. __
   The band was jump -- in’ and the joint be -- gan to swing. __
@@ -203,7 +203,7 @@ wordsSingle = \lyricmode {
   Ev -- ’ry bod -- y in the whole cell block __
   was a danc -- in’ to the Jail -- house Rock! __
 
-  \set stanza = "2."
+  \stanza "2."
   Spi -- der Mur -- phy played the ten -- or sax -- o -- phone.
   Lit -- tle Joe was blow -- in’ on the slide trom -- bone. __
   The drum -- mer boy from Il -- lin -- ois went crash, boom, bang! __
@@ -213,7 +213,7 @@ wordsSingle = \lyricmode {
   Ev -- ’ry bod -- y in the whole cell block __
   was a danc -- in’ to the Jail -- house Rock! __
 
-  \set stanza = "3."
+  \stanza "3."
   Num -- ber For -- ty -- sev -- en said to Num -- ber Three:
   You’re the cut -- est jail -- bird I ev -- er did see. __
   I sure would be de -- light -- ed with your com -- pa -- ny. __
@@ -223,7 +223,7 @@ wordsSingle = \lyricmode {
   Ev -- ’ry bod -- y in the whole cell block __
   was a danc -- in’ to the Jail -- house Rock! __
 
-  \set stanza = "4."
+  \stanza "4."
   The sad sack was a- sit -- tin’ on a block of stone,
   Way ov -- er in the cor -- ner weep -- ing all a -- lone.
   The war -- den said: Hey, bud -- dy, don’t you be no square.
@@ -233,7 +233,7 @@ wordsSingle = \lyricmode {
   Ev -- ’ry bod -- y in the whole cell block __
   was a danc -- in’ to the Jail -- house Rock! __
 
-  \set stanza = "5."
+  \stanza "5."
   Shif -- ty Hen -- ry said to Bugs: For Heav -- en’s sake,
   No one’s look -- in’; now’s our chance to make a break.
   Bug -- sy turned to Shift -- y and he said: Nix, nix;
@@ -245,7 +245,7 @@ wordsSingle = \lyricmode {
 }
 
 midiWords = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "The " war "den " "threw " "a " par "ty " "in " "the " coun "ty " "jail. " 
   "\nThe " pri "son " "band " "was " "there " "and " "they " be "gan " "to " "wail. " 
   "\nThe " "band " "was " jump "in’ " "and " "the " "joint " be "gan " "to " "swing. " 
@@ -255,7 +255,7 @@ midiWords = \lyricmode {
   "\nEv" "’ry " bod "y " "in " "the " "whole " "cell " "block " 
   "\nwas " "a " danc "in’ " "to " "the " Jail "house " "Rock!\n" 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nSpi" "der " Mur "phy " "played " "the " ten "or " sax o "phone. "
   "\nLit" "tle " "Joe " "was " blow "in’ " "on " "the " "slide " trom "bone. " 
   "\nThe " drum "mer " "boy " "from " Il lin "ois " "went " "crash, " "boom, " "bang! " 
@@ -265,7 +265,7 @@ midiWords = \lyricmode {
   "\nEv" "’ry " bod "y " "in " "the " "whole " "cell " "block " 
   "\nwas " "a " danc "in’ " "to " "the " Jail "house " "Rock!\n" 
 
-  \set stanza = "3."
+  \stanza "3."
   "\nNum" "ber " For ty sev "en " "said " "to " Num "ber " "Three: "
   "\nYou’re " "the " cut "est " jail "bird " "I " ev "er " "did " "see. " 
   "\nI " "sure " "would " "be " de light "ed " "with " "your " com pa "ny. " 
@@ -275,7 +275,7 @@ midiWords = \lyricmode {
   "\nEv" "’ry " bod "y " "in " "the " "whole " "cell " "block " 
   "\nwas " "a " danc "in’ " "to " "the " Jail "house " "Rock!\n" 
 
-  \set stanza = "4."
+  \stanza "4."
   "\nThe " "sad " "sack " "was " a sit "tin’ " "on " "a " "block " "of " "stone, "
   "\nWay " ov "er " "in " "the " cor "ner " weep "ing " "all " a "lone. "
   "\nThe " war "den " "said: " "Hey, " bud "dy, " "don’t " "you " "be " "no " "square. "
@@ -285,7 +285,7 @@ midiWords = \lyricmode {
   "\nEv" "’ry " bod "y " "in " "the " "whole " "cell " "block " 
   "\nwas " "a " danc "in’ " "to " "the " Jail "house " "Rock!\n" 
 
-  \set stanza = "5."
+  \stanza "5."
   "\nShif" "ty " Hen "ry " "said " "to " "Bugs: " "For " Heav "en’s " "sake, "
   "\nNo " "one’s " look "in’; " "now’s " "our " "chance " "to " "make " "a " "break. "
   "\nBug" "sy " "turned " "to " Shift "y " "and " "he " "said: " "Nix, " "nix; "

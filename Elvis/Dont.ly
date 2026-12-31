@@ -1,4 +1,4 @@
-\version "2.25.31"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -122,7 +122,7 @@ dynamicsMelody = {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Don’t, don’t, that’s what you say
   Each time that I hold you __ this way. __
   When I feel like this and I want to kiss you,
@@ -140,7 +140,7 @@ wordsOne = \lyricmode {
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   Don’t, don’t leave my em -- brace,
   For here in my arms is __ your place, __
   When the night grows cold and I want to hold you,
@@ -149,7 +149,7 @@ wordsTwo = \lyricmode {
 
 wordsSingle = \lyricmode {
   \repeat unfold 2 {
-    \set stanza = "1."
+    \stanza "1."
     \repeat unfold 2 {
       Don’t, don’t, that’s what you say
       Each time that I hold you __ this way. __
@@ -165,7 +165,7 @@ wordsSingle = \lyricmode {
     Heav -- en knows I won’t __
     Ba -- by, don’t say don’t. __
     
-    \set stanza = "2."
+    \stanza "2."
     \repeat unfold 2 {
       Don’t, don’t leave my em -- brace,
       For here in my arms is __ your place, __
@@ -185,7 +185,7 @@ wordsSingle = \lyricmode {
 
 midiWords = \lyricmode {
   \repeat unfold 2 {
-    \set stanza = "1."
+    \stanza "1."
     \repeat unfold 2 {
       "Don’t, " "don’t, " "that’s " "what " "you " "say "
       "\nEach " "time " "that " "I " "hold " "you "  "this " "way. " 
@@ -201,7 +201,7 @@ midiWords = \lyricmode {
     "\nHeav" "en " "knows " "I " "won’t " 
     "\nBa" "by, " "don’t " "say " "don’t.\n" 
     
-    \set stanza = "2."
+    \stanza "2."
     \repeat unfold 2 {
       "\nDon’t, " "don’t " "leave " "my " em "brace, "
       "\nFor " "here " "in " "my " "arms " "is "  "your " "place, " 

@@ -1,4 +1,4 @@
-\version "2.20.2"
+\version "2.27.6"
 
 today = #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
 
@@ -144,7 +144,7 @@ dynamicsMelody = {
 }
 
 words = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Since my ba- by left me
   "found a" new place to dwell,
   Down at the end of Lone- ly Street at Heart- break Ho- tel. __
@@ -152,7 +152,7 @@ words = \lyricmode {
   I get so lone- ly.
   I get so lone- ly I could die.
 
-  \set stanza = "2."
+  \stanza "2."
   Al- though it's al- ways crowd- ed, __
   still can find __ some room,
   where those bro- ken heart- ed lov- ers
@@ -161,7 +161,7 @@ words = \lyricmode {
   I get so lone- ly
   get so lone- ly I could die.
 
-  \set stanza = "3."
+  \stanza "3."
   Bell- hop's tears keep flow- ing __
   desk clerks dressed in black.
   They been so long on Lone- ly Street
@@ -170,7 +170,7 @@ words = \lyricmode {
   I get so lone- ly
   get so lone- ly I could die.
 
-  \set stanza = "4."
+  \stanza "4."
   If your ba- by leaves you
   and you have a tale to tell,
   just take a walk down Lone- ly Street to Heart- break Ho- tel, __

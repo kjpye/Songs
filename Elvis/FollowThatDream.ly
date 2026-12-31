@@ -1,4 +1,4 @@
-\version "2.25.31"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -141,7 +141,7 @@ wordsOne = \lyricmode {
   You’ve got -- ta fol -- low that dream
   to find __ the love you need. __
 
-  \set stanza = "2."
+  \stanza "2."
   Got -- ta find me
 }
 
@@ -160,7 +160,7 @@ wordsTwo = \lyricmode {
 }
 
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   When your heart gets rest -- less, __ time to move a -- long. __
   When your heart gets wea -- ry, __ time to sing a song. __
   But when a dream __ is call -- ing you, __
@@ -171,7 +171,7 @@ wordsSingle = \lyricmode {
   You’ve got -- ta fol -- low that dream
   to find __ the love you need. __
 
-  \set stanza = "2."
+  \stanza "2."
   Got -- ta find me some -- one __ whose __ heart is free, __
   Some -- one to look for __ my __ dream with me. __
   And when I find her, __ I may find out __
@@ -184,7 +184,7 @@ wordsSingle = \lyricmode {
 }
 
 midiWords = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "When " "your " "heart " "gets " rest "less, "  "time " "to " "move " a "long. " 
   "\nWhen " "your " "heart " "gets " wea "ry, "  "time " "to " "sing " "a " "song. " 
   "\nBut " "when " "a " "dream "  "is " call "ing " "you, " 
@@ -195,7 +195,7 @@ midiWords = \lyricmode {
   "\nYou’ve " got "ta " fol "low " "that " "dream "
   "\nto " "find "  "the " "love " "you " "need.\n" 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nGot" "ta " "find " "me " some "one "  "whose "  "heart " "is " "free, " 
   "\nSome" "one " "to " "look " "for "  "my "  "dream " "with " "me. " 
   "\nAnd " "when " "I " "find " "her, "  "I " "may " "find " "out " 

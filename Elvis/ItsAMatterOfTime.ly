@@ -1,4 +1,4 @@
-\version "2.25.21"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -172,7 +172,7 @@ wordsSingle = \lyricmode {
   "She’ll/He’ll" see me a -- gain __
   It’s A Mat -- ter Of Time. __
 
-  \set stanza = "2."
+  \stanza "2."
   I think I’ll take a train right ear -- ly in the morn -- ing __
   Just to see __ how far __ I’ll get a -- long __ the way. __
   But the trains __ don’t run too of -- ten on -- ly some -- time __
@@ -197,7 +197,7 @@ midiWords = \lyricmode {
   "\n(S)he’ll " "see " "me " a "gain " 
   "\nIt’s " "A " Mat "ter " "Of " "Time.\n" 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nI " "think " "I’ll " "take " "a " "train " "right " ear "ly " "in " "the " morn "ing " 
   "\nJust " "to " "see "  "how " "far "  "I’ll " "get " a "long "  "the " "way. " 
   "\nBut " "the " "trains "  "don’t " "run " "too " of "ten " on "ly " some "time " 

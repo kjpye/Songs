@@ -1,4 +1,4 @@
-\version "2.25.31"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -113,7 +113,7 @@ wordsOne = \lyricmode {
   There’s a full moon shin -- in’ bright. __
   Come a -- long, Come a -- long,
   We’re gon -- na hit Saint Lou -- is to -- night.
-  \set stanza = "1."
+  \stanza "1."
   Spend your mon -- ey
   Look -- in’ at the chor -- us line, __
   Spend you mon -- ey,
@@ -130,7 +130,7 @@ wordsTwo = \lyricmode {
   \repeat unfold 22 ""
   win a for -- tune "" ""
 
-  \set stanza = "2."
+  \stanza "2."
   Hear the whis -- tle,
   La -- dy Luck is bound to go, __
   Is she smil -- in’,
@@ -146,7 +146,7 @@ wordsSingle = \lyricmode {
   There’s a full moon shin -- in’ bright. __
   Come a -- long, Come a -- long,
   We’re gon -- na hit Saint Lou -- is to -- night.
-  \set stanza = "1."
+  \stanza "1."
   Spend your mon -- ey
   Look -- in’ at the chor -- us line, __
   Spend you mon -- ey,
@@ -160,7 +160,7 @@ wordsSingle = \lyricmode {
   There’s a full moon shin -- in’ bright. __
   Come a -- long, Come a -- long,
   We’re gon -- na win a for -- tune to -- night.
-  \set stanza = "2."
+  \stanza "2."
   Hear the whis -- tle,
   La -- dy Luck is bound to go, __
   Is she smil -- in’,
@@ -181,7 +181,7 @@ midiWords = \lyricmode {
   "\nThere’s " "a " "full " "moon " shin "in’ " "bright. " 
   "\nCome " a "long, " "Come " a "long, "
   "\nWe’re " gon "na " "hit " "Saint " Lou "is " to "night. "
-  \set stanza = "1."
+  \stanza "1."
   "\nSpend " "your " mon "ey "
   "\nLook" "in’ " "at " "the " chor "us " "line, " 
   "\nSpend " "you " mon "ey, "
@@ -195,7 +195,7 @@ midiWords = \lyricmode {
   "\nThere’s " "a " "full " "moon " shin "in’ " "bright. " 
   "\nCome " a "long, " "Come " a "long, "
   "\nWe’re " gon "na " "win " "a " for "tune " to "night. "
-  \set stanza = "2."
+  \stanza "2."
   "\nHear " "the " whis "tle, "
   "\nLa" "dy " "Luck " "is " "bound " "to " "go, " 
   "\nIs " "she " smil "in’, "

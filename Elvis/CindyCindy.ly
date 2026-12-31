@@ -1,4 +1,4 @@
-\version "2.25.31"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -130,7 +130,7 @@ wordsChorus = \lyricmode {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Wish I was an ap -- ple, _ dan -- glin’ from a tree; __
   Ev -- ’ry time __ you’d pass me by, __
   you’d take a bite of me. __
@@ -139,7 +139,7 @@ wordsOne = \lyricmode {
   I’d sit up -- on your shoul -- der; ba -- \nom by,
   and \yesm sing to you all day. __
   \wordsChorus
-  \set stanza = "2." I
+  \stanza "2." I
   come on home with me. __
 }
 
@@ -152,7 +152,7 @@ wordsTwo = \lyricmode {
   I’ll say it till the cows come home, __
   un -- til it gets to you. __
   \repeat unfold 26 ""
-  \set stanza = "3."
+  \stanza "3."
   I
 }
 
@@ -162,7 +162,7 @@ wordsThree = \lyricmode {
   I need you in the eve -- nin’ when sup -- per time is thru,
   What I’m real -- ly tryin’ to say is \nom I can’t \yesm get e -- nough of you.
   \repeat unfold 26 ""
-  \set stanza = "3."
+  \stanza "3."
   If
 }
 
@@ -174,7 +174,7 @@ wordsFour = \lyricmode {
 }
 
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Wish I was an ap -- ple, dan -- glin’ from a tree; __
   Ev -- ’ry time __ you’d pass me by, __
   you’d take a bite of me. __
@@ -187,7 +187,7 @@ wordsSingle = \lyricmode {
   Cin -- dy, Cin -- dy, Come on home. __
   Cin -- dy, Cin -- dy, come on home with me. __
 
-  \set stanza = "2."
+  \stanza "2."
   I wrote it in a let -- ter, carved it on a tree; __
   Told it to __ a hon -- ey -- comb, __
   who told it to a bee. __
@@ -200,7 +200,7 @@ wordsSingle = \lyricmode {
   Cin -- dy, Cin -- dy, Come on home. __
   Cin -- dy, Cin -- dy, come on home with me. __
 
-  \set stanza = "3."
+  \stanza "3."
   I need you in the morn -- in’ to start the cof -- fee pot,
   Need you in the af -- ter -- noon, to fan we when I’m hot.
   I need you in the eve -- nin’ when sup -- per time is thru,
@@ -210,7 +210,7 @@ wordsSingle = \lyricmode {
   Cin -- dy, Cin -- dy, Come on home. __
   Cin -- dy, Cin -- dy, come on home with me. __
 
-  \set stanza = "4."
+  \stanza "4."
   If I were a mus -- ic -- ian, I’d harp on just one thing,
   You should nev -- er play my heart, the way you pluck a string,
   If on -- ly you would love me, sin -- cere -- ly tell me so,
@@ -222,7 +222,7 @@ wordsSingle = \lyricmode {
 }
 
 midiWords = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Wish " "I " "was " "an " ap "ple, " dan "glin’ " "from " "a " "tree; " 
   "\nEv" "’ry " "time "  "you’d " "pass " "me " "by, " 
   "\nyou’d " "take " "a " "bite " "of " "me. " 
@@ -235,7 +235,7 @@ midiWords = \lyricmode {
   "\nCin" "dy, " Cin "dy, " "Come " "on " "home. " 
   "\nCin" "dy, " Cin "dy, " "come " "on " "home " "with " "me.\n" 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nI " "wrote " "it " "in " "a " let "ter, " "carved " "it " "on " "a " "tree; " 
   "\nTold " "it " "to "  "a " hon ey "comb, " 
   "\nwho " "told " "it " "to " "a " "bee. " 
@@ -248,7 +248,7 @@ midiWords = \lyricmode {
   "\nCin" "dy, " Cin "dy, " "Come " "on " "home. " 
   "\nCin" "dy, " Cin "dy, " "come " "on " "home " "with " "me.\n" 
 
-  \set stanza = "3."
+  \stanza "3."
   "\nI " "need " "you " "in " "the " morn "in’ " "to " "start " "the " cof "fee " "pot, "
   "\nNeed " "you " "in " "the " af ter "noon, " "to " "fan " "we " "when " "I’m " "hot. "
   "\nI " "need " "you " "in " "the " eve "nin’ " "when " sup "per " "time " "is " "thru, "
@@ -258,7 +258,7 @@ midiWords = \lyricmode {
   "\nCin" "dy, " Cin "dy, " "Come " "on " "home. " 
   "\nCin" "dy, " Cin "dy, " "come " "on " "home " "with " "me.\n" 
 
-  \set stanza = "4."
+  \stanza "4."
   "\nIf " "I " "were " "a " mus ic "ian, " "I’d " "harp " "on " "just " "one " "thing, "
   "\nYou " "should " nev "er " "play " "my " "heart, " "the " "way " "you " "pluck " "a " "string, "
   "\nIf " on "ly " "you " "would " "love " "me, " sin cere "ly " "tell " "me " "so, "

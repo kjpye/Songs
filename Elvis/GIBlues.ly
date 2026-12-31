@@ -1,4 +1,4 @@
-\version "2.25.19"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -142,61 +142,61 @@ chorus = \lyricmode {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   They give us a room with a view of the beau -- ti -- ful Rhine.
   They give us a room with a view of the beau -- ti -- ful Rhine.
   Gim -- me a \nom mud -- dy \yesm old creek in Tex -- as \nom an -- y \yesm old time.
   \chorus
-  \set stanza = "2." We
+  \stanza "2." We
 
   fuse. __
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   "(We)" get has -- sen -- fef -- fer and black pump -- er nick -- el for chow.
   We get has -- sen -- fef -- fer and black pump -- er nick -- el for chow.
   I’d blow my next __ month’s __ pay \nom for a \yesm slice of Tex -- as cow.
   \repeat unfold 41 \skip 1
-  \set stanza = "4." We’d
+  \stanza "4." We’d
 }
 
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   "(We’d)" like to be he -- roes, but all that we do here is march.
   We’d like to be he -- roes, but all that we do here is march.
   \skip 1 And they don't __ \nom give the \yesm Pur -- ple Heart \nom for a \yesm fall -- en arch.
   \repeat unfold 41 \skip 1
-  \set stanza = "4." The
+  \stanza "4." The
 }
 
 wordsFour = \lyricmode {
-  \set stanza = "4."
+  \stanza "4."
   "(The)" Frau -- leins are pret -- ty as flow’rs, but we can’t make a pass.
   The Frau -- leins are pret -- ty as flow’rs, but we can’t make a pass.
   \skip 1 ’Cause they’re all -- \nom wear -- in’ signs say -- in’ “Keep -- en \yesm Sie off __ the grass!”
 }
 
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   They give us a room with a view of the beau -- ti -- ful Rhine.
   They give us a room with a view of the beau -- ti -- ful Rhine.
   Gim -- me a mud -- dy old creek in Tex -- as an -- y old time.
   \chorus
 
-  \set stanza = "2."
+  \stanza "2."
   We get has -- sen -- fef -- fer and black pump -- er nick -- el for chow.
   We get has -- sen -- fef -- fer and black pump -- er nick -- el for chow.
   I’d blow my next __ month’s __ pay for a slice of Tex -- as cow.
   \chorus
 
-  \set stanza = "3."
+  \stanza "3."
   We’d like to be he -- roes, but all that we do here is march.
   We’d like to be he -- roes, but all that we do here is march.
   And they don't  give the Pur -- ple Heart for a fall -- en arch.
   \chorus
 
-  \set stanza = "4."
+  \stanza "4."
   The Frau -- leins are pret -- ty as flow’rs, but we can’t make a pass.
   The Frau -- leins are pret -- ty as flow’rs, but we can’t make a pass.
   ’Cause they’re all -- wear -- in’ signs say -- in’ “Keep -- en Sie off __ the grass!”
@@ -204,7 +204,7 @@ wordsSingle = \lyricmode {
 }
 
 midiWords = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "They " "give " "us " "a " "room " "with " "a " "view " "of " "the " beau ti "ful " "Rhine. "
   "\nThey " "give " "us " "a " "room " "with " "a " "view " "of " "the " beau ti "ful " "Rhine. "
   "\nGim" "me " "a " mud "dy " "old " "creek " "in " Tex "as " an "y " "old " "time. "
@@ -213,7 +213,7 @@ midiWords = \lyricmode {
   "\nAnd " "if " "I " "don’t " "go " state "side "  "soon, "
   "\nI’m " gon "na " "blow " "my " "fuse.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nWe " "get " has sen fef "fer " "and " "black " pump "er " nick "el " "for " "chow. "
   "\nWe " "get " has sen fef "fer " "and " "black " pump "er " nick "el " "for " "chow. "
   "\nI’d " "blow " "my " "next "  "month’s "  "pay " "for " "a " "slice " "of " Tex "as " "cow. "
@@ -222,7 +222,7 @@ midiWords = \lyricmode {
   "\nAnd " "if " "I " "don’t " "go " state "side "  "soon, "
   "\nI’m " gon "na " "blow " "my " "fuse.\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nWe’d " "like " "to " "be " he "roes, " "but " "all " "that " "we " "do " "here " "is " "march. "
   "\nWe’d " "like " "to " "be " he "roes, " "but " "all " "that " "we " "do " "here " "is " "march. "
   "\nAnd " "they " "don't "  "give " "the " Pur "ple " "Heart " "for " "a " fall "en " "arch. "
@@ -231,7 +231,7 @@ midiWords = \lyricmode {
   "\nAnd " "if " "I " "don’t " "go " state "side "  "soon, "
   "\nI’m " gon "na " "blow " "my " "fuse.\n"
 
-  \set stanza = "4."
+  \stanza "4."
   "\nThe " Frau "leins " "are " pret "ty " "as " "flow’rs, " "but " "we " "can’t " "make " "a " "pass. "
   "\nThe " Frau "leins " "are " pret "ty " "as " "flow’rs, " "but " "we " "can’t " "make " "a " "pass. "
   "\n’Cause " "they’re " all wear "in’ " "signs " say "in’ " “Keep "en " "Sie " "off "  "the " "grass!” "

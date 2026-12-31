@@ -1,4 +1,4 @@
-\version "2.25.31"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -139,7 +139,7 @@ dynamicsMelody = {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Don’t want a four leaf clov -- er;
   _ don’t __ \nom want \yesm an old horse shoe. _
   Want your kiss ’cause I just can’t miss
@@ -147,7 +147,7 @@ wordsOne = \lyricmode {
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   Don’t want a sil -- ver dol -- lar,
   _ \nom rab -- bit’s \yesm foot __ on a string.
   The hap -- pi -- ness in your warm ca -- ress
@@ -163,11 +163,11 @@ wordsTwo = \lyricmode {
   uh -- huh -- huh; __ oh. yeah. __
   Uh -- huh -- huh, __ uh -- huh -- huh, __ uh, to -- night. __
 
-  \set stanza = "3." If
+  \stanza "3." If
 }
 
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   I found a luck -- y pen -- ny,
   I’d toss \nom it a -- \yesm cross the bay.
   Your love is worth all the gold on earth;
@@ -175,7 +175,7 @@ wordsThree = \lyricmode {
 }
 
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Don’t want a four leaf clov -- er;
   don’t want an old horse shoe.
   Want your kiss ’cause I just can’t miss
@@ -187,7 +187,7 @@ wordsSingle = \lyricmode {
   To have, __ to have, __ to hold, __
   to hold __ to -- night. __
 
-  \set stanza = "2."
+  \stanza "2."
   Don’t want a sil -- ver dol -- lar,
   rab -- bit’s foot on a string.
   The hap -- pi -- ness in your warm ca -- ress
@@ -203,7 +203,7 @@ wordsSingle = \lyricmode {
   uh -- huh -- huh; __ oh. yeah. __
   Uh -- huh -- huh, __ uh -- huh -- huh, __ uh, to -- night. __
 
-  \set stanza = "3."
+  \stanza "3."
   If I found a luck -- y pen -- ny,
   I’d toss it a -- cross the bay.
   Your love is worth all the gold on earth;
@@ -217,7 +217,7 @@ wordsSingle = \lyricmode {
 }
 
 midiWords = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Don’t " "want " "a " "four " "leaf " clov "er; "
   "\ndon’t " "want " "an " "old " "horse " "shoe. "
   "\nWant " "your " "kiss " "’cause " "I " "just " "can’t " "miss "
@@ -229,7 +229,7 @@ midiWords = \lyricmode {
   "\nTo " "have, "  "to " "have, "  "to " "hold, " 
   "\nto " "hold "  to "night.\n" 
 
-  \set stanza = "2."
+  \stanza "2."
   "\nDon’t " "want " "a " sil "ver " dol "lar, "
   "\nrab" "bit’s " "foot " "on " "a " "string. "
   "\nThe " hap pi "ness " "in " "your " "warm " ca "ress "
@@ -245,7 +245,7 @@ midiWords = \lyricmode {
   "\nuh" huh "huh; "  "oh. " "yeah. " 
   "\nUh" huh "huh, "  uh huh "huh, "  "uh, " to "night.\n" 
 
-  \set stanza = "3."
+  \stanza "3."
   "\nIf " "I " "found " "a " luck "y " pen "ny, "
   "\nI’d " "toss " "it " a "cross " "the " "bay. "
   "\nYour " "love " "is " "worth " "all " "the " "gold " "on " "earth; "
