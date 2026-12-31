@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 
@@ -163,7 +163,7 @@ wordsOne = \lyricmode {
   And be care -- ful not to smoke them when the scout -- _ mas -- ter's a -- round,
   For he on -- ly will in -- sist that they be shared. __
   Be pre -- pared! __
-  \set stanza = "2."
+  \stanza "2."
   Be pre-
   __
 }
@@ -200,7 +200,7 @@ wordsSingle = \lyricmode {
   For he on -- ly will in -- sist that they be shared. __
   Be pre -- pared! __
   
-  \set stanza = "2."
+  \stanza "2."
   Be pre -- pared! __
   That's the Boy Scouts' sol -- emn creed,
   Be pre -- pared! __
@@ -231,7 +231,7 @@ wordsMidi = \lyricmode {
   "\nFor " "he " on "ly " "will " in "sist " "that " "they " "be " "shared. " 
   "\nBe " pre "pared!\n" 
   
-  \set stanza = "2."
+  \stanza "2."
   "\nBe " pre "pared! " 
   "\nThat's " "the " "Boy " "Scouts' " sol "emn " "creed, "
   "\nBe " pre "pared! " 

@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 
@@ -184,9 +184,9 @@ melodyE = \relative {
 melody = {
   \melodyA \segnoMark \default
   \keepWithTag #'dash \melodyB
-  \set Score.repeatCommands = #'((volta "1"))
+  \set Score.repeatCommands = #`((volta ,#{ \markup \volta-number "1" #}))
   \melodyC
-  \set Score.repeatCommands = #'((volta #f) (volta "2")) \section \break
+  \set Score.repeatCommands = #`((volta #f) (volta ,#{ \markup \volta-number "2" #})) \section \break
   \melodyD
   \set Score.repeatCommands = #'((volta #f)) \break \bar "|."
   \melodyE
@@ -616,7 +616,9 @@ pianoLHtwoSingle = {
 #(set-global-staff-size 19.5)
 
 \book {
-  #(define output-suffix "repeat")
+  \paper {
+    output-suffix = repeat
+  }
   \score {
     <<
       <<
@@ -676,7 +678,9 @@ pianoLHtwoSingle = {
 #(set-global-staff-size 20)
 
 \book {
-  #(define output-suffix "single")
+  \paper {
+    output-suffix = single
+  }
   \score {
     \unfoldRepeats
     <<
@@ -732,8 +736,8 @@ pianoLHtwoSingle = {
 #(set-global-staff-size 20)
 
 \book {
-  #(define output-suffix "singlepage")
   \paper {
+    output-suffix = singlepage
     top-margin = 0
     left-margin = 7
     right-margin = 1
@@ -797,7 +801,9 @@ pianoLHtwoSingle = {
 #(set-global-staff-size 20)
 
 \book {
-  #(define output-suffix "midi")
+  \paper {
+    output-suffix = midi
+  }
   \score {
     \unfoldRepeats
 %   \articulate

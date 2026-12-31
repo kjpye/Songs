@@ -1,4 +1,4 @@
-\version "2.25.27"
+\version "2.27.6"
 
 \include "../kjp.ly"
 \include "articulate.ly"
@@ -98,7 +98,7 @@ chorusMen = \lyricmode {
 verses = 2
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   To whom it may con -- cern we pray
   that we’ll get out of here some day.
   O Thou, our awe -- some chap -- er -- one,
@@ -108,7 +108,7 @@ wordsOne = \lyricmode {
 }
   
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   If thou canst hear us, that’s just swell.
   Some -- times it’s real -- ly hard to tell.
   Per -- haps we’ll nev -- er see Thy face,
@@ -119,7 +119,7 @@ wordsTwo = \lyricmode {
 }
   
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "To " "whom " "it " "may " con "cern " "we " "pray "
   "\nthat " "we’ll " "get " "out " "of " "here " "some " "day. "
   "\nO " "Thou, " "our " awe "some " chap er "one, "
@@ -127,7 +127,7 @@ wordsMidi = \lyricmode {
   "\nGive " "us " "a " "break, " "we " "beg " "of " "Thee, "
   "\nOr, " bet "ter " "yet, " "just " "let " "us " "be.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nIf " "thou " "canst " "hear " "us, " "that’s " "just " "swell. "
   "\nSome" "times " "it’s " real "ly " "hard " "to " "tell. "
   "\nPer" "haps " "we’ll " nev "er " "see " "Thy " "face, "

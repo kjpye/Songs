@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 
@@ -170,7 +170,7 @@ nom  = {   \set ignoreMelismata = ##t }
 yesm = { \unset ignoreMelismata       }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   The love -- li -- est girl in Vi -- en -- na
   Was Al -- ma, the smart -- est as well. _
   Once you picked her up on your an -- ten -- na,
@@ -183,11 +183,11 @@ wordsOne = \lyricmode {
   All mod -- ern wom -- en are jeal -- ous,
   _ Which of your mag -- i -- cal wands
   _ got you Gus -- tav and Wal -- ter and Franz?
- \set stanza = "2." The
+ \stanza "2." The
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   The first one she mar -- ried was Mah -- ler,
   Whose bud -- dies all knew him as \nom Gus -- tav. \yesm
   _ And each time he saw her he'd hol -- ler,
@@ -202,12 +202,12 @@ wordsTwo = \lyricmode {
   For bag -- ging Gus -- tav and
   _ _ _ _ _
   Wal -- ter and Franz.
-  \set stanza = "3."
+  \stanza "3."
   While
 }
 
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   While mar -- ried to Gus, she met \nom Gro -- pi -- us \yesm
   And soon she was swing -- ing with Wal -- ter,
   _ Gus died, and her tear -- drops were \nom co -- pi -- ous. \yesm
@@ -223,12 +223,12 @@ wordsThree = \lyricmode {
   _ _ _ _ _
   _ _ _ _ _
   Wal -- ter and Franz.
-  \set stanza = "4."
+  \stanza "4."
   While
 }
 
 wordsFour = \lyricmode {
-  \set stanza = "4."
+  \stanza "4."
   While mar -- ried to Walt, she met Wer -- fel,
   And he too was caught in her net. _
   _ He mar -- ried her, but he was care -- ful,
@@ -249,7 +249,7 @@ wordsFour = \lyricmode {
 }
 
 wordsSingle= \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   The love -- li -- est girl in Vi -- en -- na
   Was Al -- ma, the smart -- est as well.
   Once you picked her up on your an -- ten -- na,
@@ -263,7 +263,7 @@ wordsSingle= \lyricmode {
   Which of your mag -- i -- cal wands
   got you Gus -- tav and Wal -- ter and Franz?
 
-  \set stanza = "2."
+  \stanza "2."
   The first one she mar -- ried was Mah -- ler,
   Whose bud -- dies all knew him as Gus -- tav.
   And each time he saw her he'd hol -- ler,
@@ -277,7 +277,7 @@ wordsSingle= \lyricmode {
   You should have a stat -- ue in bronze
   For bag -- ging Gus -- tav and Wal -- ter and Franz.
 
-  \set stanza = "3."
+  \stanza "3."
   While mar -- ried to Gus, she met Gro -- pi -- us
   And soon she was swing -- ing with Wal -- ter,
   Gus died, and her tear -- drops were co -- pi -- ous.
@@ -291,7 +291,7 @@ wordsSingle= \lyricmode {
   Though you did -- n't e -- ven use Pond's,
   You got Gus -- tav and Wal -- ter and Franz.
 
-  \set stanza = "4."
+  \stanza "4."
   While mar -- ried to Walt, she met Wer -- fel,
   And he too was caught in her net.
   He mar -- ried her, but he was care -- ful,
@@ -309,7 +309,7 @@ wordsSingle= \lyricmode {
 }
 
 midiWords = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "The " love li "est " "girl " "in " Vi en "na "
   "\nWas " Al "ma, " "the " smart "est " "as " "well. "
   "\nOnce " "you " "picked " "her " "up " "on " "your " an ten "na, "
@@ -323,7 +323,7 @@ midiWords = \lyricmode {
   "\nWhich " "of " "your " mag i "cal " "wands "
   "\ngot " "you " Gus "tav " "and " Wal "ter " "and " "Franz?\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nThe " "first " "one " "she " mar "ried " "was " Mah "ler, "
   "\nWhose " bud "dies " "all " "knew " "him " "as " Gus "tav. "
   "\nAnd " "each " "time " "he " "saw " "her " "he'd " hol "ler, "
@@ -337,7 +337,7 @@ midiWords = \lyricmode {
   "\nYou " "should " "have " "a " stat "ue " "in " "bronze "
   "\nFor " bag "ging " Gus "tav " "and " Wal "ter " "and " "Franz.\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nWhile " mar "ried " "to " "Gus, " "she " "met " Gro pi "us "
   "\nAnd " "soon " "she " "was " swing "ing " "with " Wal "ter, "
   "\nGus " "died, " "and " "her " tear "drops " "were " co pi "ous. "
@@ -351,7 +351,7 @@ midiWords = \lyricmode {
   "\nThough " "you " did "n't " e "ven " "use " "Pond's, "
   "\nYou " "got " Gus "tav " "and " Wal "ter " "and " "Franz.\n"
 
-  \set stanza = "4."
+  \stanza "4."
   "\nWhile " mar "ried " "to " "Walt, " "she " "met " Wer "fel, "
   "\nAnd " "he " "too " "was " "caught " "in " "her " "net. "
   "\nHe " mar "ried " "her, " "but " "he " "was " care "ful, "

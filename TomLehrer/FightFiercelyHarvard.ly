@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 
@@ -152,7 +152,7 @@ melodySingle = {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Fight fierce -- ly, Har -- vard, fight, fight, fight!
   _ Dem -- on -- strate to them our skill. __
   _ _ Al -- be -- it \markup\italic they pos -- sess the might,
@@ -163,12 +163,12 @@ wordsOne = \lyricmode {
   Hurl that sphe -- roid down the field, __
   and fight, fight, fight!
 
-  \set stanza = "2."
+  \stanza "2."
   Fight
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   "(Fight)" fierce -- ly Har -- vard, fight, fight, fight!
   Im -- press them with our prow -- ess, \markup\italic do! __
   Oh, fel -- lows, do not
@@ -186,7 +186,7 @@ wordsTwo = \lyricmode {
 }
 
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Fight fierce -- ly, Har -- vard, fight, fight, fight!
   Dem -- on -- strate to them our skill. __
   Al -- be -- it \markup\italic they pos -- sess the might,
@@ -197,7 +197,7 @@ wordsSingle = \lyricmode {
   Hurl that sphe -- roid down the field, __
   and fight, fight, fight!
 
-  \set stanza = "2."
+  \stanza "2."
   Fight fierce -- ly Har -- vard, fight, fight, fight!
   Im -- press them with our prow -- ess, \markup\italic do! __
   Oh, fel -- lows, do not
@@ -215,7 +215,7 @@ wordsSingle = \lyricmode {
 }
 
 midiWords = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Fight " fierce "ly, " Har "vard, " "fight, " "fight, " "fight! "
   "\nDem" on "strate " "to " "them " "our " "skill. " 
   "\nAl" be "it "  "they " pos "sess " "the " "might, "
@@ -226,7 +226,7 @@ midiWords = \lyricmode {
   "\nHurl " "that " sphe "roid " "down " "the " "field, " 
   "\nand " "fight, " "fight, " "fight!\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nFight " fierce "ly " Har "vard, " "fight, " "fight, " "fight! "
   "\nIm" "press " "them " "with " "our " prow "ess, "  "do! " 
   "\nOh, " fel "lows, " "do " "not "
