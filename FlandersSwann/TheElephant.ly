@@ -595,8 +595,8 @@ pianoLH = \relative {
 #(set-global-staff-size 19)
 
 \book {
-  #(define output-suffix "repeat")
   \paper {
+    output-suffix = repeat
     footnote-separator-markup = \markup { \override #'(span-factor . 1/2) \draw-hline }
   }
   \score {
@@ -825,7 +825,9 @@ pianoLH = \relative {
 }
 
 \book {
-  #(define output-suffix "midi")
+  \paper {
+    output-suffix = midi
+  }
   \score {
     \unfoldRepeats
 %   \articulate

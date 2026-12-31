@@ -414,19 +414,10 @@ pianoLHtwo = \relative {
 }
 
 \book {
-  #(define output-suffix "repeat")
-%  \paper {
-%    top-margin = 0
-%    left-margin = 7
-%    right-margin = 1
-%    paper-width = 190\mm
-%    page-breaking = #ly:one-page-breaking
-%    system-system-spacing.basic-distance = #15
-%    system-separator-markup = \slashSeparator
-%  }
+  \paper {
+    output-suffix = repeat
+  }
   \score {
-%   \unfoldRepeats
-%   \articulate
     <<
       <<
         \new ChoirStaff
@@ -475,7 +466,9 @@ pianoLHtwo = \relative {
 }
 
 \book {
-  #(define output-suffix "single")
+  \paper {
+    output-suffix = single
+  }
   \score {
     \unfoldRepeats
     <<
@@ -572,7 +565,9 @@ pianoLHtwo = \relative {
 }
 
 \book {
-  #(define output-suffix "midi")
+  \paper {
+    output-suffix = midi
+  }
   \score {
     \unfoldRepeats
     <<

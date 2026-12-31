@@ -462,7 +462,9 @@ pianoLH = \relative {
 #(set-global-staff-size 19)
 
 \book {
-  #(define output-suffix "repeat")
+  \paper {
+  output-suffix = repeat
+  }             
   \score {
     <<
       <<
@@ -520,7 +522,9 @@ pianoLH = \relative {
 #(set-global-staff-size 20)
 
 \book {
-  #(define output-suffix "single")
+  \paper {
+    output-suffix = single
+  }             
   \score {
     \unfoldRepeats
     <<
@@ -571,7 +575,9 @@ pianoLH = \relative {
 #(set-global-staff-size 20)
 
 \book {
-  #(define output-suffix "singlepage")
+  \paper {
+    output-suffix = singlepage
+  }             
   \paper {
     top-margin = 0
     left-margin = 7
@@ -631,7 +637,9 @@ pianoLH = \relative {
 #(set-global-staff-size 20)
 
 \book {
-  #(define output-suffix "midi")
+  \paper {
+  output-suffix = "midi"
+  }             
   \score {
     \unfoldRepeats
 %   \articulate
