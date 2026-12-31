@@ -1,4 +1,4 @@
-\version "2.25.12"
+\version "2.27.6"
 
 \include "../kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -209,7 +209,7 @@ dynamicsMelody = {
 rhino = \lyricmode { Rhi -- no -- ce -- ros }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Oh, no -- bo -- dy loves the \nom \rhino \yesm much—
   If you ask the rea -- son why,
   They will \nom tell you be -- cause of \yesm his sca -- ly \nom touch
@@ -222,12 +222,12 @@ wordsOne = \lyricmode {
   The Bod -- ger on the Bonce!
   Oh, pi -- ty the poor old Rhi -- no with
   The Bod -- ger on the Bonce!
-  \set stanza = "2." Yet a
+  \stanza "2." Yet a
 }
 
 wordsTwo = \lyricmode {
   _
-  \set stanza = "(2.)"
+  \stanza "(2.)"
   sen -- si -- tive heart the \nom \rhino \yesm owns;
   If you doubt it, here's the proof:
   _ That thing on his \nom nose is \yesm for tak -- ing stones
@@ -238,12 +238,12 @@ wordsTwo = \lyricmode {
   But he would \nom if he did \yesm "and it" had!
   Oh, the
   \repeat unfold 26 \skip 1
-  \set stanza = "3." _ And
+  \stanza "3." _ And
 }
 
 wordsThree = \lyricmode {
   _
-  \set stanza = "(3.)"
+  \stanza "(3.)"
   just to bring plea -- sure to those __ who like
   To en -- joy the nat -- ural scene,
   _ He picks __ _ up lit -- ter on his \nom spike _
@@ -254,12 +254,12 @@ wordsThree = \lyricmode {
   Your o -- pe -- ner at home.
   With the
   \repeat unfold 26 \skip 1
-  \set stanza = "4." _ So
+  \stanza "4." _ So
 }
 
 wordsFour= \lyricmode {
   _
-  \set stanza = "(4.)"
+  \stanza "(4.)"
   treat the \rhino as __ your friend
   Tho' he looks a fear -- some sight;
   _ He am -- _ ply jus -- ti -- fies his \nom end _
@@ -279,7 +279,7 @@ wordsFour= \lyricmode {
 }
 
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   Oh, no -- bo -- dy loves the \rhino much—
   If you ask the rea -- son why,
   They will tell you be -- cause of his sca -- ly touch
@@ -293,7 +293,7 @@ wordsSingle = \lyricmode {
   Oh, pi -- ty the poor old Rhi -- no with
   The Bod -- ger on the Bonce!
 
-  \set stanza = "2."
+  \stanza "2."
   Yet a sen -- si -- tive heart the \rhino owns;
   If you doubt it, here's the proof:
   That thing on his nose is for tak -- ing stones
@@ -307,7 +307,7 @@ wordsSingle = \lyricmode {
   Oh, pi -- ty the poor old Rhi -- no with
   The Bod -- ger on the Bonce!
 
-  \set stanza = "3."
+  \stanza "3."
   And just to bring plea -- sure to those __ who like
   To en -- joy the nat -- ural scene,
   He picks __ up lit -- ter on his spike
@@ -321,7 +321,7 @@ wordsSingle = \lyricmode {
   Oh, pi -- ty the poor old Rhi -- no with
   The Bod -- ger on the Bonce!
 
-  \set stanza = "4."
+  \stanza "4."
   So treat the \rhino as your friend
   Tho' he looks a fear -- some sight;
   He am -- ply jus -- ti -- fies his end
@@ -339,7 +339,7 @@ wordsSingle = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "Oh, " no bo "dy " "loves " "the " rhi no cer "os " "much— "
   "\nIf " "you " "ask " "the " rea "son " "why, "
   "\nThey " "will " "tell " "you " be "cause " "of " "his " sca "ly " "touch "
@@ -353,7 +353,7 @@ wordsMidi = \lyricmode {
   "\nOh, " pi "ty " "the " "poor " "old " Rhi "no " "with "
   "\nThe " Bod "ger " "on " "the " "Bonce!\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nYet " "a " sen si "tive " "heart " "the " rhi no cer "os " "owns; "
   "\nIf " "you " "doubt " "it, " "here's " "the " "proof: "
   "\nThat " "thing " "on " "his " "nose " "is " "for " tak "ing " "stones "
@@ -367,7 +367,7 @@ wordsMidi = \lyricmode {
   "\nOh, " pi "ty " "the " "poor " "old " Rhi "no " "with "
   "\nThe " Bod "ger " "on " "the " "Bonce!\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nAnd " "just " "to " "bring " plea "sure " "to " "those "  "who " "like "
   "\nTo " en "joy " "the " nat "ural " "scene, "
   "\nHe " "picks "  "up " lit "ter " "on " "his " "spike "
@@ -381,7 +381,7 @@ wordsMidi = \lyricmode {
   "\nOh, " pi "ty " "the " "poor " "old " Rhi "no " "with "
   "\nThe " Bod "ger " "on " "the " "Bonce!\n"
 
-  \set stanza = "4."
+  \stanza "4."
   "\nSo " "treat " "the " rhi no cer "os " "as " "your " "friend "
   "\nTho' " "he " "looks " "a " fear "some " "sight; "
   "\nHe " am "ply " jus ti "fies " "his " "end "

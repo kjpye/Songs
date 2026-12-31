@@ -1,4 +1,4 @@
-\version "2.25.18"
+\version "2.27.6"
 
 \include "../kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -160,7 +160,7 @@ melodySingle = {
 spokenOne = \lyricmode {
   \override LyricText.self-alignment-X = #LEFT
   \tiny
-  \set stanza = "1."
+  \stanza "1."
   "A " "year ago last Thursday I was " "strolling in the zoo When I "
   "met a man who thought he knew the " "lot; "
   "He was " "laying down the law about the " "habits of baboons And the "
@@ -175,7 +175,7 @@ spokenOne = \lyricmode {
 spokenTwo = \lyricmode {
   \override LyricText.self-alignment-X = #LEFT
   \tiny 
-  \set stanza = "2."
+  \stanza "2."
   "I had " "taken furnished lodgings down at " "Rustington-on-Sea, (Whence I "
   "travelled on to Ashton-under- " "Lyme) "
   "And the " "second night I stayed there I was " "wakened from a dream which I'll "
@@ -219,7 +219,7 @@ wordsTwo = \lyricmode {
 }
 
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   I’m a G -- nu. I’m a G -- nu, I’m a G -- nu,
   The g -- ni -- cest work of g -- na -- ture in the zoo!
   \wordsCommon
@@ -228,7 +228,7 @@ wordsSingle = \lyricmode {
   I’m g -- nei -- ther Man or Moose
   Oh, g -- no, g -- no, g -- no, I’m a G -- nu!”
 
-  \set stanza = "2."
+  \stanza "2."
   I’m a G -- nu.
   I’m a G -- nu, a g -- noth -- er G -- nu,
   I wish I could g -- nash my teeth at you!
@@ -245,7 +245,7 @@ wordsSingle = \lyricmode {
 }
 
 midiWords = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "\n[Sung] I’m " "a " G- "nu. " "I’m " "a " G- "nu, " "I’m " "a " G- "nu, "
   "\nThe " g- ni "cest " "work " "of " g- na "ture " "in " "the " "zoo! "
   "\nI’m " "a " G- "nu, " "how " "do " "you " "do? "
@@ -257,7 +257,7 @@ midiWords = \lyricmode {
   "\nI’m " g- nei "ther " "Man " "or " "Moose "
   "\nOh, " g- "no, " g- "no, " g- "no, " "I’m " "a " G- "nu!”\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\n[Sung] I’m " "a " G- "nu. "
   "\nI’m " "a " G- "nu, " "a " g- noth "er " G- "nu, "
   "\nI " "wish " "I " "could " g- "nash " "my " "teeth " "at " "you! "

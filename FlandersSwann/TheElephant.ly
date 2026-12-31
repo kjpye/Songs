@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 \include "../kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -176,7 +176,7 @@ melodySingle = {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   An el -- e -- phant's life is te -- di -- ous
   la -- bo -- ri -- ous and slow;
   I've been an el -- e -- phant all me life
@@ -192,7 +192,7 @@ wordsOne = \lyricmode {
   Ooo __ ooh!
   And all be -- cause an el -- e -- phant's got a per -- fect me -- mo -- ry.
   That was -- n't the life for me!
-  \set stanza = "2."
+  \stanza "2."
   So I'm
 }
 
@@ -217,7 +217,7 @@ wordsTwo = \lyricmode {
   Hy -- po -- chon -- dri -- ac,
   And I'll stick in the El -- e -- phant's nur -- sing home
   Till I get me mem -- o -- ry back!
-  \set stanza = "3."
+  \stanza "3."
   I'm
 }
 
@@ -234,7 +234,7 @@ wordsThree = \lyricmode {
   Hy -- po -- chon -- dri -- ac,
   And I'll stick in the El -- e -- phant's nur -- sing home
   Till I get me mem -- o -- ry back!
-  \set stanza = "4."
+  \stanza "4."
   I
 }
 
@@ -264,7 +264,7 @@ wordsFour  = \lyricmode {
 }
 
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   An el -- e -- phant's life is te -- di -- ous
   la -- bo -- ri -- ous and slow;
   I've been an el -- e -- phant all me life
@@ -281,7 +281,7 @@ wordsSingle = \lyricmode {
   And all be -- cause an el -- e -- phant's got a per -- fect me -- mo -- ry.
   That was -- n't the life for me!
 
-  \set stanza = "2."
+  \stanza "2."
   So I'm suf -- fer -- ing from Am -- ne -- si -- a,
   Me mind's a per -- fect blank!
   Now life is ve -- ry much ea -- si -- er—
@@ -295,7 +295,7 @@ wordsSingle = \lyricmode {
   And I'll stick in the El -- e -- phant's nur -- sing home
   Till I get me mem -- o -- ry back!
 
-  \set stanza = "3."
+  \stanza "3."
   I'm suf -- fer -- ing from Hys -- te -- ri -- a;
   I near -- ly split me sides,
   To watch the o -- thers get wear -- i -- er
@@ -309,7 +309,7 @@ wordsSingle = \lyricmode {
   And I'll stick in the El -- e -- phant's nur -- sing home
   Till I get me mem -- o -- ry back!
 
-  \set stanza = "4."
+  \stanza "4."
   I suf -- fer from Schi -- zo -- phre -- ni -- a—
   It comes on me in spells;
   Some -- times I'm King of Ar -- me -- ni -- a,
@@ -335,7 +335,7 @@ wordsSingle = \lyricmode {
 }
 
 midiWords = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "An " el e "phant's " "life " "is " te di "ous "
   "\nla" bo ri "ous " "and " "slow; "
   "\nI've " "been " "an " el e "phant " "all " "me " "life "
@@ -352,7 +352,7 @@ midiWords = \lyricmode {
   "\nAnd " "all " be "cause " "an " el e "phant's " "got " "a " per "fect " me mo "ry. "
   "\nThat " was "n't " "the " "life " "for " "me!\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nSo " "I'm " suf fer "ing " "from " Am ne si "a, "
   "\nMe " "mind's " "a " per "fect " "blank! "
   "\nNow " "life " "is " ve "ry " "much " ea si "er— "
@@ -366,7 +366,7 @@ midiWords = \lyricmode {
   "\nAnd " "I'll " "stick " "in " "the " El e "phant's " nur "sing " "home "
   "\nTill " "I " "get " "me " mem o "ry " "back!\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nI'm " suf fer "ing " "from " Hys te ri "a; "
   "\nI " near "ly " "split " "me " "sides, "
   "\nTo " "watch " "the " o "thers " "get " wear i "er "
@@ -380,7 +380,7 @@ midiWords = \lyricmode {
   "\nAnd " "I'll " "stick " "in " "the " El e "phant's " nur "sing " "home "
   "\nTill " "I " "get " "me " mem o "ry " "back!\n"
 
-  \set stanza = "4."
+  \stanza "4."
   "\nI " suf "fer " "from " Schi zo phre ni "a— "
   "\nIt " "comes " "on " "me " "in " "spells; "
   "\nSome" "times " "I'm " "King " "of " Ar me ni "a, "

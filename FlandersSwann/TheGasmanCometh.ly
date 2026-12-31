@@ -1,4 +1,4 @@
-\version "2.25.19"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -141,7 +141,7 @@ nom  = {   \set ignoreMelismata = ##t }
 yesm = { \unset ignoreMelismata       }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   ’Twas on a MON -- DAY morn -- ing
   The GAS -- MAN came to call;
   The gas tap would -- n’t turn—
@@ -156,7 +156,7 @@ wordsOne = \lyricmode {
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   ’Twas on a TUES -- DAY morn -- ing
   the CAR -- PEN -- TER came round;
   He ham -- mered and he chis -- elled
@@ -168,7 +168,7 @@ wordsTwo = \lyricmode {
 }
 
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   ’Twas on a WED -- NESDAY morn -- ing
   the EL -- EC -- TRI -- CIAN came;
   He called me ‘Mis -- ter Sand -- er -- son’
@@ -180,7 +180,7 @@ wordsThree = \lyricmode {
 }
 
 wordsFour = \lyricmode {
-  \set stanza = "4."
+  \stanza "4."
   ’Twas on a THURS -- DAY morn -- ing
   The GLA -- ZIER came a -- long,
   \nom With his \yesm blow- torch and his put -- ty
@@ -192,7 +192,7 @@ wordsFour = \lyricmode {
 }
 
 wordsFive = \lyricmode {
-  \set stanza = "5."
+  \stanza "5."
   ’Twas on a FRI -- DAY morn -- ing
   The PAIN -- TER made a start;
   With un -- der -- coats and o -- ver -- coats
@@ -207,7 +207,7 @@ wordsFive = \lyricmode {
 }
 
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   ’Twas on a MON -- DAY morn -- ing
   The GAS -- MAN came to call;
   The gas tap would -- n’t turn—
@@ -218,7 +218,7 @@ wordsSingle = \lyricmode {
   to put them back a -- gain.
   Oh, it all makes work for the work -- ing man to do! __
 
-  \set stanza = "2."
+  \stanza "2."
   ’Twas on a TUES -- DAY morn -- ing
   the CAR -- PEN -- TER came round;
   He ham -- mered and he chis -- elled
@@ -229,7 +229,7 @@ wordsSingle = \lyricmode {
   and out went all the lights.
   Oh, it all makes work for the work -- ing man to do! __
 
-  \set stanza = "3."
+  \stanza "3."
   ’Twas on a WED -- NESDAY morn -- ing
   the EL -- EC -- TRI -- CIAN came;
   He called me ‘Mis -- ter Sand -- er -- son’
@@ -240,7 +240,7 @@ wordsSingle = \lyricmode {
   so I called a GLA -- ZIER in.
   Oh, it all makes work for the work -- ing man to do! __
 
-  \set stanza = "4."
+  \stanza "4."
   ’Twas on a THURS -- DAY morn -- ing
   The GLA -- ZIER came a -- long,
   With his blow- torch and his put -- ty
@@ -251,7 +251,7 @@ wordsSingle = \lyricmode {
   to come and paint the wall.
   Oh, it all makes work for the work -- ing man to do! __
 
-  \set stanza = "5."
+  \stanza "5."
   ’Twas on a FRI -- DAY morn -- ing
   The PAIN -- TER made a start;
   With un -- der -- coats and o -- ver -- coats
@@ -266,7 +266,7 @@ wordsSingle = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "’Twas " "on " "a " MON "DAY " morn "ing "
   "\nThe " GAS "MAN " "came " "to " "call; "
   "\nThe " "gas " "tap " would "n’t " "turn— "
@@ -277,7 +277,7 @@ wordsMidi = \lyricmode {
   "\nto " "put " "them " "back " a "gain. "
   "\nOh, " "it " "all " "makes " "work " "for " "the " work "ing " "man " "to " "do!\n" 
 
-  \set stanza = "2."
+  \stanza "2."
   "\n’Twas " "on " "a " TUES "DAY " morn "ing "
   "\nthe " CAR PEN "TER " "came " "round; "
   "\nHe " ham "mered " "and " "he " chis "elled "
@@ -288,7 +288,7 @@ wordsMidi = \lyricmode {
   "\nand " "out " "went " "all " "the " "lights. "
   "\nOh, " "it " "all " "makes " "work " "for " "the " work "ing " "man " "to " "do!\n" 
 
-  \set stanza = "3."
+  \stanza "3."
   "\n’Twas " "on " "a " WED "NESDAY " morn "ing "
   "\nthe " EL EC TRI "CIAN " "came; "
   "\nHe " "called " "me " ‘Mis "ter " Sand er "son’ "
@@ -299,7 +299,7 @@ wordsMidi = \lyricmode {
   "\nso " "I " "called " "a " GLA "ZIER " "in. "
   "\nOh, " "it " "all " "makes " "work " "for " "the " work "ing " "man " "to " "do!\n" 
 
-  \set stanza = "4."
+  \stanza "4."
   "\n’Twas " "on " "a " THURS "DAY " morn "ing "
   "\nThe " GLA "ZIER " "came " a "long, "
   "\nWith " "his " blow "torch " "and " "his " put "ty "
@@ -310,7 +310,7 @@ wordsMidi = \lyricmode {
   "\nto " "come " "and " "paint " "the " "wall. "
   "\nOh, " "it " "all " "makes " "work " "for " "the " work "ing " "man " "to " "do!\n" 
 
-  \set stanza = "5."
+  \stanza "5."
   "\n’Twas " "on " "a " FRI "DAY " morn "ing "
   "\nThe " PAIN "TER " "made " "a " "start; "
   "\nWith " un der "coats " "and " o ver "coats "

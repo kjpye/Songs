@@ -1,4 +1,4 @@
-\version "2.25.12"
+\version "2.27.6"
 
 \include "../kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -272,7 +272,7 @@ wordsSingle = \lyricmode {
   I've re -- stored a mad go -- ril -- la to its ow -- ner
   But I don't dare face that Tub…
 
-  \set stanza  = "2."
+  \stanza "2."
   What a fright -- ful- look -- ing beast—
   Half an inch a -- cross at least—
   It would frigh -- ten e -- ven Su -- per -- man or Garth.

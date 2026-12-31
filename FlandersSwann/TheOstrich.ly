@@ -1,4 +1,4 @@
-\version "2.25.11"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -187,7 +187,7 @@ emptyChorus = \lyricmode {
 }
 
 wordsOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   ‘Oh \nom  Os -- trich con -- si -- der how the world we know \yesm
   Is trem -- bling on the brink.
   \nom Have you \yesm heard the news? \nom May I \yesm hear your views?
@@ -199,7 +199,7 @@ wordsOne = \lyricmode {
 }
 
 wordsTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   \nom Then I \yesm no -- ticed sud -- den -- ly where we were;
   I saw what time it was.
   ‘Make haste’, I said, ‘It 'll be too late;
@@ -211,7 +211,7 @@ wordsTwo = \lyricmode {
 }
 
 wordsThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   From a shel -- tered o -- a -- sis a mile a -- way
   I ob -- served that dread -- ful scene
   And a sin -- gle plume came float -- ing down
@@ -231,7 +231,7 @@ wordsSingle = \lyricmode {
   But we've got e -- nough trou -- bles in eve -- ry -- day life—
   I just bu -- ry me head!
 
-  \set stanza = "1."
+  \stanza "1."
   ‘Oh Os -- trich con -- si -- der how the world we know
   Is trem -- bling on the brink.
   Have you heard the news? May I hear your views?
@@ -250,7 +250,7 @@ wordsSingle = \lyricmode {
   But we've got e -- nough trou -- bles in eve -- ry -- day life—
   I just bu -- ry me head!
 
-  \set stanza = "2."
+  \stanza "2."
   Then I no -- ticed sud -- den -- ly where we were;
   I saw what time it was.
   ‘Make haste’, I said, ‘It 'll be too late;
@@ -269,7 +269,7 @@ wordsSingle = \lyricmode {
   But we've got e -- nough trou -- bles in eve -- ry -- day life—
   I just bu -- ry me head!
 
-  \set stanza = "3."
+  \stanza "3."
   From a shel -- tered o -- a -- sis a mile a -- way
   I ob -- served that dread -- ful scene
   And a sin -- gle plume came float -- ing down
@@ -289,7 +289,7 @@ wordsMidi = \lyricmode {
   "\nBut " "we've " "got " e "nough " trou "bles " "in " eve ry "day " "life— "
   "\nI " "just " bu "ry " "me " "head!\n"
 
-  \set stanza = "1."
+  \stanza "1."
   "\n‘Oh " Os "trich " con si "der " "how " "the " "world " "we " "know "
   "\nIs " trem "bling " "on " "the " "brink. "
   "\nHave " "you " "heard " "the " "news? " "May " "I " "hear " "your " "views? "
@@ -308,7 +308,7 @@ wordsMidi = \lyricmode {
   "\nBut " "we've " "got " e "nough " trou "bles " "in " eve ry "day " "life— "
   "\nI " "just " bu "ry " "me " "head!\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nThen " "I " no "ticed " sud den "ly " "where " "we " "were; "
   "\nI " "saw " "what " "time " "it " "was. "
   "\n‘Make " "haste’, " "I " "said, " "‘It " "'ll " "be " "too " "late; "
@@ -327,7 +327,7 @@ wordsMidi = \lyricmode {
   "\nBut " "we've " "got " e "nough " trou "bles " "in " eve ry "day " "life— "
   "\nI " "just " bu "ry " "me " "head!\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nFrom " "a " shel "tered " o a "sis " "a " "mile " a "way "
   "\nI " ob "served " "that " dread "ful " "scene "
   "\nAnd " "a " sin "gle " "plume " "came " float "ing " "down "
@@ -508,7 +508,7 @@ pianoLH = \relative {
       \pointAndClickOff
       \context { \Score
         \remove Metronome_mark_engraver
-        voltaSpannerDuration = \musicLength 1
+        voltaSpannerDuration = 1
 %        \remove Staff_collecting_engraver
       }
       \context {

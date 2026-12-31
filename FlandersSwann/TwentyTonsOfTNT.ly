@@ -1,4 +1,4 @@
-\version "2.25.0"
+\version "2.27.6"
 
 \include "predefined-guitar-fretboards.ly"
 
@@ -141,7 +141,7 @@ dynamicsMelody = {
 
 wordsOne = \lyricmode {
   _ _ _ _ _
-  \set stanza = "1."
+  \stanza "1."
   I have seen it e -- sti -- ma -- ted:
   Some -- where be -- tween death and birth
   There are now three thou -- sand mil -- lion
@@ -154,7 +154,7 @@ wordsOne = \lyricmode {
 
 wordsTwo = \lyricmode {
   _ _ _ _ _
-  \set stanza = "2."
+  \stanza "2."
   E -- very man of e -- very na -- tion
   "(Twen" -- ty tons of T. N. "T.)"
   Shall re -- ceive this al -- loc -- a -- tion
@@ -167,7 +167,7 @@ wordsTwo = \lyricmode {
 
 wordsThree = \lyricmode {
   _ _ _ _ _
-  \set stanza = "3."
+  \stanza "3."
   Not for thir -- ty sil -- ver shil -- ling
   Twen -- ty tons of T. N. T.
   Twen -- ty thou -- sand pounds a kill -- ing—
@@ -180,7 +180,7 @@ wordsThree = \lyricmode {
 
 wordsFour = \lyricmode {
   _ _ _ _ _
-  \set stanza = "4."
+  \stanza "4."
   Fath -- er, Moth -- er, Son and Daugh -- ter,
   Twen -- ty tons of T. N. T.
   Give us land and seed and wa -- ter,
@@ -193,7 +193,7 @@ wordsFour = \lyricmode {
 
 wordsFive = \lyricmode {
   _ _ _ _ _
-  \set stanza = "5."
+  \stanza "5."
   Ends the tale that has no se -- quel
   Twen -- ty tons of T. N. T.
   Now in death are all men e -- qual
@@ -208,7 +208,7 @@ wordsFive = \lyricmode {
 
 wordsSingle = \lyricmode {
   _ _ _ _ _
-  \set stanza = "1."
+  \stanza "1."
   I have seen it e -- sti -- ma -- ted:
   Some -- where be -- tween death and birth
   There are now three thou -- sand mil -- lion
@@ -219,7 +219,7 @@ wordsSingle = \lyricmode {
   Twen -- ty tons of T. N. T.
 
   _ _ _ _ _
-  \set stanza = "2."
+  \stanza "2."
   E -- very man of e -- very na -- tion
   "(Twen" -- ty tons of T. N. "T.)"
   Shall re -- ceive this al -- loc -- a -- tion
@@ -230,7 +230,7 @@ wordsSingle = \lyricmode {
   Twen -- ty tons of T. N. T.
 
   _ _ _ _ _
-  \set stanza = "3."
+  \stanza "3."
   Not for thir -- ty sil -- ver shil -- ling
   Twen -- ty tons of T. N. T.
   Twen -- ty thou -- sand pounds a kill -- ing—
@@ -241,7 +241,7 @@ wordsSingle = \lyricmode {
   Twen -- ty tons of T. N. T.
 
   _ _ _ _ _
-  \set stanza = "4."
+  \stanza "4."
   Fath -- er, Moth -- er, Son and Daugh -- ter,
   Twen -- ty tons of T. N. T.
   Give us land and seed and wa -- ter,
@@ -252,7 +252,7 @@ wordsSingle = \lyricmode {
   Twen -- ty tons of T. N. T.
 
   _ _ _ _ _
-  \set stanza = "5."
+  \stanza "5."
   Ends the tale that has no se -- quel
   Twen -- ty tons of T. N. T.
   Now in death are all men e -- qual
@@ -266,7 +266,7 @@ wordsSingle = \lyricmode {
 
 midiWords = \lyricmode {
   "" "" "" "" ""
-  \set stanza = "1."
+  \stanza "1."
   "I " "have " "seen " "it " e sti ma "ted: "
   "\nSome" "where " be "tween " "death " "and " "birth "
   "\nThere " "are " "now " "three " thou "sand " mil "lion "
@@ -277,7 +277,7 @@ midiWords = \lyricmode {
   "\nTwen" "ty " "tons " "of " "T. " "N. " "T.\n"
 
   "" "" "" "" ""
-  \set stanza = "2."
+  \stanza "2."
   "\nE" "very " "man " "of " e "very " na "tion "
   "\n(Twen" "ty " "tons " "of " "T. " "N. " "T.) "
   "\nShall " re "ceive " "this " al loc a "tion "
@@ -288,7 +288,7 @@ midiWords = \lyricmode {
   "\nTwen" "ty " "tons " "of " "T. " "N. " "T.\n"
 
   "" "" "" "" ""
-  \set stanza = "3."
+  \stanza "3."
   "\nNot " "for " thir "ty " sil "ver " shil "ling "
   "\nTwen" "ty " "tons " "of " "T. " "N. " "T. "
   "\nTwen" "ty " thou "sand " "pounds " "a " kill "ing— "
@@ -299,7 +299,7 @@ midiWords = \lyricmode {
   "\nTwen" "ty " "tons " "of " "T. " "N. " "T.\n"
 
   "" "" "" "" ""
-  \set stanza = "4."
+  \stanza "4."
   "\nFath" "er, " Moth "er, " "Son " "and " Daugh "ter, "
   "\nTwen" "ty " "tons " "of " "T. " "N. " "T. "
   "\nGive " "us " "land " "and " "seed " "and " wa "ter, "
@@ -310,7 +310,7 @@ midiWords = \lyricmode {
   "\nTwen" "ty " "tons " "of " "T. " "N. " "T.\n"
 
   "" "" "" "" ""
-  \set stanza = "5."
+  \stanza "5."
   "\nEnds " "the " "tale " "that " "has " "no " se "quel "
   "\nTwen" "ty " "tons " "of " "T. " "N. " "T. "
   "\nNow " "in " "death " "are " "all " "men " e "qual "

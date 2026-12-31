@@ -1,4 +1,4 @@
-\version "2.25.12"
+\version "2.27.6"
 
 \include "../kjp.ly"
 
@@ -460,7 +460,7 @@ emptyChorus = \lyricmode {
 }
 
 verseOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   A bold Hip -- po -- po -- ta -- mus was stand -- ing one day
   On the banks of the cool Sha -- li -- mar.
   He gazed at the bot -- tom as it peace -- ful -- ly lay
@@ -470,7 +470,7 @@ verseOne = \lyricmode {
   The Hip -- po -- pot -- a -- mus was no ig -- nor -- a -- mus
   And sang her this sweet ser -- e -- nade…
   \emptyChorus
-  \set stanza = "2."
+  \stanza "2."
   The
 }
 
@@ -484,7 +484,7 @@ verseTwo = \lyricmode {
   His in -- am -- or -- a -- ta ad -- just -- ed her gart -- er
   And lift -- ed her voice in du -- et…
   \chorus
-  \set stanza = "3."
+  \stanza "3."
   Now
 }
 
@@ -498,7 +498,7 @@ verseThree = \lyricmode {
   A reg -- u -- lar arm -- y of Hip -- po -- pot -- a -- mi
   All sing -- ing this haunt -- ing ref -- rain…
   \emptyChorus
-  \set stanza = "4."
+  \stanza "4."
   The
 }
 
@@ -516,7 +516,7 @@ verseFour = \lyricmode {
 }
 
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   A bold Hip -- po -- po -- ta -- mus was stand -- ing one day
   On the banks of the cool Sha -- li -- mar.
   He gazed at the bot -- tom as it peace -- ful -- ly lay
@@ -527,7 +527,7 @@ wordsSingle = \lyricmode {
   And sang her this sweet ser -- e -- nade:
   \chorus
 
-  \set stanza = "2."
+  \stanza "2."
   A fair Hip -- po -- po -- ta -- mus he aimed to en -- tice
   From her seat on that hill -- top a -- bove,
   As she had -- n't got a ma to give her ad -- vice,
@@ -538,7 +538,7 @@ wordsSingle = \lyricmode {
   And lift -- ed her voice in du -- et:
   \chorus
 
-  \set stanza = "3."
+  \stanza "3."
   Now more Hip -- po -- po -- ta -- mi be -- gan to con -- vene
   On the banks of that riv -- er so wide.
   I won -- der now what am I to say of the scene
@@ -549,7 +549,7 @@ wordsSingle = \lyricmode {
   All sing -- ing this haunt -- ing ref -- rain:
   \chorus
 
-  \set stanza = "4."
+  \stanza "4."
   The amorous Hip -- po -- po -- ta -- mus, whose love song we know
   Is now mar -- ried and fa -- ther of ten
   He mur -- murs “God rot ‘em” as he wat -- ches them grow
@@ -562,7 +562,7 @@ wordsSingle = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "A " "bold " Hip po po ta "mus " "was " stand "ing " "one " "day "
   "\nOn " "the " "banks " "of " "the " "cool " Sha li "mar. "
   "\nHe " "gazed " "at " "the " bot "tom " "as " "it " peace ful "ly " "lay "
@@ -577,7 +577,7 @@ wordsMidi = \lyricmode {
   "\nDown " "to " "the " hol "low "
   "\nAnd " "there " "let " "us " wal "low " "in " glor i "ous " "mud!\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nA " "fair " Hip po po ta "mus " "he " "aimed " "to " en "tice "
   "\nFrom " "her " "seat " "on " "that " hill "top " a "bove, "
   "\nAs " "she " had "n't " "got " "a " "ma " "to " "give " "her " ad "vice, "
@@ -592,7 +592,7 @@ wordsMidi = \lyricmode {
   "\nDown " "to " "the " hol "low "
   "\nAnd " "there " "let " "us " wal "low " "in " glor i "ous " "mud!\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nNow " "more " Hip po po ta "mi " be "gan " "to " con "vene "
   "\nOn " "the " "banks " "of " "that " riv "er " "so " "wide. "
   "\nI " won "der " "now " "what " "am " "I " "to " "say " "of " "the " "scene "
@@ -607,7 +607,7 @@ wordsMidi = \lyricmode {
   "\nDown " "to " "the " hol "low "
   "\nAnd " "there " "let " "us " wal "low " "in " glor i "ous " "mud!\n"
 
-  \set stanza = "4."
+  \stanza "4."
   "\nThe " "amorous " Hip po po ta "mus, " "whose " "love " "song " "we " "know "
   "\nIs " "now " mar "ried " "and " fa "ther " "of " "ten "
   "\nHe " mur "murs " "“God " "rot " "‘em” " "as " "he " wat "ches " "them " "grow "

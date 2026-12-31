@@ -1,4 +1,4 @@
-\version "2.19.80"
+\version "2.27.6"
 
 \include "kjp.ly"
 
@@ -70,7 +70,7 @@ global = {
   \time 3/4
   \key bes \major
   \tempo "Gently Swaying" 4=132
-%  \set Score.voltaSpannerDuration = #(ly:make-moment 3/4)
+%  \set Score.voltaSpannerDuration = #3/4
   \partial 4
 }
 
@@ -609,7 +609,7 @@ bassSingle = {
 }
 
 verseOne = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   A Brad -- y -- pus or Sloth am I,
   I live a life of ease,
   Con -- tent -- ed not to do or die
@@ -621,7 +621,7 @@ verseOne = \lyricmode {
 }
 
 verseTwo = \lyricmode {
-  \set stanza = "2."
+  \stanza "2."
   The world is such a cheer -- ful place
   When viewed from up -- side down;
   It makes a rise of ev -- 'ry fall,
@@ -635,7 +635,7 @@ verseTwo = \lyricmode {
 }
 
 verseThree = \lyricmode {
-  \set stanza = "3."
+  \stanza "3."
   I could climb the ve -- ry high -- est Him -- a -- lay -- as,
   Be a -- mong the great -- est ev -- er ten -- nis play -- ers,
   Al -- ways win at chess or mar -- ry a prin -- cess or
@@ -652,7 +652,7 @@ verseThree = \lyricmode {
 }
 
 verseFour = \lyricmode {
-  \set stanza = "4."
+  \stanza "4."
   For days and days a -- mong the trees
   I sleep and dream and doze,
   Just gent -- ly sway -- ing in the breeze
@@ -664,7 +664,7 @@ verseFour = \lyricmode {
 }
 
 wordsSingle = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   A Brad -- y -- pus or Sloth am I,
   I live a life of ease,
   Con -- tent -- ed not to do or die
@@ -674,7 +674,7 @@ wordsSingle = \lyricmode {
   With leaves and fruits and shoots to eat
   How sweet to be a sloth.
 
-  \set stanza = "2."
+  \stanza "2."
   The world is such a cheer -- ful place
   When viewed from up -- side down;
   It makes a rise of ev -- 'ry fall,
@@ -684,7 +684,7 @@ wordsSingle = \lyricmode {
   And think of all the things I'd try
   If I were not a Sloth.
 
-  \set stanza = "3."
+  \stanza "3."
   I could climb the ve -- ry high -- est Him -- a -- lay -- as,
   Be a -- mong the great -- est ev -- er ten -- nis play -- ers,
   Al -- ways win at chess or mar -- ry a prin -- cess or
@@ -699,7 +699,7 @@ wordsSingle = \lyricmode {
   The door's not shut on my gen -- ius but
   I just don't have the time!
 
-  \set stanza = "4."
+  \stanza "4."
   For days and days a -- mong the trees
   I sleep and dream and doze,
   Just gent -- ly sway -- ing in the breeze
@@ -711,7 +711,7 @@ wordsSingle = \lyricmode {
 }
 
 wordsMidi = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   "A " Brad y "pus " "or " "Sloth " "am " "I, "
   "\nI " "live " "a " "life " "of " "ease, "
   "\nCon" tent "ed " "not " "to " "do " "or " "die "
@@ -721,7 +721,7 @@ wordsMidi = \lyricmode {
   "\nWith " "leaves " "and " "fruits " "and " "shoots " "to " "eat "
   "\nHow " "sweet " "to " "be " "a " "sloth.\n"
 
-  \set stanza = "2."
+  \stanza "2."
   "\nThe " "world " "is " "such " "a " cheer "ful " "place "
   "\nWhen " "viewed " "from " up "side " "down; "
   "\nIt " "makes " "a " "rise " "of " ev "'ry " "fall, "
@@ -731,7 +731,7 @@ wordsMidi = \lyricmode {
   "\nAnd " "think " "of " "all " "the " "things " "I'd " "try "
   "\nIf " "I " "were " "not " "a " "Sloth.\n"
 
-  \set stanza = "3."
+  \stanza "3."
   "\nI " "could " "climb " "the " ve "ry " high "est " Him a lay "as, "
   "\nBe " a "mong " "the " great "est " ev "er " ten "nis " play "ers, "
   "\nAl" "ways " "win " "at " "chess " "or " mar "ry " "a " prin "cess " "or "
@@ -746,7 +746,7 @@ wordsMidi = \lyricmode {
   "\nThe " "door's " "not " "shut " "on " "my " gen "ius " "but "
   "\nI " "just " "don't " "have " "the " "time!\n"
 
-  \set stanza = "4."
+  \stanza "4."
   "\nFor " "days " "and " "days " a "mong " "the " "trees "
   "\nI " "sleep " "and " "dream " "and " "doze, "
   "\nJust " gent "ly " sway "ing " "in " "the " "breeze "
@@ -773,7 +773,7 @@ wordsMidi = \lyricmode {
             \new Dynamics \with {alignAboveContext=melody} \dynamicsMelody
             \new Voice \melody
             \addlyrics { \verseOne The }
-            \addlyrics { \verseTwo \verseThree \set stanza = "4." For }
+            \addlyrics { \verseTwo \verseThree \stanza "4." For }
             \addlyrics { \verseFour }
           >>
 	  \context PianoStaff

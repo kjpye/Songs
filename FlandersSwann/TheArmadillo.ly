@@ -1,4 +1,4 @@
-\version "2.25.11"
+\version "2.27.6"
 
 \include "kjp.ly"
 \include "predefined-guitar-fretboards.ly"
@@ -125,7 +125,7 @@ nom  = {   \set ignoreMelismata = ##t }
 yesm = { \unset ignoreMelismata       }
 
 words = \lyricmode {
-  \set stanza = "1."
+  \stanza "1."
   I was ta -- king com -- pass bear -- ings
   for the Or -- dn -- ance Sur -- vey
   By an Ar -- my train -- ing Camp on Salis -- bury Plain;
